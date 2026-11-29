@@ -1803,7 +1803,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 65,
+    "resp_eff": 66,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -19977,6 +19977,57 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:audit-comp-base-everest": {
+    "hash": "c5eaba55d889b996713fe10fb907997354b18716",
+    "bounty": true,
+    "source": true,
+    "name": "Audit Comp | Base Everest",
+    "url": "https://immunefi.com/bug-bounty/audit-comp-base-everest",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 250000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
+        "description": "Offchain components - v1.6.0-rc.9"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
+        "description": "Deployment and upgrade scripts for Base Sepolia"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
+        "description": "Implementation contracts - v8.5.0-rc.1, including the pause logic moved from SuperchainConfig into SystemConfig (PR #432)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674",
+        "description": "TEE attestation contracts: NitroValidator, CertManager and P384Verifier, including the libraries defined in this repository that those contracts use"
+      }
+    ],
+    "sc_total": 4,
+    "sc_ids": [
+      "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
+      "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
+      "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
+      "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674"
+    ],
+    "github_repos": [
+      "immunefi-team/audit-comp-base-everest-base",
+      "immunefi-team/audit-comp-base-everest-contract-deployments",
+      "immunefi-team/audit-comp-base-everest-contracts",
+      "immunefi-team/audit-comp-base-everest-nitro-validator"
+    ]
+  },
   "immunefi:raydium": {
     "hash": "881b23aa8bc2544da7578f30a7715194809948b1",
     "bounty": true,
@@ -24670,57 +24721,6 @@
       "instadapp/dsa-contracts",
       "instadapp/fluid-contracts-public",
       "instadapp/inst-governance"
-    ]
-  },
-  "immunefi:audit-comp-base-everest": {
-    "hash": "c5eaba55d889b996713fe10fb907997354b18716",
-    "bounty": true,
-    "source": true,
-    "name": "Audit Comp | Base Everest",
-    "url": "https://immunefi.com/bug-bounty/audit-comp-base-everest",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 250000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
-        "description": "Offchain components - v1.6.0-rc.9"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
-        "description": "Deployment and upgrade scripts for Base Sepolia"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
-        "description": "Implementation contracts - v8.5.0-rc.1, including the pause logic moved from SuperchainConfig into SystemConfig (PR #432)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674",
-        "description": "TEE attestation contracts: NitroValidator, CertManager and P384Verifier, including the libraries defined in this repository that those contracts use"
-      }
-    ],
-    "sc_total": 4,
-    "sc_ids": [
-      "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
-      "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
-      "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
-      "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674"
-    ],
-    "github_repos": [
-      "immunefi-team/audit-comp-base-everest-base",
-      "immunefi-team/audit-comp-base-everest-contract-deployments",
-      "immunefi-team/audit-comp-base-everest-contracts",
-      "immunefi-team/audit-comp-base-everest-nitro-validator"
     ]
   },
   "immunefi:enzymefinance": {
@@ -42185,26 +42185,6 @@
       "dodoex/dodo-limit-order"
     ]
   },
-  "hackenproof:dop-protocol": {
-    "hash": "2259ff1c95421074c30554ddbfdfcdedf8a9d842",
-    "bounty": true,
-    "source": false,
-    "name": "DOP Protocol",
-    "url": "https://hackenproof.com/programs/dop-protocol",
-    "platform": "hackenproof",
-    "bounty_min": 500,
-    "bounty_max": 300000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackenproof:doubleup-smart-contracts": {
     "hash": "a615d4794b5a4f54cc01c6423acf090de66d8e4a",
     "bounty": true,
@@ -42253,65 +42233,83 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:risc-zero-zkvm": {
-    "hash": "3debcf20f3c74c47949f520712fe5901e604ae43",
-    "bounty": false,
-    "source": true,
-    "name": "RISC Zero zkVM",
-    "url": "https://hackenproof.com/programs/risc-zero-zkvm",
-    "platform": "hackenproof",
-    "bounty_min": 250,
-    "bounty_max": 150000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/risc0/risc0/tree/main/risc0",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/risc0/risc0/tree/main/risc0"
-    ],
-    "github_repos": [
-      "risc0/risc0"
-    ]
-  },
-  "hackenproof:shapeshift": {
-    "hash": "61d7fd957bad72353146bc9e2bd1daf63ebe484a",
-    "bounty": false,
+  "hackenproof:u2staking-web": {
+    "hash": "8e29e0d4a21be9594ac328048e81ca5c5bef34a3",
+    "bounty": true,
     "source": false,
-    "name": "ShapeShift",
-    "url": "https://hackenproof.com/programs/shapeshift",
+    "name": "U2Staking Web",
+    "url": "https://hackenproof.com/programs/u2staking-web",
     "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 10000,
+    "bounty_min": 10,
+    "bounty_max": 3000,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
     "resp_eff": null,
     "bounty_days": null,
-    "live_status": "PAUSED",
+    "live_status": "LIVE",
     "sc_targets": [],
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:slush-wallet": {
-    "hash": "979636be4acf6643335e27d2ee4fa84d54297995",
+  "hackenproof:uacatsdivision-smart-contracts": {
+    "hash": "4ff22760802011cbd9bb876fdad6e4962a0f9c07",
+    "bounty": false,
+    "source": true,
+    "name": "UACatsDivision Smart Contracts",
+    "url": "https://hackenproof.com/programs/uacatsdivision-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5"
+    ],
+    "github_repos": []
+  },
+  "hackenproof:uacatsdivision-web": {
+    "hash": "9e510c8658b46fd2477afc2a112921b06e07b270",
+    "bounty": false,
+    "source": false,
+    "name": "UACatsDivision Web",
+    "url": "https://hackenproof.com/programs/uacatsdivision-web",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:dop-protocol": {
+    "hash": "2259ff1c95421074c30554ddbfdfcdedf8a9d842",
     "bounty": true,
     "source": false,
-    "name": "Slush Wallet",
-    "url": "https://hackenproof.com/programs/slush-wallet",
+    "name": "DOP Protocol",
+    "url": "https://hackenproof.com/programs/dop-protocol",
     "platform": "hackenproof",
-    "bounty_min": 1000,
-    "bounty_max": 30000,
+    "bounty_min": 500,
+    "bounty_max": 300000,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -46270,6 +46268,36 @@
       "risc0/risc0-ethereum"
     ]
   },
+  "hackenproof:risc-zero-zkvm": {
+    "hash": "3debcf20f3c74c47949f520712fe5901e604ae43",
+    "bounty": false,
+    "source": true,
+    "name": "RISC Zero zkVM",
+    "url": "https://hackenproof.com/programs/risc-zero-zkvm",
+    "platform": "hackenproof",
+    "bounty_min": 250,
+    "bounty_max": 150000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/risc0/risc0/tree/main/risc0",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/risc0/risc0/tree/main/risc0"
+    ],
+    "github_repos": [
+      "risc0/risc0"
+    ]
+  },
   "hackenproof:router-smart-contract": {
     "hash": "d8511d4785efe1145c085b46f42a37403b3a0b1a",
     "bounty": true,
@@ -46436,6 +46464,26 @@
       "castframework/smartcoin"
     ]
   },
+  "hackenproof:shapeshift": {
+    "hash": "61d7fd957bad72353146bc9e2bd1daf63ebe484a",
+    "bounty": false,
+    "source": false,
+    "name": "ShapeShift",
+    "url": "https://hackenproof.com/programs/shapeshift",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "hackenproof:shido-network-protocol": {
     "hash": "3525f9bad1bce8230d13844bae11db0b75f93f83",
     "bounty": true,
@@ -46465,6 +46513,26 @@
     "platform": "hackenproof",
     "bounty_min": 100,
     "bounty_max": 500,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:slush-wallet": {
+    "hash": "979636be4acf6643335e27d2ee4fa84d54297995",
+    "bounty": true,
+    "source": false,
+    "name": "Slush Wallet",
+    "url": "https://hackenproof.com/programs/slush-wallet",
+    "platform": "hackenproof",
+    "bounty_min": 1000,
+    "bounty_max": 30000,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -48214,74 +48282,6 @@
     "github_repos": [
       "hackenproof-public/turbos-clmm-public"
     ]
-  },
-  "hackenproof:u2staking-web": {
-    "hash": "8e29e0d4a21be9594ac328048e81ca5c5bef34a3",
-    "bounty": true,
-    "source": false,
-    "name": "U2Staking Web",
-    "url": "https://hackenproof.com/programs/u2staking-web",
-    "platform": "hackenproof",
-    "bounty_min": 10,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:uacatsdivision-smart-contracts": {
-    "hash": "4ff22760802011cbd9bb876fdad6e4962a0f9c07",
-    "bounty": false,
-    "source": true,
-    "name": "UACatsDivision Smart Contracts",
-    "url": "https://hackenproof.com/programs/uacatsdivision-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5"
-    ],
-    "github_repos": []
-  },
-  "hackenproof:uacatsdivision-web": {
-    "hash": "9e510c8658b46fd2477afc2a112921b06e07b270",
-    "bounty": false,
-    "source": false,
-    "name": "UACatsDivision Web",
-    "url": "https://hackenproof.com/programs/uacatsdivision-web",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
   },
   "hackenproof:ult-trade-stocks-and-crypto": {
     "hash": "2bd368e88393c9d7af0beac43ffde4bfedc1ba3d",
@@ -57366,7 +57366,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-11-29T16:45:27.457371+00:00",
+    "updated_at": "2026-11-29T17:15:26.499795+00:00",
     "total": 1902,
     "qualifying": 426,
     "external": 348,
