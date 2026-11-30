@@ -700,7 +700,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 95,
+    "resp_eff": 91,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1537,7 +1537,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 70,
+    "resp_eff": 71,
     "bounty_days": 139.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -1613,7 +1613,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 70,
+    "resp_eff": 71,
     "bounty_days": 467.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9898,7 +9898,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 790,
-    "resp_eff": 84,
+    "resp_eff": 85,
     "bounty_days": 1074.0,
     "sc_targets": [
       {
@@ -20015,6 +20015,156 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:hydration": {
+    "hash": "6e8396ae638ff2d3ff160fa17d1fa7e5364d30bc",
+    "bounty": true,
+    "source": true,
+    "name": "Hydration",
+    "url": "https://immunefi.com/bug-bounty/hydration",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 222222,
+    "bounty_ccy": "HDX",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/runtime/adapters/src/lib.rs",
+        "description": "adapters"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/asset-registry/src/lib.rs",
+        "description": "pallet-asset-registry"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/asset-registry/src/types.rs",
+        "description": "pallet-asset-registry"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/bonds/src/lib.rs",
+        "description": "pallet-bonds"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/circuit-breaker/src/lib.rs",
+        "description": "pallet-circuit-breaker"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/collator-rewards/src/lib.rs",
+        "description": "pallet-collator-rewards"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dca/src/lib.rs",
+        "description": "pallet-dca"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dca/src/types.rs",
+        "description": "pallet-dca"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dynamic-evm-fee/src/lib.rs",
+        "description": "pallet-dynamic-evm-fee"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dynamic-fees/src/lib.rs",
+        "description": "pallet-dynamic-fees"
+      }
+    ],
+    "sc_total": 73,
+    "sc_ids": [
+      "https://github.com/galacticcouncil/apps",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/dynamic_fees/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/dynamic_fees/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/ema/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/lbp/lbp.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/liquidity_mining/liquidity_mining.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool_subpools/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool_subpools/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/rate_limiter/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/stableswap/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/stableswap/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/staking/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/xyk/math.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/asset-registry/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/asset-registry/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/bonds/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/circuit-breaker/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/collator-rewards/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dca/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dca/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-evm-fee/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-fees/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-fees/src/traits.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-fees/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/ema-oracle/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/ema-oracle/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/evm-accounts/rpc/runtime-api/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/evm-accounts/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/lbp/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/lbp/src/trade_execution.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/lbp/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/liquidity-mining/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/liquidity-mining/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/nft/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/nft/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool-liquidity-mining/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/provider.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/router_execution.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/traits.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/otc/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/referrals/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/referrals/src/traits.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/route-executor/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/stableswap/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/stableswap/src/trade_execution.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/stableswap/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/integrations.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/traits.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/transaction-multi-payment/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/transaction-multi-payment/src/traits.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/transaction-pause/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xcm-rate-limiter/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/impls.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/trade_execution.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/types.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/adapters/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/hydradx/src/evm/evm_fee.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/hydradx/src/evm/permit.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/hydradx/src/evm/precompiles/multicurrency.rs",
+      "https://github.com/galacticcouncil/hydradx-node/blob/master/traits/src/lib.rs",
+      "https://github.com/galacticcouncil/hydradx-ui",
+      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/broadcast/src/lib.rs",
+      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/dispatcher/src/lib.rs",
+      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/liquidation/src/lib.rs",
+      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/otc-settlements/src/lib.rs",
+      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/xyk-liquidity-mining/src/lib.rs"
+    ],
+    "github_repos": [
+      "galacticcouncil/apps",
+      "galacticcouncil/hydradx-node",
+      "galacticcouncil/hydradx-ui",
+      "galacticcouncil/hydration-node"
+    ]
+  },
   "immunefi:ens": {
     "hash": "bd06067758dbc5619b74035e1677e9257dcbac15",
     "bounty": true,
@@ -21838,156 +21988,6 @@
       "offchainlabs/fund-distribution-contracts",
       "offchainlabs/nitro-contracts",
       "offchainlabs/token-bridge-contracts"
-    ]
-  },
-  "immunefi:hydration": {
-    "hash": "6e8396ae638ff2d3ff160fa17d1fa7e5364d30bc",
-    "bounty": true,
-    "source": true,
-    "name": "Hydration",
-    "url": "https://immunefi.com/bug-bounty/hydration",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 222222,
-    "bounty_ccy": "HDX",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/runtime/adapters/src/lib.rs",
-        "description": "adapters"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/asset-registry/src/lib.rs",
-        "description": "pallet-asset-registry"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/asset-registry/src/types.rs",
-        "description": "pallet-asset-registry"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/bonds/src/lib.rs",
-        "description": "pallet-bonds"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/circuit-breaker/src/lib.rs",
-        "description": "pallet-circuit-breaker"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/collator-rewards/src/lib.rs",
-        "description": "pallet-collator-rewards"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dca/src/lib.rs",
-        "description": "pallet-dca"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dca/src/types.rs",
-        "description": "pallet-dca"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dynamic-evm-fee/src/lib.rs",
-        "description": "pallet-dynamic-evm-fee"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/galacticcouncil/HydraDX-node/blob/master/pallets/dynamic-fees/src/lib.rs",
-        "description": "pallet-dynamic-fees"
-      }
-    ],
-    "sc_total": 73,
-    "sc_ids": [
-      "https://github.com/galacticcouncil/apps",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/dynamic_fees/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/dynamic_fees/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/ema/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/lbp/lbp.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/liquidity_mining/liquidity_mining.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool_subpools/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/omnipool_subpools/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/rate_limiter/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/stableswap/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/stableswap/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/staking/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/math/src/xyk/math.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/asset-registry/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/asset-registry/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/bonds/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/circuit-breaker/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/collator-rewards/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dca/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dca/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-evm-fee/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-fees/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-fees/src/traits.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/dynamic-fees/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/ema-oracle/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/ema-oracle/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/evm-accounts/rpc/runtime-api/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/evm-accounts/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/lbp/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/lbp/src/trade_execution.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/lbp/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/liquidity-mining/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/liquidity-mining/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/nft/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/nft/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool-liquidity-mining/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/provider.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/router_execution.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/traits.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/omnipool/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/otc/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/referrals/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/referrals/src/traits.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/route-executor/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/stableswap/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/stableswap/src/trade_execution.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/stableswap/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/integrations.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/traits.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/staking/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/transaction-multi-payment/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/transaction-multi-payment/src/traits.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/transaction-pause/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xcm-rate-limiter/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/impls.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/trade_execution.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/pallets/xyk/src/types.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/adapters/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/hydradx/src/evm/evm_fee.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/hydradx/src/evm/permit.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/runtime/hydradx/src/evm/precompiles/multicurrency.rs",
-      "https://github.com/galacticcouncil/hydradx-node/blob/master/traits/src/lib.rs",
-      "https://github.com/galacticcouncil/hydradx-ui",
-      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/broadcast/src/lib.rs",
-      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/dispatcher/src/lib.rs",
-      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/liquidation/src/lib.rs",
-      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/otc-settlements/src/lib.rs",
-      "https://github.com/galacticcouncil/hydration-node/blob/master/pallets/xyk-liquidity-mining/src/lib.rs"
-    ],
-    "github_repos": [
-      "galacticcouncil/apps",
-      "galacticcouncil/hydradx-node",
-      "galacticcouncil/hydradx-ui",
-      "galacticcouncil/hydration-node"
     ]
   },
   "immunefi:obyte": {
@@ -42014,6 +42014,149 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:myetherwallet": {
+    "hash": "c7e2185bb2117bdcb95756aeda01b3b1b285da74",
+    "bounty": true,
+    "source": true,
+    "name": "MyEtherWallet",
+    "url": "https://hackenproof.com/programs/myetherwallet",
+    "platform": "hackenproof",
+    "bounty_min": 350,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "WEB",
+        "identifier": "https://github.com/MyEtherWallet/MyEtherWallet/tree/feat/v7",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/myetherwallet/myetherwallet/tree/feat/v7"
+    ],
+    "github_repos": [
+      "myetherwallet/myetherwallet"
+    ]
+  },
+  "hackenproof:nado-smart-contracts": {
+    "hash": "0245263f327ea2ac91cce4f7131401244cf88359",
+    "bounty": true,
+    "source": true,
+    "name": "Nado Smart Contracts",
+    "url": "https://hackenproof.com/programs/nado-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 500000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/nadohq/nado-contracts",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/nadohq/nado-contracts"
+    ],
+    "github_repos": [
+      "nadohq/nado-contracts"
+    ]
+  },
+  "hackenproof:nado-web": {
+    "hash": "625152117079ff27994d2f744634c686b7a2b66f",
+    "bounty": true,
+    "source": false,
+    "name": "Nado Web",
+    "url": "https://hackenproof.com/programs/nado-web",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:zoomex-web-and-mobile": {
+    "hash": "ebb4a401c48a2bf287daf1bbbb9d72ba4f35ee59",
+    "bounty": true,
+    "source": false,
+    "name": "Zoomex Web & Mobile",
+    "url": "https://hackenproof.com/programs/zoomex-web-and-mobile",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:zynk-protocol": {
+    "hash": "438cba31a4a01a9a56fbc0aa2cb8b8aedf33885d",
+    "bounty": false,
+    "source": true,
+    "name": "Zynk Protocol",
+    "url": "https://hackenproof.com/programs/zynk-protocol",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 5000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/Zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-core",
+        "description": "The **Zynk Core** Solana Program is the primary on-chain component responsible for liquidity deployment, settlement, and governance within the Zynk Protocol.\r\n\r\nThe program manages:\r\n\r\n- Beneficiary and assets whitelisting\r\n- Liquidity deployment to beneficiaries\r\n- Partner settlement flows\r\n- Order lifecycle tracking\r\n- Governance and administrative actions\r\n- Protocol safety mechanisms\r\n\r\nAll operational logic is enforced through deterministic account constraints, cryptographic signature verification, and strict role-based authorization."
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/Zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-orbit",
+        "description": "**Zynk Orbit** is a Solana program responsible for managing liquidity provider (LP) fund flows within the Zynk Protocol. Its primary function is to securely move liquidity in and out of the Zynk ecosystem, bridging LP wallets and the ICV vaults or Zynk Operational Vault (ZOV) (and further whitelisted beneficiaries) in a controlled and auditable manner.\r\n\r\nThe yield computation logic resides off-chain (out-of-scope) and hence, there's no on-chain counterpart to it."
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/Zynklabs/audit-reports",
+        "description": "- Any and all issues already disclosed in the previous audit reports won't be considered."
+      }
+    ],
+    "sc_total": 3,
+    "sc_ids": [
+      "https://github.com/zynklabs/audit-reports",
+      "https://github.com/zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-core",
+      "https://github.com/zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-orbit"
+    ],
+    "github_repos": [
+      "zynklabs/audit-reports",
+      "zynklabs/zynk-protocol-solana-programs.public"
+    ]
+  },
   "hackenproof:deepfi-trade": {
     "hash": "d5a559a6a65151fa4c615246d6de864300eaa6e6",
     "bounty": true,
@@ -44999,86 +45142,6 @@
     "platform": "hackenproof",
     "bounty_min": 1100,
     "bounty_max": 1100,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:myetherwallet": {
-    "hash": "c7e2185bb2117bdcb95756aeda01b3b1b285da74",
-    "bounty": true,
-    "source": true,
-    "name": "MyEtherWallet",
-    "url": "https://hackenproof.com/programs/myetherwallet",
-    "platform": "hackenproof",
-    "bounty_min": 350,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "WEB",
-        "identifier": "https://github.com/MyEtherWallet/MyEtherWallet/tree/feat/v7",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/myetherwallet/myetherwallet/tree/feat/v7"
-    ],
-    "github_repos": [
-      "myetherwallet/myetherwallet"
-    ]
-  },
-  "hackenproof:nado-smart-contracts": {
-    "hash": "0245263f327ea2ac91cce4f7131401244cf88359",
-    "bounty": true,
-    "source": true,
-    "name": "Nado Smart Contracts",
-    "url": "https://hackenproof.com/programs/nado-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 500000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/nadohq/nado-contracts",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/nadohq/nado-contracts"
-    ],
-    "github_repos": [
-      "nadohq/nado-contracts"
-    ]
-  },
-  "hackenproof:nado-web": {
-    "hash": "625152117079ff27994d2f744634c686b7a2b66f",
-    "bounty": true,
-    "source": false,
-    "name": "Nado Web",
-    "url": "https://hackenproof.com/programs/nado-web",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 10000,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -49401,69 +49464,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "hackenproof:zoomex-web-and-mobile": {
-    "hash": "ebb4a401c48a2bf287daf1bbbb9d72ba4f35ee59",
-    "bounty": true,
-    "source": false,
-    "name": "Zoomex Web & Mobile",
-    "url": "https://hackenproof.com/programs/zoomex-web-and-mobile",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:zynk-protocol": {
-    "hash": "438cba31a4a01a9a56fbc0aa2cb8b8aedf33885d",
-    "bounty": false,
-    "source": true,
-    "name": "Zynk Protocol",
-    "url": "https://hackenproof.com/programs/zynk-protocol",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 5000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-core",
-        "description": "The **Zynk Core** Solana Program is the primary on-chain component responsible for liquidity deployment, settlement, and governance within the Zynk Protocol.\r\n\r\nThe program manages:\r\n\r\n- Beneficiary and assets whitelisting\r\n- Liquidity deployment to beneficiaries\r\n- Partner settlement flows\r\n- Order lifecycle tracking\r\n- Governance and administrative actions\r\n- Protocol safety mechanisms\r\n\r\nAll operational logic is enforced through deterministic account constraints, cryptographic signature verification, and strict role-based authorization."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-orbit",
-        "description": "**Zynk Orbit** is a Solana program responsible for managing liquidity provider (LP) fund flows within the Zynk Protocol. Its primary function is to securely move liquidity in and out of the Zynk ecosystem, bridging LP wallets and the ICV vaults or Zynk Operational Vault (ZOV) (and further whitelisted beneficiaries) in a controlled and auditable manner.\r\n\r\nThe yield computation logic resides off-chain (out-of-scope) and hence, there's no on-chain counterpart to it."
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/Zynklabs/audit-reports",
-        "description": "- Any and all issues already disclosed in the previous audit reports won't be considered."
-      }
-    ],
-    "sc_total": 3,
-    "sc_ids": [
-      "https://github.com/zynklabs/audit-reports",
-      "https://github.com/zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-core",
-      "https://github.com/zynklabs/zynk-protocol-solana-programs.public/tree/main/programs/zynk-orbit"
-    ],
-    "github_repos": [
-      "zynklabs/audit-reports",
-      "zynklabs/zynk-protocol-solana-programs.public"
-    ]
   },
   "cantina:01da0370-eacb-48a2-a2df-3aa44f7bc838": {
     "hash": "19782609020423324cf26c0603eed0c32f1fe0ba",
@@ -57746,7 +57746,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-11-30T08:14:52.617651+00:00",
+    "updated_at": "2026-11-30T08:41:13.733422+00:00",
     "total": 1912,
     "qualifying": 425,
     "external": 357,
