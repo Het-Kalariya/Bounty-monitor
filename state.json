@@ -4680,7 +4680,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 64,
+    "resp_eff": 66,
     "bounty_days": 46.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -6827,7 +6827,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 58,
+    "resp_eff": 59,
     "bounty_days": 266.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7834,7 +7834,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 91,
+    "resp_eff": 92,
     "bounty_days": 406.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8120,7 +8120,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 66,
+    "resp_eff": 67,
     "bounty_days": 588.0,
     "sc_targets": [
       {
@@ -8185,7 +8185,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 84,
+    "resp_eff": 85,
     "bounty_days": 95.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9191,7 +9191,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 35,
+    "resp_eff": 33,
     "bounty_days": 588.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -20025,6 +20025,57 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:audit-comp-base-everest": {
+    "hash": "c5eaba55d889b996713fe10fb907997354b18716",
+    "bounty": true,
+    "source": true,
+    "name": "Audit Comp | Base Everest",
+    "url": "https://immunefi.com/bug-bounty/audit-comp-base-everest",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 250000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
+        "description": "Offchain components - v1.6.0-rc.9"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
+        "description": "Deployment and upgrade scripts for Base Sepolia"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
+        "description": "Implementation contracts - v8.5.0-rc.1, including the pause logic moved from SuperchainConfig into SystemConfig (PR #432)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674",
+        "description": "TEE attestation contracts: NitroValidator, CertManager and P384Verifier, including the libraries defined in this repository that those contracts use"
+      }
+    ],
+    "sc_total": 4,
+    "sc_ids": [
+      "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
+      "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
+      "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
+      "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674"
+    ],
+    "github_repos": [
+      "immunefi-team/audit-comp-base-everest-base",
+      "immunefi-team/audit-comp-base-everest-contract-deployments",
+      "immunefi-team/audit-comp-base-everest-contracts",
+      "immunefi-team/audit-comp-base-everest-nitro-validator"
+    ]
+  },
   "immunefi:zksync-os": {
     "hash": "aea549edb6146ae69ea170f5e0ea156afe9d145d",
     "bounty": true,
@@ -21611,57 +21662,6 @@
       "ensdomains/ens-metadata-service",
       "ensdomains/ensdomains-landing",
       "ensdomains/metadata-service-v2"
-    ]
-  },
-  "immunefi:audit-comp-base-everest": {
-    "hash": "c5eaba55d889b996713fe10fb907997354b18716",
-    "bounty": true,
-    "source": true,
-    "name": "Audit Comp | Base Everest",
-    "url": "https://immunefi.com/bug-bounty/audit-comp-base-everest",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 250000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
-        "description": "Offchain components - v1.6.0-rc.9"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
-        "description": "Deployment and upgrade scripts for Base Sepolia"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
-        "description": "Implementation contracts - v8.5.0-rc.1, including the pause logic moved from SuperchainConfig into SystemConfig (PR #432)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674",
-        "description": "TEE attestation contracts: NitroValidator, CertManager and P384Verifier, including the libraries defined in this repository that those contracts use"
-      }
-    ],
-    "sc_total": 4,
-    "sc_ids": [
-      "https://github.com/immunefi-team/audit-comp-base-everest-base/tree/689054ee14933cb2ee5bd54eadcd8dacbe1cc517",
-      "https://github.com/immunefi-team/audit-comp-base-everest-contract-deployments/tree/e6797dfd6ac03b35d0ddd7eb369ab94bbc5fcd31",
-      "https://github.com/immunefi-team/audit-comp-base-everest-contracts/tree/b9b76d97dca3c420098f597ebc65bee4f28001b7",
-      "https://github.com/immunefi-team/audit-comp-base-everest-nitro-validator/tree/0ea0d12366b4fa44f9e07e4755f2ad36561cb674"
-    ],
-    "github_repos": [
-      "immunefi-team/audit-comp-base-everest-base",
-      "immunefi-team/audit-comp-base-everest-contract-deployments",
-      "immunefi-team/audit-comp-base-everest-contracts",
-      "immunefi-team/audit-comp-base-everest-nitro-validator"
     ]
   },
   "immunefi:raydium": {
@@ -57771,7 +57771,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-01T11:24:03.048019+00:00",
+    "updated_at": "2026-12-01T12:34:06.577877+00:00",
     "total": 1918,
     "qualifying": 427,
     "external": 359,
