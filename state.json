@@ -1979,7 +1979,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 75,
+    "resp_eff": 76,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -2767,7 +2767,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 91,
+    "resp_eff": 92,
     "bounty_days": 372.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8063,7 +8063,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 19958,
-    "resp_eff": 86,
+    "resp_eff": 87,
     "bounty_days": 2029.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -41396,6 +41396,36 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:corda-smart-contracts": {
+    "hash": "d5b8b7f3657589b1dc83f62c7f6ee7b8fd0bfa5c",
+    "bounty": true,
+    "source": true,
+    "name": "Corda Smart Contracts",
+    "url": "https://hackenproof.com/programs/corda-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 20000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/hackenproof-public/corda-protocol-mvp",
+        "description": "Request access to the code via Discord"
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/hackenproof-public/corda-protocol-mvp"
+    ],
+    "github_repos": [
+      "hackenproof-public/corda-protocol-mvp"
+    ]
+  },
   "hackenproof:core": {
     "hash": "67c7cdc69940a18cf3a5725324116c7961f440dd",
     "bounty": true,
@@ -42292,50 +42322,6 @@
       "dodoex/dodo-v3"
     ]
   },
-  "hackenproof:exzo-network-protocol": {
-    "hash": "fe9de9bf9570e1e2b78b1c5fc6a6040d670e80e6",
-    "bounty": true,
-    "source": true,
-    "name": "Exzo Network Protocol",
-    "url": "https://hackenproof.com/programs/exzo-network-protocol",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 100000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/ExzoNetwork/Exzo-Network-Blockchain",
-        "description": ""
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/ExzoNetwork/exzo-network-web3.js",
-        "description": ""
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/ExzoNetwork/Exzo-Network-account-sponsor",
-        "description": ""
-      }
-    ],
-    "sc_total": 3,
-    "sc_ids": [
-      "https://github.com/exzonetwork/exzo-network-account-sponsor",
-      "https://github.com/exzonetwork/exzo-network-blockchain",
-      "https://github.com/exzonetwork/exzo-network-web3.js"
-    ],
-    "github_repos": [
-      "exzonetwork/exzo-network-account-sponsor",
-      "exzonetwork/exzo-network-blockchain",
-      "exzonetwork/exzo-network-web3.js"
-    ]
-  },
   "hackenproof:dodofeerouteproxy-smart-contract": {
     "hash": "f12d701eadb4bf7324e76146292d1a91853a1fcf",
     "bounty": true,
@@ -42711,6 +42697,50 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "hackenproof:exzo-network-protocol": {
+    "hash": "fe9de9bf9570e1e2b78b1c5fc6a6040d670e80e6",
+    "bounty": true,
+    "source": true,
+    "name": "Exzo Network Protocol",
+    "url": "https://hackenproof.com/programs/exzo-network-protocol",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 100000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/ExzoNetwork/Exzo-Network-Blockchain",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/ExzoNetwork/exzo-network-web3.js",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/ExzoNetwork/Exzo-Network-account-sponsor",
+        "description": ""
+      }
+    ],
+    "sc_total": 3,
+    "sc_ids": [
+      "https://github.com/exzonetwork/exzo-network-account-sponsor",
+      "https://github.com/exzonetwork/exzo-network-blockchain",
+      "https://github.com/exzonetwork/exzo-network-web3.js"
+    ],
+    "github_repos": [
+      "exzonetwork/exzo-network-account-sponsor",
+      "exzonetwork/exzo-network-blockchain",
+      "exzonetwork/exzo-network-web3.js"
+    ]
   },
   "hackenproof:exzo-network-wallet": {
     "hash": "08e2f0d590ec2e56ed6622abe6f941f213fd8566",
@@ -46199,6 +46229,46 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:redstone-settle-smart-contracts-api-webapp": {
+    "hash": "e4ad6b6e08583a5dd0794821aa64cf6afa44698c",
+    "bounty": true,
+    "source": true,
+    "name": "RedStone Settle Smart Contracts, API, Webapp",
+    "url": "https://hackenproof.com/programs/redstone-settle-smart-contracts-api-webapp",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 50000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "SnapMidas",
+        "description": "address: [link](https://etherscan.io/address/0xdEEF55CD91aDb852fC6F7eb50a2411696Fd292Fe)\r\ncode: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapMidas.sol)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "SnapOpenEden",
+        "description": "address: [link](https://etherscan.io/address/0x4e8e43608e0a07BC8335f768a02571314F76a734)\r\ncode: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapOpenEden.sol)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "Base code used by both:",
+        "description": "- RedeemingSnap.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/RedeemingSnap.sol)\r\n- SettleNativeAtomicProvider.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SettleNativeAtomicProvider.sol)\r\n- SettleNativeAtomicProviderStorageV1.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SettleNativeAtomicProviderStorageV1.sol)"
+      }
+    ],
+    "sc_total": 3,
+    "sc_ids": [
+      "base code used by both:",
+      "snapmidas",
+      "snapopeneden"
+    ],
+    "github_repos": []
+  },
   "hackenproof:redstone-smart-contracts": {
     "hash": "6610d22c37e0bad11870f6965bb591439c7ae526",
     "bounty": true,
@@ -48272,6 +48342,54 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:u2staking-web": {
+    "hash": "8e29e0d4a21be9594ac328048e81ca5c5bef34a3",
+    "bounty": true,
+    "source": false,
+    "name": "U2Staking Web",
+    "url": "https://hackenproof.com/programs/u2staking-web",
+    "platform": "hackenproof",
+    "bounty_min": 10,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:uacatsdivision-smart-contracts": {
+    "hash": "4ff22760802011cbd9bb876fdad6e4962a0f9c07",
+    "bounty": false,
+    "source": true,
+    "name": "UACatsDivision Smart Contracts",
+    "url": "https://hackenproof.com/programs/uacatsdivision-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5"
+    ],
+    "github_repos": []
+  },
   "hackenproof:trustee-plus-web-and-mobile": {
     "hash": "03dd95ac2868a118a6caa62ddc2260b4bb5e9f46",
     "bounty": true,
@@ -48381,54 +48499,6 @@
     "github_repos": [
       "hackenproof-public/turbos-clmm-public"
     ]
-  },
-  "hackenproof:u2staking-web": {
-    "hash": "8e29e0d4a21be9594ac328048e81ca5c5bef34a3",
-    "bounty": true,
-    "source": false,
-    "name": "U2Staking Web",
-    "url": "https://hackenproof.com/programs/u2staking-web",
-    "platform": "hackenproof",
-    "bounty_min": 10,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:uacatsdivision-smart-contracts": {
-    "hash": "4ff22760802011cbd9bb876fdad6e4962a0f9c07",
-    "bounty": false,
-    "source": true,
-    "name": "UACatsDivision Smart Contracts",
-    "url": "https://hackenproof.com/programs/uacatsdivision-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5"
-    ],
-    "github_repos": []
   },
   "hackenproof:uacatsdivision-web": {
     "hash": "9e510c8658b46fd2477afc2a112921b06e07b270",
@@ -57739,11 +57809,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-01T09:33:35.150695+00:00",
-    "total": 1918,
-    "qualifying": 425,
+    "updated_at": "2026-12-01T10:07:04.045695+00:00",
+    "total": 1920,
+    "qualifying": 427,
     "external": 359,
-    "blockchain": 362,
+    "blockchain": 364,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [
@@ -57838,6 +57908,7 @@
         "coinsbit",
         "coinstore",
         "coinw-web-and-mobile",
+        "corda-smart-contracts",
         "core",
         "cronos-blockchain-protocols",
         "cronos-smart-contracts",
@@ -58180,12 +58251,14 @@
       "federacy": false,
       "immunefi": true,
       "hackenproof": true,
-      "cantina": true,
-      "sherlock": true,
+      "cantina": false,
+      "sherlock": false,
       "chaos": true
     },
     "stale": [
-      "federacy"
+      "federacy",
+      "cantina",
+      "sherlock"
     ]
   }
 }
