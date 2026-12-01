@@ -1,60 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T13:10:29.672026+00:00",
-    "event": "scope_updated",
-    "platform": "hackenproof",
-    "handle": "citrea-protocol-and-smart-contracts",
-    "name": "Citrea Protocol & Smart Contracts",
-    "url": "https://hackenproof.com/programs/citrea-protocol-and-smart-contracts",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/chainwayxyz/citrea/releases/latest",
-        "description": "Blockchain/DLT - Node / protocol codebase"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/chainwayxyz/clementine/releases/latest",
-        "description": "Blockchain/DLT - Clementine codebase: bridge operator, verifiers, aggregator, watchtower; BitVM-verified circuit"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/chainwayxyz/clementine-cli",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.mainnet.citrea.xyz/address/0x3100000000000000000000000000000000000002",
-        "description": "System Contracts Bridge Proxy"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.mainnet.citrea.xyz/address/0x3100000000000000000000000000000000000003",
-        "description": "System Contracts Base Fee Vault Proxy"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.mainnet.citrea.xyz/address/0x3100000000000000000000000000000000000004",
-        "description": "System Contracts L1 Fee Vault Proxy"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.mainnet.citrea.xyz/address/0x3100000000000000000000000000000000000005",
-        "description": "System Contracts Priority Fee Vault Proxy"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.mainnet.citrea.xyz/address/0x3100000000000000000000000000000000000006",
-        "description": "System Contracts WCBTC"
-      }
-    ],
-    "added": [
-      "https://basescan.org/address/0x11030f79109269d796fd0fb956d6244e502757f7"
-    ],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-06T17:09:26.871588+00:00",
     "event": "scope_updated",
     "platform": "immunefi",
@@ -7156,6 +7101,80 @@
     ],
     "added": [],
     "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-01T13:04:20.469054+00:00",
+    "event": "scope_updated",
+    "platform": "immunefi",
+    "handle": "zksync-os",
+    "name": "ZKsync OS",
+    "url": "https://immunefi.com/bug-bounty/zksync-os",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://zksync.io",
+        "description": "Primacy of Impact"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/upgrades/V34UpgradeZKsyncOS.sol",
+        "description": "V34UpgradeZKsyncOS"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/state-transition/verifiers/ZKsyncOSVerifierPlonk.sol",
+        "description": "ZKsyncOSVerifierPlonk"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/state-transition/verifiers/ZKsyncOSVerifier.sol",
+        "description": "ZKsyncOSVerifier"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/state-transition/verifiers/ZiskVerifier.sol",
+        "description": "ZiskVerifier"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/state-transition/verifiers/PilfflonkVerifier.sol",
+        "description": "PilfflonkVerifier"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/state-transition/verifiers/MultiProofVerifier.sol",
+        "description": "MultiProofVerifier"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/matter-labs/era-contracts/blob/017756c876146a7da84703493226712af955d381/l1-contracts/contracts/state-transition/validators/ValidatorTimelock.sol",
+        "description": "ValidatorTimelock"
+      }
+    ],
+    "added": [],
+    "removed": [
+      "https://github.com/matter-labs/airbender-platform/tree/a350ee3e08bef4cbe2b7bc968966bee45bc98a17/crates/airbender-crypto",
+      "https://github.com/matter-labs/airbender-platform/tree/a350ee3e08bef4cbe2b7bc968966bee45bc98a17/crates/airbender-guest",
+      "https://github.com/matter-labs/airbender-platform/tree/a350ee3e08bef4cbe2b7bc968966bee45bc98a17/crates/airbender-rt",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/da-contracts/contracts/blobsl1davalidatorzksyncos.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/da-contracts/contracts/da-layers/avail/availl1davalidator.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/da-contracts/contracts/eip7702checker.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/da-contracts/contracts/rollupl1davalidator.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/atomic-interop/atomicflowmanager.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/atomic-interop/l2interopcommitmenttree.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/asset-router/l1assetrouter.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/asset-router/l2assetrouter.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/asset-tracker/l2assettracker.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/bridgedstandarderc20.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/l1nullifier.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/l2wrappedbasetoken.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/ntv/l1nativetokenvault.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/ntv/l2nativetokenvaultzkos.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/bridge/upgradeablebeacondeployer.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/core/bridgehub/l1bridgehub.sol",
+      "https://github.com/matter-labs/era-contracts/blob/e8e5d893b74363f9ef47bb139c06e78663ad17ed/l1-contracts/contracts/core/bridgehub/l2bridgehub.sol"
+    ],
     "github_repos": []
   }
 ]
