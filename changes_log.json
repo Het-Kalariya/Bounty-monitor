@@ -1,61 +1,5 @@
 [
   {
-    "timestamp": "2026-10-07T08:44:41.961182+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "folksfinance",
-    "name": "Folks Finance",
-    "url": "https://immunefi.com/bug-bounty/folksfinance",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/971350278",
-        "description": "Pool Manager"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/971353536",
-        "description": "Deposits Escrow"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/971368268",
-        "description": "ALGO Pool"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/2611131944",
-        "description": "xALGO Pool"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/971372237",
-        "description": "USDC Pool"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/971373361",
-        "description": "goBTC Pool"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/1258524099",
-        "description": "SILVER$ Pool"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://lora.algokit.io/mainnet/application/1258515734",
-        "description": "GOLD$ Pool"
-      }
-    ],
-    "added": [],
-    "removed": [
-      "https://lora.algokit.io/mainnet/application/1202382736",
-      "https://lora.algokit.io/mainnet/application/1202382829"
-    ],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-08T11:54:00.837282+00:00",
     "event": "scope_updated",
     "platform": "immunefi",
@@ -7181,6 +7125,59 @@
       "https://polygonscan.com/address/0xa749f605d93b3efcc207c54270d83c6e8fa70ff8#code",
       "https://polygonscan.com/address/0xbcb1bac84b5bcab350c89c50adc9064ed15a4485#code"
     ],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-03T16:20:34.921944+00:00",
+    "event": "new_program",
+    "platform": "immunefi",
+    "handle": "rysk-finance",
+    "name": "Rysk",
+    "url": "https://immunefi.com/bug-bounty/rysk-finance",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x24a44f1dc25540c62c1196FfC297dFC951C91aB4#code",
+        "description": "HyperEVM \u00b7 MarginPool (V12): holds all V12 option collateral"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x8C8bcb6D2c0E31c5789253EcC8431cA6209B4E35#code",
+        "description": "HyperEVM \u00b7 Rysk (operator contract): authorized caller that settles RFQ trades, transfers, redemptions and settlement"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x691a5fc3a81a144e36c6C4fBCa1fC82843c80d0d#code",
+        "description": "HyperEVM \u00b7 MMarket: market-maker deposits that pay premiums"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x84d84e481b49b8bc5a55f17aaf8181c21a29b212#code",
+        "description": "HyperEVM \u00b7 Controller: entry point for every option action"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://repo.sourcify.dev/999/0x577b846A95711015769452F7f29d8054Cf087964",
+        "description": "HyperEVM \u00b7 ControllerLogic (proxy): redeem, settle and physical settlement logic"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://repo.sourcify.dev/999/0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6",
+        "description": "HyperEVM \u00b7 ControllerLogic implementation 0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6 (behind the HyperEVM ControllerLogic proxy, verified source)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://repo.sourcify.dev/999/0x664aD80F6891cD663228Dc9d1510a6A5Db57e815",
+        "description": "HyperEVM \u00b7 Oracle: expiry prices used for settlement, and the pricers it names"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x9219ad4bfe15d2a65d96e935aa75f645aa6b9f22#code",
+        "description": "HyperEVM \u00b7 MarginCalculator: margin and payout calculation"
+      }
+    ],
+    "added": [],
+    "removed": [],
     "github_repos": []
   }
 ]
