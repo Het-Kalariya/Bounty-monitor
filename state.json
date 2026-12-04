@@ -306,7 +306,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 84,
+    "resp_eff": 85,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -1399,7 +1399,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 42,
+    "resp_eff": 46,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1746,7 +1746,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 83,
+    "resp_eff": 78,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -8185,7 +8185,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 885102,
-    "resp_eff": 78,
+    "resp_eff": 77,
     "bounty_days": 212.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8356,7 +8356,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 29212,
-    "resp_eff": 73,
+    "resp_eff": 74,
     "bounty_days": 1484.0,
     "sc_targets": [
       {
@@ -8417,25 +8417,6 @@
     "domains": 2297,
     "resp_eff": 63,
     "bounty_days": 807.0,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackerone:stellar": {
-    "hash": "97d170e1550eee4afc0af065b78cda302a97674c",
-    "bounty": false,
-    "source": false,
-    "name": "Stellar.org",
-    "url": "https://hackerone.com/stellar",
-    "platform": "hackerone",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": 95,
-    "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
     "sc_ids": [],
@@ -8529,7 +8510,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 5,
+    "resp_eff": 4,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -20058,6 +20039,50 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "immunefi:aleo": {
+    "hash": "e66617ff1baca612b2fbdfe73ffb2b59d5bde7f8",
+    "bounty": true,
+    "source": true,
+    "name": "Aleo",
+    "url": "https://immunefi.com/bug-bounty/aleo",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 30000,
+    "bounty_ccy": "USDCx",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/aleo-labs-protocol/snarkVM",
+        "description": "snarkVM"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/aleo-labs-protocol/snarkOS",
+        "description": "snarkOS"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/aleo-labs-protocol/leo",
+        "description": "Leo compiler"
+      }
+    ],
+    "sc_total": 3,
+    "sc_ids": [
+      "https://github.com/aleo-labs-protocol/leo",
+      "https://github.com/aleo-labs-protocol/snarkos",
+      "https://github.com/aleo-labs-protocol/snarkvm"
+    ],
+    "github_repos": [
+      "aleo-labs-protocol/leo",
+      "aleo-labs-protocol/snarkos",
+      "aleo-labs-protocol/snarkvm"
+    ]
   },
   "immunefi:twyne": {
     "hash": "cdd0f115decc10fed6c94186b9b3c3375900790f",
@@ -56912,11 +56937,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-04T09:34:53.974121+00:00",
+    "updated_at": "2026-12-04T10:05:08.367401+00:00",
     "total": 1916,
-    "qualifying": 386,
+    "qualifying": 387,
     "external": 355,
-    "blockchain": 322,
+    "blockchain": 323,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [
