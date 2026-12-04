@@ -2268,7 +2268,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 68,
+    "resp_eff": 69,
     "bounty_days": 112.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3578,7 +3578,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 95,
+    "resp_eff": 100,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -20078,6 +20078,78 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:stacks": {
+    "hash": "9511b3828751141f67d22317a784c4213d9e7f3b",
+    "bounty": true,
+    "source": true,
+    "name": "Stacks",
+    "url": "https://immunefi.com/bug-bounty/stacks",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 250000,
+    "bounty_ccy": "STX",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stacks-common",
+        "description": "Main Stacks blockchain repository"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stacks-node/src",
+        "description": "Node implementation"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stackslib",
+        "description": "Blockchain shared libraries"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/costs.clar",
+        "description": "Costs contract"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/lockup.clar",
+        "description": "Lockup contract"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/pox-5.clar",
+        "description": "POX contract"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stacks-signer",
+        "description": "Signer implementation"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/clarity",
+        "description": "Clarity VM implementation"
+      }
+    ],
+    "sc_total": 8,
+    "sc_ids": [
+      "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/costs.clar",
+      "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/lockup.clar",
+      "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/pox-5.clar",
+      "https://github.com/stacks-network/stacks-core/tree/main/clarity",
+      "https://github.com/stacks-network/stacks-core/tree/main/stacks-common",
+      "https://github.com/stacks-network/stacks-core/tree/main/stacks-node/src",
+      "https://github.com/stacks-network/stacks-core/tree/main/stacks-signer",
+      "https://github.com/stacks-network/stacks-core/tree/main/stackslib"
+    ],
+    "github_repos": [
+      "stacks-network/stacks-core"
+    ]
+  },
   "immunefi:aster": {
     "hash": "54ba600bfefa2fbda4761151caf26733f3e30dc3",
     "bounty": true,
@@ -20444,78 +20516,6 @@
       "pancakeswap/infinity-universal-router",
       "pancakeswap/pancake-swap-periphery",
       "pancakeswap/pancake-v3-contracts"
-    ]
-  },
-  "immunefi:stacks": {
-    "hash": "9511b3828751141f67d22317a784c4213d9e7f3b",
-    "bounty": true,
-    "source": true,
-    "name": "Stacks",
-    "url": "https://immunefi.com/bug-bounty/stacks",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 250000,
-    "bounty_ccy": "STX",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stacks-common",
-        "description": "Main Stacks blockchain repository"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stacks-node/src",
-        "description": "Node implementation"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stackslib",
-        "description": "Blockchain shared libraries"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/costs.clar",
-        "description": "Costs contract"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/lockup.clar",
-        "description": "Lockup contract"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/pox-5.clar",
-        "description": "POX contract"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/stacks-signer",
-        "description": "Signer implementation"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/stacks-network/stacks-core/tree/main/clarity",
-        "description": "Clarity VM implementation"
-      }
-    ],
-    "sc_total": 8,
-    "sc_ids": [
-      "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/costs.clar",
-      "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/lockup.clar",
-      "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/pox-5.clar",
-      "https://github.com/stacks-network/stacks-core/tree/main/clarity",
-      "https://github.com/stacks-network/stacks-core/tree/main/stacks-common",
-      "https://github.com/stacks-network/stacks-core/tree/main/stacks-node/src",
-      "https://github.com/stacks-network/stacks-core/tree/main/stacks-signer",
-      "https://github.com/stacks-network/stacks-core/tree/main/stackslib"
-    ],
-    "github_repos": [
-      "stacks-network/stacks-core"
     ]
   },
   "immunefi:yearnfinance": {
@@ -56975,7 +56975,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-04T12:05:53.453660+00:00",
+    "updated_at": "2026-12-04T12:36:07.613520+00:00",
     "total": 1918,
     "qualifying": 387,
     "external": 355,
