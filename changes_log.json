@@ -1,60 +1,5 @@
 [
   {
-    "timestamp": "2026-10-15T09:53:55.305869+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "1inch-aqua",
-    "name": "1inch - Aqua",
-    "url": "https://immunefi.com/bug-bounty/1inch-aqua",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/aqua/blob/v1.0.0/src/Aqua.sol",
-        "description": "Aqua - src/Aqua.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/aqua/blob/v1.0.0/src/AquaRouter.sol",
-        "description": "Aqua - src/AquaRouter.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/aqua/blob/v1.0.0/src/libs/Balance.sol",
-        "description": "Aqua - src/libs/Balances.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/swap-vm/blob/v1.0.2/src/SwapVM.sol",
-        "description": "Swap VM - src/SwapVM.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/swap-vm/blob/v1.0.2/src/instructions/Balances.sol",
-        "description": "Swap VM - src/instructions/Balances.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/swap-vm/blob/v1.0.2/src/instructions/Controls.sol",
-        "description": "Swap VM - src/instructions/Controls.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/swap-vm/blob/v1.0.2/src/instructions/Decay.sol",
-        "description": "Swap VM - src/instructions/Decay.sol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/swap-vm/blob/v1.0.2/src/instructions/Extruction.sol",
-        "description": "Swap VM - src/instructions/Extruction.sol - new"
-      }
-    ],
-    "added": [],
-    "removed": [
-      "https://github.com/1inch/swap-vm/blob/main/src/routers/aquaswapvmrouter.sol"
-    ],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-15T09:53:56.925237+00:00",
     "event": "scope_updated",
     "platform": "immunefi",
@@ -6854,6 +6799,34 @@
       "https://bscscan.com/address/0xdf5a8e190cf63d74a4ec743253fa26d4c7539be8",
       "https://bscscan.com/address/0xf920018fc69515102b915a543dfefbc837c3f9e6"
     ],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-07T22:05:40.035051+00:00",
+    "event": "new_program",
+    "platform": "hackerone",
+    "handle": "basecamp",
+    "name": "Basecamp",
+    "url": "https://hackerone.com/basecamp",
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/basecamp/once-campfire",
+        "description": "[Campfire](https://once.com/campfire) is an installable, self-hosted group chat system designed, built, and backed by 37signals.\n\nhttps://once.com/campfire"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/basecamp/trix",
+        "description": "[Trix](https://trix-editor.org/) is a rich text editor used in HEY. \n\nFindings in Trix that are reproducible in HEY are eligible for bounties, but other issues that are mitigated in HEY and only reproducible in standalone Trix or in a different app setting are not eligible for bounty. "
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/basecamp/writebook",
+        "description": "[Writebook](https://once.com/writebook) is an installable, self-hosted app to publish your own books on the web. \n\nhttps://once.com/writebook"
+      }
+    ],
+    "added": [],
+    "removed": [],
     "github_repos": []
   }
 ]
