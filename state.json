@@ -886,7 +886,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 74,
+    "resp_eff": 71,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1228,7 +1228,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 88,
+    "resp_eff": 89,
     "bounty_days": 345.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -1589,7 +1589,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 78,
+    "resp_eff": 80,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -3830,7 +3830,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 60,
+    "resp_eff": 61,
     "bounty_days": 831.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7149,7 +7149,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 1267,
-    "resp_eff": 78,
+    "resp_eff": 77,
     "bounty_days": 1682.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7281,7 +7281,7 @@
     "github_repos": []
   },
   "hackerone:urbancompany": {
-    "hash": "a27be1447aa5d40c5b3237c19d429bc548bdf81a",
+    "hash": "4bdf8d3020219dd88987a8b0237966b3974ee710",
     "bounty": true,
     "source": false,
     "name": "Urban Company",
@@ -8152,7 +8152,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 93,
+    "resp_eff": 94,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -8388,6 +8388,63 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "hackerone:weblate": {
+    "hash": "989c0800e0227ee63d3e653b408b385f107e889d",
+    "bounty": false,
+    "source": true,
+    "name": "Weblate",
+    "url": "https://hackerone.com/weblate",
+    "platform": "hackerone",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": 94,
+    "bounty_days": null,
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/WeblateOrg/docker",
+        "description": "Includes the Weblate Docker container source and published container images. Operator-supplied environment variables, container arguments, and mounted configuration are trusted deployment inputs; their ability to configure the deployment is not itself a vulnerability."
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/WeblateOrg/translation-finder",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/WeblateOrg/weblate",
+        "description": "Includes Weblate source code and published Weblate release artifacts. Evaluate findings against the threat model for the affected release: https://docs.weblate.org/en/latest/security/threat-model.html"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/WeblateOrg/website",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/WeblateOrg/wlc",
+        "description": "Evaluate findings against the Weblate Client threat model: https://github.com/WeblateOrg/wlc/blob/main/THREAT_MODEL.md"
+      }
+    ],
+    "sc_total": 5,
+    "sc_ids": [
+      "https://github.com/weblateorg/docker",
+      "https://github.com/weblateorg/translation-finder",
+      "https://github.com/weblateorg/weblate",
+      "https://github.com/weblateorg/website",
+      "https://github.com/weblateorg/wlc"
+    ],
+    "github_repos": [
+      "weblateorg/docker",
+      "weblateorg/translation-finder",
+      "weblateorg/weblate",
+      "weblateorg/website",
+      "weblateorg/wlc"
+    ]
   },
   "hackerone:disclosure-assistance": {
     "hash": "97d170e1550eee4afc0af065b78cda302a97674c",
@@ -41678,65 +41735,15 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:dragon-king": {
-    "hash": "55808631b37669697d0fd7f23058b3367fc7f0de",
-    "bounty": true,
-    "source": false,
-    "name": "Dragon King",
-    "url": "https://hackenproof.com/programs/dragon-king",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 1500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:enkrypt-wallet": {
-    "hash": "84a0a65d51a53dc274570dd61c1e04e1fe90c7ad",
+  "hackenproof:dexalot-smart-contracts-2": {
+    "hash": "46b0e6171d3a04734b97e87c214ed0cd1436534a",
     "bounty": true,
     "source": true,
-    "name": "Enkrypt Wallet",
-    "url": "https://hackenproof.com/programs/enkrypt-wallet",
-    "platform": "hackenproof",
-    "bounty_min": 350,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/enkryptcom/enKrypt",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/enkryptcom/enkrypt"
-    ],
-    "github_repos": [
-      "enkryptcom/enkrypt"
-    ]
-  },
-  "hackenproof:flowx-clmm-smart-contracts": {
-    "hash": "bb9410578876a23e7457583061f865bbd45e191f",
-    "bounty": true,
-    "source": true,
-    "name": "FlowX CLMM Smart Contracts",
-    "url": "https://hackenproof.com/programs/flowx-clmm-smart-contracts",
+    "name": "Dexalot Smart Contracts",
+    "url": "https://hackenproof.com/programs/dexalot-smart-contracts-2",
     "platform": "hackenproof",
     "bounty_min": 200,
-    "bounty_max": 5000,
+    "bounty_max": 20000,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -41746,63 +41753,32 @@
     "sc_targets": [
       {
         "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/hackenproof-public/flowx-clmm",
-        "description": "* Participation: Invite-only - https://discord.gg/g7u4afaYu7\r\n* KYC Required\r\n\r\n!! Only smart contracts residing in the sources folder and dependencies are in scope. The rest is there to make testing easier !!\r\n\r\n\r\n"
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/hackenproof-public/flowx-clmm"
-    ],
-    "github_repos": [
-      "hackenproof-public/flowx-clmm"
-    ]
-  },
-  "hackenproof:haedal-smart-contracts": {
-    "hash": "61ee3a8027f325c1b6b5f4971f8d7b1f43804a90",
-    "bounty": true,
-    "source": true,
-    "name": "Haedal Smart Contracts",
-    "url": "https://hackenproof.com/programs/haedal-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 5,
-    "bounty_max": 200000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/hackenproof-public/hasui-bug-bounty",
-        "description": "* Participation: Invite-only - https://discord.gg/g7u4afaYu7\r\n* KYC Required"
+        "identifier": "https://github.com/Dexalot/contracts/tree/cd/removeAuction",
+        "description": ""
       },
       {
         "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/hackenproof-public/hawal-bug-bounty",
-        "description": "* Participation: Invite-only - https://discord.gg/g7u4afaYu7\r\n* KYC Required"
+        "identifier": "constracts/MainnetRFQ.sol",
+        "description": ""
       }
     ],
     "sc_total": 2,
     "sc_ids": [
-      "https://github.com/hackenproof-public/hasui-bug-bounty",
-      "https://github.com/hackenproof-public/hawal-bug-bounty"
+      "constracts/mainnetrfq.sol",
+      "https://github.com/dexalot/contracts/tree/cd/removeauction"
     ],
     "github_repos": [
-      "hackenproof-public/hasui-bug-bounty",
-      "hackenproof-public/hawal-bug-bounty"
+      "dexalot/contracts"
     ]
   },
-  "hackenproof:hyperbridge-protocol": {
-    "hash": "579ce26a18cdf25a5622bb1acab89d9df1c885e1",
+  "hackenproof:dodolimitorder-smart-contract": {
+    "hash": "c9a20c960857386e672a0ef0b3e2440100eeb1f6",
     "bounty": true,
     "source": true,
-    "name": "Hyperbridge Protocol",
-    "url": "https://hackenproof.com/programs/hyperbridge-protocol",
+    "name": "DODOLimitOrder Smart Contract",
+    "url": "https://hackenproof.com/programs/dodolimitorder-smart-contract",
     "platform": "hackenproof",
-    "bounty_min": 500,
+    "bounty_min": 100,
     "bounty_max": 10000,
     "bounty_ccy": "USD",
     "bounty_note": "",
@@ -41812,52 +41788,25 @@
     "live_status": "LIVE",
     "sc_targets": [
       {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/polytope-labs/hyperbridge",
-        "description": ""
-      },
-      {
         "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/polytope-labs/solidity-merkle-trees",
+        "identifier": "https://github.com/DODOEX/dodo-limit-order/blob/main/src/DODOLimitOrder.sol",
         "description": ""
       }
     ],
-    "sc_total": 2,
+    "sc_total": 1,
     "sc_ids": [
-      "https://github.com/polytope-labs/hyperbridge",
-      "https://github.com/polytope-labs/solidity-merkle-trees"
+      "https://github.com/dodoex/dodo-limit-order/blob/main/src/dodolimitorder.sol"
     ],
     "github_repos": [
-      "polytope-labs/hyperbridge",
-      "polytope-labs/solidity-merkle-trees"
+      "dodoex/dodo-limit-order"
     ]
   },
-  "hackenproof:inheriti-r-app": {
-    "hash": "9d3184e177ca0f84879076dd106b6c41c91c9e10",
-    "bounty": false,
-    "source": false,
-    "name": "Inheriti\u00ae App",
-    "url": "https://hackenproof.com/programs/inheriti-r-app",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 2500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:layer3-web": {
-    "hash": "fc48191a41c77410ce46c36dff1fcae99326c1dc",
+  "hackenproof:goby-wallet": {
+    "hash": "587be866d0c5a619c3edbde1797e33a2d8b0ef7c",
     "bounty": true,
     "source": false,
-    "name": "Layer3 Web",
-    "url": "https://hackenproof.com/programs/layer3-web",
+    "name": "Goby Wallet",
+    "url": "https://hackenproof.com/programs/goby-wallet",
     "platform": "hackenproof",
     "bounty_min": 200,
     "bounty_max": 10000,
@@ -41872,15 +41821,76 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:multipli-web": {
-    "hash": "f801e70eb813179e01f255fe6b069995d0202485",
+  "hackenproof:near-smart-contracts-1": {
+    "hash": "08dd9d0403afe4371c539539902fec05253d9b24",
+    "bounty": true,
+    "source": true,
+    "name": "NEAR Smart Contracts",
+    "url": "https://hackenproof.com/programs/near-smart-contracts-1",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 300000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/near/core-contracts/tree/master/lockup",
+        "description": "lockup"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/near/core-contracts/tree/master/staking-pool",
+        "description": "staking pool"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/near/core-contracts/tree/master/staking-pool-factory",
+        "description": "staking pool factory"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/near/core-contracts/tree/master/whitelist",
+        "description": "whitelist"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/near/core-contracts/tree/master/multisig",
+        "description": "multisig"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/near-daos/sputnik-dao-contract",
+        "description": ""
+      }
+    ],
+    "sc_total": 6,
+    "sc_ids": [
+      "https://github.com/near-daos/sputnik-dao-contract",
+      "https://github.com/near/core-contracts/tree/master/lockup",
+      "https://github.com/near/core-contracts/tree/master/multisig",
+      "https://github.com/near/core-contracts/tree/master/staking-pool",
+      "https://github.com/near/core-contracts/tree/master/staking-pool-factory",
+      "https://github.com/near/core-contracts/tree/master/whitelist"
+    ],
+    "github_repos": [
+      "near-daos/sputnik-dao-contract",
+      "near/core-contracts"
+    ]
+  },
+  "hackenproof:pointpay-web-and-mobile": {
+    "hash": "e8f98e811454d59c664807480653619eaaabb220",
     "bounty": true,
     "source": false,
-    "name": "Multipli Web",
-    "url": "https://hackenproof.com/programs/multipli-web",
+    "name": "PointPay Web & Mobile",
+    "url": "https://hackenproof.com/programs/pointpay-web-and-mobile",
     "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 2000,
+    "bounty_min": 50,
+    "bounty_max": 500,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -42086,42 +42096,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "hackenproof:dexalot-smart-contracts-2": {
-    "hash": "46b0e6171d3a04734b97e87c214ed0cd1436534a",
-    "bounty": true,
-    "source": true,
-    "name": "Dexalot Smart Contracts",
-    "url": "https://hackenproof.com/programs/dexalot-smart-contracts-2",
-    "platform": "hackenproof",
-    "bounty_min": 200,
-    "bounty_max": 20000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Dexalot/contracts/tree/cd/removeAuction",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "constracts/MainnetRFQ.sol",
-        "description": ""
-      }
-    ],
-    "sc_total": 2,
-    "sc_ids": [
-      "constracts/mainnetrfq.sol",
-      "https://github.com/dexalot/contracts/tree/cd/removeauction"
-    ],
-    "github_repos": [
-      "dexalot/contracts"
-    ]
   },
   "hackenproof:dexalot-smart-contracts-archived": {
     "hash": "f78b362b6307a62758c601e413a3f4b246811329",
@@ -42355,36 +42329,6 @@
       "dodoex/dodo-route-contract"
     ]
   },
-  "hackenproof:dodolimitorder-smart-contract": {
-    "hash": "c9a20c960857386e672a0ef0b3e2440100eeb1f6",
-    "bounty": true,
-    "source": true,
-    "name": "DODOLimitOrder Smart Contract",
-    "url": "https://hackenproof.com/programs/dodolimitorder-smart-contract",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/DODOEX/dodo-limit-order/blob/main/src/DODOLimitOrder.sol",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/dodoex/dodo-limit-order/blob/main/src/dodolimitorder.sol"
-    ],
-    "github_repos": [
-      "dodoex/dodo-limit-order"
-    ]
-  },
   "hackenproof:dop-protocol": {
     "hash": "2259ff1c95421074c30554ddbfdfcdedf8a9d842",
     "bounty": true,
@@ -42442,6 +42386,26 @@
     "platform": "hackenproof",
     "bounty_min": 100,
     "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:dragon-king": {
+    "hash": "55808631b37669697d0fd7f23058b3367fc7f0de",
+    "bounty": true,
+    "source": false,
+    "name": "Dragon King",
+    "url": "https://hackenproof.com/programs/dragon-king",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 1500,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -42532,6 +42496,36 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "hackenproof:enkrypt-wallet": {
+    "hash": "84a0a65d51a53dc274570dd61c1e04e1fe90c7ad",
+    "bounty": true,
+    "source": true,
+    "name": "Enkrypt Wallet",
+    "url": "https://hackenproof.com/programs/enkrypt-wallet",
+    "platform": "hackenproof",
+    "bounty_min": 350,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/enkryptcom/enKrypt",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/enkryptcom/enkrypt"
+    ],
+    "github_repos": [
+      "enkryptcom/enkrypt"
+    ]
   },
   "hackenproof:envelop-smart-contracts": {
     "hash": "0e970255c180b4be8d32327e3429df10b0d3bb44",
@@ -43026,6 +43020,36 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:flowx-clmm-smart-contracts": {
+    "hash": "bb9410578876a23e7457583061f865bbd45e191f",
+    "bounty": true,
+    "source": true,
+    "name": "FlowX CLMM Smart Contracts",
+    "url": "https://hackenproof.com/programs/flowx-clmm-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 200,
+    "bounty_max": 5000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/hackenproof-public/flowx-clmm",
+        "description": "* Participation: Invite-only - https://discord.gg/g7u4afaYu7\r\n* KYC Required\r\n\r\n!! Only smart contracts residing in the sources folder and dependencies are in scope. The rest is there to make testing easier !!\r\n\r\n\r\n"
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/hackenproof-public/flowx-clmm"
+    ],
+    "github_repos": [
+      "hackenproof-public/flowx-clmm"
+    ]
+  },
   "hackenproof:fmcpay-web-and-mobile": {
     "hash": "ffac4ed1b39bc7c5e199dedfa8665403b4d0d56c",
     "bounty": true,
@@ -43184,26 +43208,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:goby-wallet": {
-    "hash": "587be866d0c5a619c3edbde1797e33a2d8b0ef7c",
-    "bounty": true,
-    "source": false,
-    "name": "Goby Wallet",
-    "url": "https://hackenproof.com/programs/goby-wallet",
-    "platform": "hackenproof",
-    "bounty_min": 200,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackenproof:govgen-governance-dapp": {
     "hash": "73587ada601616865b9a65c536d8dcb0fe0ca305",
     "bounty": true,
@@ -43341,6 +43345,43 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "hackenproof:haedal-smart-contracts": {
+    "hash": "61ee3a8027f325c1b6b5f4971f8d7b1f43804a90",
+    "bounty": true,
+    "source": true,
+    "name": "Haedal Smart Contracts",
+    "url": "https://hackenproof.com/programs/haedal-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 5,
+    "bounty_max": 200000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/hackenproof-public/hasui-bug-bounty",
+        "description": "* Participation: Invite-only - https://discord.gg/g7u4afaYu7\r\n* KYC Required"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/hackenproof-public/hawal-bug-bounty",
+        "description": "* Participation: Invite-only - https://discord.gg/g7u4afaYu7\r\n* KYC Required"
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://github.com/hackenproof-public/hasui-bug-bounty",
+      "https://github.com/hackenproof-public/hawal-bug-bounty"
+    ],
+    "github_repos": [
+      "hackenproof-public/hasui-bug-bounty",
+      "hackenproof-public/hawal-bug-bounty"
+    ]
   },
   "hackenproof:hinkal-bug-bounty": {
     "hash": "e9bd696660688c89816108a07347d41add59d16a",
@@ -43481,6 +43522,43 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "hackenproof:hyperbridge-protocol": {
+    "hash": "579ce26a18cdf25a5622bb1acab89d9df1c885e1",
+    "bounty": true,
+    "source": true,
+    "name": "Hyperbridge Protocol",
+    "url": "https://hackenproof.com/programs/hyperbridge-protocol",
+    "platform": "hackenproof",
+    "bounty_min": 500,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/polytope-labs/hyperbridge",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/polytope-labs/solidity-merkle-trees",
+        "description": ""
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://github.com/polytope-labs/hyperbridge",
+      "https://github.com/polytope-labs/solidity-merkle-trees"
+    ],
+    "github_repos": [
+      "polytope-labs/hyperbridge",
+      "polytope-labs/solidity-merkle-trees"
+    ]
   },
   "hackenproof:idos-apps-and-sc-1": {
     "hash": "3dec273037b80d5991ac8211eef8d986cceff2fa",
@@ -43688,6 +43766,26 @@
       "https://optimistic.etherscan.io/address/0xd08c3f25862077056cb1b710937576af899a4959",
       "https://www.oklink.com/xlayer/address/0x5a7a183b6b44dc4ec2e3d2ef43f98c5152b1d76d"
     ],
+    "github_repos": []
+  },
+  "hackenproof:inheriti-r-app": {
+    "hash": "9d3184e177ca0f84879076dd106b6c41c91c9e10",
+    "bounty": false,
+    "source": false,
+    "name": "Inheriti\u00ae App",
+    "url": "https://hackenproof.com/programs/inheriti-r-app",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 2500,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
     "github_repos": []
   },
   "hackenproof:init-capital-smart-contracts": {
@@ -44335,6 +44433,26 @@
       "layer3xyz/cubes"
     ]
   },
+  "hackenproof:layer3-web": {
+    "hash": "fc48191a41c77410ce46c36dff1fcae99326c1dc",
+    "bounty": true,
+    "source": false,
+    "name": "Layer3 Web",
+    "url": "https://hackenproof.com/programs/layer3-web",
+    "platform": "hackenproof",
+    "bounty_min": 200,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "hackenproof:lcx": {
     "hash": "68191e2a77be732a161b40d427f003ef57e8481b",
     "bounty": true,
@@ -44740,6 +44858,26 @@
       "multipli-libs/barebones-multiplivault"
     ]
   },
+  "hackenproof:multipli-web": {
+    "hash": "f801e70eb813179e01f255fe6b069995d0202485",
+    "bounty": true,
+    "source": false,
+    "name": "Multipli Web",
+    "url": "https://hackenproof.com/programs/multipli-web",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 2000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "hackenproof:mybucks-dot-online-wallet-cracking-challenge": {
     "hash": "a1be6c2a12d57297c17864b9549edacbd779abf8",
     "bounty": true,
@@ -45073,67 +45211,6 @@
     ],
     "github_repos": [
       "near/nearcore"
-    ]
-  },
-  "hackenproof:near-smart-contracts-1": {
-    "hash": "08dd9d0403afe4371c539539902fec05253d9b24",
-    "bounty": true,
-    "source": true,
-    "name": "NEAR Smart Contracts",
-    "url": "https://hackenproof.com/programs/near-smart-contracts-1",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 300000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/near/core-contracts/tree/master/lockup",
-        "description": "lockup"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/near/core-contracts/tree/master/staking-pool",
-        "description": "staking pool"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/near/core-contracts/tree/master/staking-pool-factory",
-        "description": "staking pool factory"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/near/core-contracts/tree/master/whitelist",
-        "description": "whitelist"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/near/core-contracts/tree/master/multisig",
-        "description": "multisig"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/near-daos/sputnik-dao-contract",
-        "description": ""
-      }
-    ],
-    "sc_total": 6,
-    "sc_ids": [
-      "https://github.com/near-daos/sputnik-dao-contract",
-      "https://github.com/near/core-contracts/tree/master/lockup",
-      "https://github.com/near/core-contracts/tree/master/multisig",
-      "https://github.com/near/core-contracts/tree/master/staking-pool",
-      "https://github.com/near/core-contracts/tree/master/staking-pool-factory",
-      "https://github.com/near/core-contracts/tree/master/whitelist"
-    ],
-    "github_repos": [
-      "near-daos/sputnik-dao-contract",
-      "near/core-contracts"
     ]
   },
   "hackenproof:near-web": {
@@ -45687,26 +45764,6 @@
     "platform": "hackenproof",
     "bounty_min": 50,
     "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:pointpay-web-and-mobile": {
-    "hash": "e8f98e811454d59c664807480653619eaaabb220",
-    "bounty": true,
-    "source": false,
-    "name": "PointPay Web & Mobile",
-    "url": "https://hackenproof.com/programs/pointpay-web-and-mobile",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 500,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -56936,8 +56993,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-07T19:05:02.683744+00:00",
-    "total": 1919,
+    "updated_at": "2026-12-07T19:35:07.717661+00:00",
+    "total": 1920,
     "qualifying": 385,
     "external": 360,
     "blockchain": 323,
