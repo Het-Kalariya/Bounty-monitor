@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-10-14T22:08:53.716020+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "arlo-cash-rewards",
-    "name": "Arlo Cash Rewards",
-    "url": "https://bugcrowd.com/arlo",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-14T22:08:55.206621+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "moneytree-kk",
-    "name": "Moneytree KK",
-    "url": "https://bugcrowd.com/moneytreekkog",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-14T22:23:20.966481+00:00",
     "event": "new_program",
     "platform": "sherlock",
@@ -6644,5 +6620,77 @@
     "added": [],
     "removed": [],
     "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-07T14:04:19.958950+00:00",
+    "event": "scope_updated",
+    "platform": "hackenproof",
+    "handle": "redstone-settle-smart-contracts-api-webapp",
+    "name": "RedStone Settle Smart Contracts, API, Webapp",
+    "url": "https://hackenproof.com/programs/redstone-settle-smart-contracts-api-webapp",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapMidas.sol",
+        "description": "SnapMidas\naddress: [link](https://etherscan.io/address/0xdEEF55CD91aDb852fC6F7eb50a2411696Fd292Fe)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapOpenEden.sol",
+        "description": "SnapOpenEden\naddress: [link](https://etherscan.io/address/0x4e8e43608e0a07BC8335f768a02571314F76a734)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "Base code used by both:",
+        "description": "- RedeemingSnap.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/RedeemingSnap.sol)\r\n- SettleNativeAtomicProvider.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SettleNativeAtomicProvider.sol)\r\n- SettleNativeAtomicProviderStorageV1.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SettleNativeAtomicProviderStorageV1.sol)"
+      }
+    ],
+    "added": [
+      "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/snapmidas.sol",
+      "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/snapopeneden.sol"
+    ],
+    "removed": [
+      "snapmidas",
+      "snapopeneden"
+    ],
+    "github_repos": [
+      "redstone-finance/redstone-public-contracts"
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T14:04:21.512856+00:00",
+    "event": "new_repo",
+    "platform": "hackenproof",
+    "handle": "redstone-settle-smart-contracts-api-webapp",
+    "name": "RedStone Settle Smart Contracts, API, Webapp",
+    "url": "https://hackenproof.com/programs/redstone-settle-smart-contracts-api-webapp",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapMidas.sol",
+        "description": "SnapMidas\naddress: [link](https://etherscan.io/address/0xdEEF55CD91aDb852fC6F7eb50a2411696Fd292Fe)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapOpenEden.sol",
+        "description": "SnapOpenEden\naddress: [link](https://etherscan.io/address/0x4e8e43608e0a07BC8335f768a02571314F76a734)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "Base code used by both:",
+        "description": "- RedeemingSnap.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/RedeemingSnap.sol)\r\n- SettleNativeAtomicProvider.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SettleNativeAtomicProvider.sol)\r\n- SettleNativeAtomicProviderStorageV1.sol: [link](https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SettleNativeAtomicProviderStorageV1.sol)"
+      }
+    ],
+    "added": [
+      "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/snapmidas.sol",
+      "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/snapopeneden.sol"
+    ],
+    "removed": [
+      "snapmidas",
+      "snapopeneden"
+    ],
+    "github_repos": [
+      "redstone-finance/redstone-public-contracts"
+    ]
   }
 ]
