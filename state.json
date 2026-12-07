@@ -5160,7 +5160,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 81,
+    "resp_eff": 82,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -6243,7 +6243,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 93,
+    "resp_eff": 92,
     "bounty_days": 682.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -6745,7 +6745,7 @@
     "github_repos": []
   },
   "hackerone:equifax": {
-    "hash": "51dccbcb86f9776476777c0299c313fe15174873",
+    "hash": "4f337a9d7048773752ef1cc33493056511a782b4",
     "bounty": false,
     "source": false,
     "name": "Equifax-vdp",
@@ -7168,7 +7168,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 61,
+    "resp_eff": 66,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -7858,7 +7858,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 30020,
-    "resp_eff": 68,
+    "resp_eff": 69,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -8171,7 +8171,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 85,
+    "resp_eff": 84,
     "bounty_days": 95.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9832,7 +9832,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 60,
+    "resp_eff": 64,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -18701,35 +18701,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "intigriti:upholdcom": {
-    "hash": "03ace0a5e28ade3cc55f28957c922a352e5e3319",
-    "bounty": true,
-    "source": true,
-    "name": "Uphold",
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 6000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [
-      {
-        "asset_type": "wildcard",
-        "identifier": "github.com/uphold/*",
-        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nSecurity testing should focus on identifying misconfigurations, exposed sensitive information, or vulnerabilities that could impact Uphold\u2019s security posture.\n\nWe are willing to give bonuses for any impactful issues found across our repositories, provided we agree on their severity and relevance. Please note that third-party dependencies are out of scope unless the issue is caused by a misconfiguration or security oversight by Uphold."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "github.com/uphold/*"
-    ],
-    "github_repos": [
-      "uphold/*"
-    ]
   },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
@@ -41715,350 +41686,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:dione-protocol": {
-    "hash": "b6cdb409069a12f9d3ff5ec4238c2cc6ee656f9c",
-    "bounty": true,
-    "source": true,
-    "name": "Dione Protocol",
-    "url": "https://hackenproof.com/programs/dione-protocol",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 20000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/odysseygo",
-        "description": "Node implementation for the Odyssey network."
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/coreth",
-        "description": "Coreth (from core Ethereum) is the Virtual Machine (VM) that defines the Contract Chain (D-Chain). This chain implements the Ethereum Virtual Machine and supports Solidity smart contracts as well as most other Ethereum client functionality.\r\n\r\n"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/odysseygo-installer",
-        "description": "This node installer is a shell (bash) script that installs OdysseyGo (the node) on any Linux computer. This script sets up a full, running node.\r\n"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/odyssey-cli",
-        "description": "a command line tool that gives developers access to everything Odyssey. This release specializes in helping developers develop and test subnets."
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/subnet-evm",
-        "description": "Subnet EVM is the Virtual Machine (VM) that defines the Subnet Contract Chains."
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/odyssey-network-runner",
-        "description": "This is a tool to run and interact with a local Odyssey network."
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/DioneProtocol/sfxdx__odysseyjs",
-        "description": "The OdysseyJS library allows you to issue commands to the Odyssey node APIs."
-      }
-    ],
-    "sc_total": 7,
-    "sc_ids": [
-      "https://github.com/dioneprotocol/coreth",
-      "https://github.com/dioneprotocol/odyssey-cli",
-      "https://github.com/dioneprotocol/odyssey-network-runner",
-      "https://github.com/dioneprotocol/odysseygo",
-      "https://github.com/dioneprotocol/odysseygo-installer",
-      "https://github.com/dioneprotocol/sfxdx__odysseyjs",
-      "https://github.com/dioneprotocol/subnet-evm"
-    ],
-    "github_repos": [
-      "dioneprotocol/coreth",
-      "dioneprotocol/odyssey-cli",
-      "dioneprotocol/odyssey-network-runner",
-      "dioneprotocol/odysseygo",
-      "dioneprotocol/odysseygo-installer",
-      "dioneprotocol/sfxdx__odysseyjs",
-      "dioneprotocol/subnet-evm"
-    ]
-  },
-  "hackenproof:dodo-v3": {
-    "hash": "0538b79ba91752e50a5cbe8bcb0562165e46ca93",
-    "bounty": true,
-    "source": true,
-    "name": "DODO V3",
-    "url": "https://hackenproof.com/programs/dodo-v3",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/DODOEX/dodo-v3/tree/main/contracts/DODOV3MM",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/dodoex/dodo-v3/tree/main/contracts/dodov3mm"
-    ],
-    "github_repos": [
-      "dodoex/dodo-v3"
-    ]
-  },
-  "hackenproof:dodofeerouteproxy-smart-contract": {
-    "hash": "f12d701eadb4bf7324e76146292d1a91853a1fcf",
-    "bounty": true,
-    "source": true,
-    "name": "DODOFeeRouteProxy Smart Contract",
-    "url": "https://hackenproof.com/programs/dodofeerouteproxy-smart-contract",
-    "platform": "hackenproof",
-    "bounty_min": 500,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/DODOEX/dodo-route-contract",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/dodoex/dodo-route-contract"
-    ],
-    "github_repos": [
-      "dodoex/dodo-route-contract"
-    ]
-  },
-  "hackenproof:layer3-web": {
-    "hash": "fc48191a41c77410ce46c36dff1fcae99326c1dc",
-    "bounty": true,
-    "source": false,
-    "name": "Layer3 Web",
-    "url": "https://hackenproof.com/programs/layer3-web",
-    "platform": "hackenproof",
-    "bounty_min": 200,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:lcx": {
-    "hash": "68191e2a77be732a161b40d427f003ef57e8481b",
-    "bounty": true,
-    "source": false,
-    "name": "LCX",
-    "url": "https://hackenproof.com/programs/lcx",
-    "platform": "hackenproof",
-    "bounty_min": 10,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:lendvest-smart-contracts": {
-    "hash": "65cceeaeb6afc73c1ec54cca4c539ea26171a23d",
-    "bounty": true,
-    "source": true,
-    "name": "Lendvest Smart Contracts",
-    "url": "https://hackenproof.com/programs/lendvest-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 25,
-    "bounty_max": 30000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Lendvest/lendvest-smart-staking",
-        "description": "Ethereum Mainnet\r\n\r\n"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Lendvest/lendvest-smart-staking/tree/feat-integrate-chainlink-cre",
-        "description": "Chainlink Automations 2.0 (CRE)"
-      }
-    ],
-    "sc_total": 2,
-    "sc_ids": [
-      "https://github.com/lendvest/lendvest-smart-staking",
-      "https://github.com/lendvest/lendvest-smart-staking/tree/feat-integrate-chainlink-cre"
-    ],
-    "github_repos": [
-      "lendvest/lendvest-smart-staking"
-    ]
-  },
-  "hackenproof:shapeshift": {
-    "hash": "61d7fd957bad72353146bc9e2bd1daf63ebe484a",
-    "bounty": false,
-    "source": false,
-    "name": "ShapeShift",
-    "url": "https://hackenproof.com/programs/shapeshift",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:shido-network-protocol": {
-    "hash": "3525f9bad1bce8230d13844bae11db0b75f93f83",
-    "bounty": true,
-    "source": false,
-    "name": "Shido Network - Protocol",
-    "url": "https://hackenproof.com/programs/shido-network-protocol",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:slex-web": {
-    "hash": "cd8dc06cf38e2385ecf966d0db7967253a4d7b7f",
-    "bounty": true,
-    "source": false,
-    "name": "Slex Web",
-    "url": "https://hackenproof.com/programs/slex-web",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:solv-web-and-infrastructure": {
-    "hash": "b04c5c7ddfeb757913ea0cd903975c6e860322c6",
-    "bounty": false,
-    "source": false,
-    "name": "Solv Web & Infrastructure",
-    "url": "https://hackenproof.com/programs/solv-web-and-infrastructure",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 20000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:the-flipcash-reserve-contract-bug-bounty": {
-    "hash": "1088557476b2b831ce4ceab49b1e8bb793f5a8ff",
-    "bounty": true,
-    "source": true,
-    "name": "The Flipcash Reserve Contract Bug Bounty",
-    "url": "https://hackenproof.com/programs/the-flipcash-reserve-contract-bug-bounty",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 250000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/code-payments/flipcash-program",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.solana.com/address/9oREdQzzrVH9HPTqKtVMbwP7fFtjrxVAYkMM664CwMGS",
-        "description": ""
-      }
-    ],
-    "sc_total": 2,
-    "sc_ids": [
-      "https://explorer.solana.com/address/9oredqzzrvh9hptqktvmbwp7fftjrxvaykmm664cwmgs",
-      "https://github.com/code-payments/flipcash-program"
-    ],
-    "github_repos": [
-      "code-payments/flipcash-program"
-    ]
-  },
-  "hackenproof:tokenize-xchange-web-and-mobile": {
-    "hash": "b2d2cfa0d484c0cfb9f0e6f5c9bb1af51cb607f9",
-    "bounty": true,
-    "source": false,
-    "name": "Tokenize Xchange Web & Mobile",
-    "url": "https://hackenproof.com/programs/tokenize-xchange-web-and-mobile",
-    "platform": "hackenproof",
-    "bounty_min": 3000,
-    "bounty_max": 5000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackenproof:cube-exchange-web": {
     "hash": "9dd2d3c73e405a3bde52ceea63a4e3e86d651511",
     "bounty": true,
@@ -42409,6 +42036,138 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "hackenproof:dione-protocol": {
+    "hash": "b6cdb409069a12f9d3ff5ec4238c2cc6ee656f9c",
+    "bounty": true,
+    "source": true,
+    "name": "Dione Protocol",
+    "url": "https://hackenproof.com/programs/dione-protocol",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 20000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/odysseygo",
+        "description": "Node implementation for the Odyssey network."
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/coreth",
+        "description": "Coreth (from core Ethereum) is the Virtual Machine (VM) that defines the Contract Chain (D-Chain). This chain implements the Ethereum Virtual Machine and supports Solidity smart contracts as well as most other Ethereum client functionality.\r\n\r\n"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/odysseygo-installer",
+        "description": "This node installer is a shell (bash) script that installs OdysseyGo (the node) on any Linux computer. This script sets up a full, running node.\r\n"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/odyssey-cli",
+        "description": "a command line tool that gives developers access to everything Odyssey. This release specializes in helping developers develop and test subnets."
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/subnet-evm",
+        "description": "Subnet EVM is the Virtual Machine (VM) that defines the Subnet Contract Chains."
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/odyssey-network-runner",
+        "description": "This is a tool to run and interact with a local Odyssey network."
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/DioneProtocol/sfxdx__odysseyjs",
+        "description": "The OdysseyJS library allows you to issue commands to the Odyssey node APIs."
+      }
+    ],
+    "sc_total": 7,
+    "sc_ids": [
+      "https://github.com/dioneprotocol/coreth",
+      "https://github.com/dioneprotocol/odyssey-cli",
+      "https://github.com/dioneprotocol/odyssey-network-runner",
+      "https://github.com/dioneprotocol/odysseygo",
+      "https://github.com/dioneprotocol/odysseygo-installer",
+      "https://github.com/dioneprotocol/sfxdx__odysseyjs",
+      "https://github.com/dioneprotocol/subnet-evm"
+    ],
+    "github_repos": [
+      "dioneprotocol/coreth",
+      "dioneprotocol/odyssey-cli",
+      "dioneprotocol/odyssey-network-runner",
+      "dioneprotocol/odysseygo",
+      "dioneprotocol/odysseygo-installer",
+      "dioneprotocol/sfxdx__odysseyjs",
+      "dioneprotocol/subnet-evm"
+    ]
+  },
+  "hackenproof:dodo-v3": {
+    "hash": "0538b79ba91752e50a5cbe8bcb0562165e46ca93",
+    "bounty": true,
+    "source": true,
+    "name": "DODO V3",
+    "url": "https://hackenproof.com/programs/dodo-v3",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/DODOEX/dodo-v3/tree/main/contracts/DODOV3MM",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/dodoex/dodo-v3/tree/main/contracts/dodov3mm"
+    ],
+    "github_repos": [
+      "dodoex/dodo-v3"
+    ]
+  },
+  "hackenproof:dodofeerouteproxy-smart-contract": {
+    "hash": "f12d701eadb4bf7324e76146292d1a91853a1fcf",
+    "bounty": true,
+    "source": true,
+    "name": "DODOFeeRouteProxy Smart Contract",
+    "url": "https://hackenproof.com/programs/dodofeerouteproxy-smart-contract",
+    "platform": "hackenproof",
+    "bounty_min": 500,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/DODOEX/dodo-route-contract",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/dodoex/dodo-route-contract"
+    ],
+    "github_repos": [
+      "dodoex/dodo-route-contract"
+    ]
   },
   "hackenproof:dodolimitorder-smart-contract": {
     "hash": "c9a20c960857386e672a0ef0b3e2440100eeb1f6",
@@ -44564,6 +44323,82 @@
       "layer3xyz/cubes"
     ]
   },
+  "hackenproof:layer3-web": {
+    "hash": "fc48191a41c77410ce46c36dff1fcae99326c1dc",
+    "bounty": true,
+    "source": false,
+    "name": "Layer3 Web",
+    "url": "https://hackenproof.com/programs/layer3-web",
+    "platform": "hackenproof",
+    "bounty_min": 200,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:lcx": {
+    "hash": "68191e2a77be732a161b40d427f003ef57e8481b",
+    "bounty": true,
+    "source": false,
+    "name": "LCX",
+    "url": "https://hackenproof.com/programs/lcx",
+    "platform": "hackenproof",
+    "bounty_min": 10,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:lendvest-smart-contracts": {
+    "hash": "65cceeaeb6afc73c1ec54cca4c539ea26171a23d",
+    "bounty": true,
+    "source": true,
+    "name": "Lendvest Smart Contracts",
+    "url": "https://hackenproof.com/programs/lendvest-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 25,
+    "bounty_max": 30000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/Lendvest/lendvest-smart-staking",
+        "description": "Ethereum Mainnet\r\n\r\n"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/Lendvest/lendvest-smart-staking/tree/feat-integrate-chainlink-cre",
+        "description": "Chainlink Automations 2.0 (CRE)"
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://github.com/lendvest/lendvest-smart-staking",
+      "https://github.com/lendvest/lendvest-smart-staking/tree/feat-integrate-chainlink-cre"
+    ],
+    "github_repos": [
+      "lendvest/lendvest-smart-staking"
+    ]
+  },
   "hackenproof:letsexchange-web-and-api-and-widget-swap-bridge-dex": {
     "hash": "bffcca0ce87c4d1f2a1217cc6ad4e3a6a21d8bb0",
     "bounty": true,
@@ -46617,6 +46452,66 @@
       "castframework/smartcoin"
     ]
   },
+  "hackenproof:shapeshift": {
+    "hash": "61d7fd957bad72353146bc9e2bd1daf63ebe484a",
+    "bounty": false,
+    "source": false,
+    "name": "ShapeShift",
+    "url": "https://hackenproof.com/programs/shapeshift",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:shido-network-protocol": {
+    "hash": "3525f9bad1bce8230d13844bae11db0b75f93f83",
+    "bounty": true,
+    "source": false,
+    "name": "Shido Network - Protocol",
+    "url": "https://hackenproof.com/programs/shido-network-protocol",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:slex-web": {
+    "hash": "cd8dc06cf38e2385ecf966d0db7967253a4d7b7f",
+    "bounty": true,
+    "source": false,
+    "name": "Slex Web",
+    "url": "https://hackenproof.com/programs/slex-web",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 500,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "hackenproof:slush-wallet": {
     "hash": "979636be4acf6643335e27d2ee4fa84d54297995",
     "bounty": true,
@@ -46863,6 +46758,26 @@
       "snowfork/snowbridge",
       "snowfork/snowbridge-app"
     ]
+  },
+  "hackenproof:solv-web-and-infrastructure": {
+    "hash": "b04c5c7ddfeb757913ea0cd903975c6e860322c6",
+    "bounty": false,
+    "source": false,
+    "name": "Solv Web & Infrastructure",
+    "url": "https://hackenproof.com/programs/solv-web-and-infrastructure",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 20000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
   },
   "hackenproof:starknet-blockchain-slash-dlt": {
     "hash": "26acd765271a2390c1336bff257f2ab99a912681",
@@ -47891,6 +47806,42 @@
       "tetu-io/tetu-contracts-v2"
     ]
   },
+  "hackenproof:the-flipcash-reserve-contract-bug-bounty": {
+    "hash": "1088557476b2b831ce4ceab49b1e8bb793f5a8ff",
+    "bounty": true,
+    "source": true,
+    "name": "The Flipcash Reserve Contract Bug Bounty",
+    "url": "https://hackenproof.com/programs/the-flipcash-reserve-contract-bug-bounty",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 250000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/code-payments/flipcash-program",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.solana.com/address/9oREdQzzrVH9HPTqKtVMbwP7fFtjrxVAYkMM664CwMGS",
+        "description": ""
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://explorer.solana.com/address/9oredqzzrvh9hptqktvmbwp7fftjrxvaykmm664cwmgs",
+      "https://github.com/code-payments/flipcash-program"
+    ],
+    "github_repos": [
+      "code-payments/flipcash-program"
+    ]
+  },
   "hackenproof:tickets-travel-network-slash-mobile": {
     "hash": "b2a1ec0d6f19065a089a64b8f4d226d9d0c0e554",
     "bounty": true,
@@ -47940,6 +47891,26 @@
     "platform": "hackenproof",
     "bounty_min": 50,
     "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:tokenize-xchange-web-and-mobile": {
+    "hash": "b2d2cfa0d484c0cfb9f0e6f5c9bb1af51cb607f9",
+    "bounty": true,
+    "source": false,
+    "name": "Tokenize Xchange Web & Mobile",
+    "url": "https://hackenproof.com/programs/tokenize-xchange-web-and-mobile",
+    "platform": "hackenproof",
+    "bounty_min": 3000,
+    "bounty_max": 5000,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -50551,6 +50522,26 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "sherlock:122": {
+    "hash": "7af6b0d849520791768053b59108d41fff735b37",
+    "bounty": false,
+    "source": false,
+    "name": "Sherlock link - Sherlock",
+    "url": "https://audits.sherlock.xyz/bug-bounties/122",
+    "platform": "sherlock",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "?",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "sherlock:125": {
     "hash": "7af6b0d849520791768053b59108d41fff735b37",
     "bounty": false,
@@ -51197,26 +51188,6 @@
     "source": false,
     "name": "Sherlock link - Sherlock",
     "url": "https://audits.sherlock.xyz/bug-bounties/82",
-    "platform": "sherlock",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "?",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "sherlock:122": {
-    "hash": "7af6b0d849520791768053b59108d41fff735b37",
-    "bounty": false,
-    "source": false,
-    "name": "Sherlock link - Sherlock",
-    "url": "https://audits.sherlock.xyz/bug-bounties/122",
     "platform": "sherlock",
     "bounty_min": 0,
     "bounty_max": 0,
@@ -56399,6 +56370,22 @@
     "bounty_days": null,
     "sc_targets": []
   },
+  "chaos:uphold": {
+    "hash": "",
+    "bounty": true,
+    "source": false,
+    "name": "Uphold",
+    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "chaos",
+    "origin": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": []
+  },
   "chaos:united-airlines": {
     "hash": "",
     "bounty": true,
@@ -56993,10 +56980,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-07T21:05:48.433483+00:00",
+    "updated_at": "2026-12-07T21:35:32.403996+00:00",
     "total": 1920,
-    "qualifying": 385,
-    "external": 360,
+    "qualifying": 384,
+    "external": 361,
     "blockchain": 323,
     "feed_ids": {
       "immunefi": [],
