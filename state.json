@@ -2028,7 +2028,7 @@
     "github_repos": []
   },
   "hackerone:circle-bbp": {
-    "hash": "83e3ff679c345f260bf23754ba3c43bf0d34ee60",
+    "hash": "910ab0931c69a3d2ad47052b0e4ef1b41aaa12e6",
     "bounty": true,
     "source": true,
     "name": "Circle",
@@ -2093,7 +2093,7 @@
         "description": ""
       }
     ],
-    "sc_total": 19,
+    "sc_total": 20,
     "sc_ids": [
       "http://github.com/circlefin/noble-cctp",
       "https://github.com/circlefin/aptos-cctp",
@@ -2106,6 +2106,7 @@
       "https://github.com/circlefin/solana-cctp-contracts",
       "https://github.com/circlefin/solana-gateway-contracts",
       "https://github.com/circlefin/stablecoin-aptos",
+      "https://github.com/circlefin/stablecoin-canton",
       "https://github.com/circlefin/stablecoin-evm",
       "https://github.com/circlefin/stablecoin-near",
       "https://github.com/circlefin/stablecoin-starknet",
@@ -2127,6 +2128,7 @@
       "circlefin/solana-cctp-contracts",
       "circlefin/solana-gateway-contracts",
       "circlefin/stablecoin-aptos",
+      "circlefin/stablecoin-canton",
       "circlefin/stablecoin-evm",
       "circlefin/stablecoin-near",
       "circlefin/stablecoin-starknet",
@@ -2922,7 +2924,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 95,
+    "resp_eff": 94,
     "bounty_days": 957.0,
     "sc_targets": [
       {
@@ -3991,7 +3993,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 9377,
-    "resp_eff": 58,
+    "resp_eff": 57,
     "bounty_days": 419.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4610,7 +4612,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 66,
+    "resp_eff": 67,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -5607,7 +5609,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 71,
+    "resp_eff": 72,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -9760,7 +9762,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 68,
+    "resp_eff": 69,
     "bounty_days": 236.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -17955,25 +17957,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "intigriti:postibugbounty": {
-    "hash": "96636b230374b09dbc6266c2c5716f2ecf28f96a",
-    "bounty": true,
-    "source": false,
-    "name": "Posti Bug Bounty ",
-    "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
-    "platform": "intigriti",
-    "bounty_min": 100,
-    "bounty_max": 2000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "intigriti:proofvdp": {
     "hash": "efa344511f915ad1bc7293068d7793d41021fa9d",
     "bounty": false,
@@ -22628,6 +22611,55 @@
     ],
     "github_repos": [
       "buildonspark/spark"
+    ]
+  },
+  "immunefi:audit-comp-intmax-v3": {
+    "hash": "77cb31ca15539452a0a1c9701e7ed8a4a7362c3b",
+    "bounty": true,
+    "source": true,
+    "name": "Audit Comp | Intmax V3",
+    "url": "https://immunefi.com/bug-bounty/audit-comp-intmax-v3",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 21000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-intmax-v3-zkp/tree/8a126b9584c7ec010b18515eb5615dba8fa643f4/contracts/src",
+        "description": "Solidity contracts: IntmaxRollup, ChannelSettlementManager, ChannelSettlementVerifier, CloseFundingMaterializer, BlobKZGVerifier, SafeERC20 and IPinnedMleVerifierV2"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-intmax-v3-zkp/tree/8a126b9584c7ec010b18515eb5615dba8fa643f4/src/circuits",
+        "description": "Plonky2 ZK circuits (balance, channel, validity, withdraw) and their witness generators, test-only code excluded"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-intmax-v3-zkp/tree/8a126b9584c7ec010b18515eb5615dba8fa643f4/src/regev/transfer_stark.rs",
+        "description": "Plonky3 AIRs for channel transfers, channel updates, withdrawal claims and balance refresh"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-intmax-v3-plonky2/tree/47cd45fddb4e9d25989b28e4241029f4f9d22f32/mle/contracts/src",
+        "description": "On-chain MLE/WHIR verifier: PinnedMleVerifierV2, MleVerifierV2 and the contracts they import, including the 2 generated constant files; the legacy V1 contracts in this folder are out of scope"
+      }
+    ],
+    "sc_total": 4,
+    "sc_ids": [
+      "https://github.com/immunefi-team/audit-comp-intmax-v3-plonky2/tree/47cd45fddb4e9d25989b28e4241029f4f9d22f32/mle/contracts/src",
+      "https://github.com/immunefi-team/audit-comp-intmax-v3-zkp/tree/8a126b9584c7ec010b18515eb5615dba8fa643f4/contracts/src",
+      "https://github.com/immunefi-team/audit-comp-intmax-v3-zkp/tree/8a126b9584c7ec010b18515eb5615dba8fa643f4/src/circuits",
+      "https://github.com/immunefi-team/audit-comp-intmax-v3-zkp/tree/8a126b9584c7ec010b18515eb5615dba8fa643f4/src/regev/transfer_stark.rs"
+    ],
+    "github_repos": [
+      "immunefi-team/audit-comp-intmax-v3-plonky2",
+      "immunefi-team/audit-comp-intmax-v3-zkp"
     ]
   },
   "immunefi:openzeppelin-stellar": {
@@ -41746,6 +41778,86 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:telegram-apps-center": {
+    "hash": "ce78dc2e146e4a4e361d9618db1c0cf64f3a439b",
+    "bounty": true,
+    "source": false,
+    "name": "Telegram Apps Center",
+    "url": "https://hackenproof.com/programs/telegram-apps-center",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 1500,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:ternoa-enclaves": {
+    "hash": "39275c38e6ab4b8574bea147345c295390d826ef",
+    "bounty": true,
+    "source": true,
+    "name": "Ternoa Enclaves",
+    "url": "https://hackenproof.com/programs/ternoa-enclaves",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 100000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/capsule-corp-ternoa/ternoa-enclaves",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/capsule-corp-ternoa/ternoa-enclaves"
+    ],
+    "github_repos": [
+      "capsule-corp-ternoa/ternoa-enclaves"
+    ]
+  },
+  "hackenproof:ternoa-smart-contracts": {
+    "hash": "ec0268b67e72ae1a46d7e682e929225de9ac9137",
+    "bounty": true,
+    "source": true,
+    "name": "Ternoa Smart Contracts",
+    "url": "https://hackenproof.com/programs/ternoa-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 100000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/capsule-corp-ternoa/chainbridge-solidity/tree/master/contracts",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/capsule-corp-ternoa/chainbridge-solidity/tree/master/contracts"
+    ],
+    "github_repos": [
+      "capsule-corp-ternoa/chainbridge-solidity"
+    ]
+  },
   "hackenproof:deltaprime-smart-contracts": {
     "hash": "635da0619c64e6f976e3e5c6f6377a53f6a09e1b",
     "bounty": false,
@@ -47512,86 +47624,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "hackenproof:telegram-apps-center": {
-    "hash": "ce78dc2e146e4a4e361d9618db1c0cf64f3a439b",
-    "bounty": true,
-    "source": false,
-    "name": "Telegram Apps Center",
-    "url": "https://hackenproof.com/programs/telegram-apps-center",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 1500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:ternoa-enclaves": {
-    "hash": "39275c38e6ab4b8574bea147345c295390d826ef",
-    "bounty": true,
-    "source": true,
-    "name": "Ternoa Enclaves",
-    "url": "https://hackenproof.com/programs/ternoa-enclaves",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 100000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/capsule-corp-ternoa/ternoa-enclaves",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/capsule-corp-ternoa/ternoa-enclaves"
-    ],
-    "github_repos": [
-      "capsule-corp-ternoa/ternoa-enclaves"
-    ]
-  },
-  "hackenproof:ternoa-smart-contracts": {
-    "hash": "ec0268b67e72ae1a46d7e682e929225de9ac9137",
-    "bounty": true,
-    "source": true,
-    "name": "Ternoa Smart Contracts",
-    "url": "https://hackenproof.com/programs/ternoa-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 100000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/capsule-corp-ternoa/chainbridge-solidity/tree/master/contracts",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/capsule-corp-ternoa/chainbridge-solidity/tree/master/contracts"
-    ],
-    "github_repos": [
-      "capsule-corp-ternoa/chainbridge-solidity"
-    ]
   },
   "hackenproof:ternoa-wallet": {
     "hash": "ccec2f0e0bdc33b3eaac3ac5e738515622ca4b05",
@@ -56928,11 +56960,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-07T09:34:12.885070+00:00",
+    "updated_at": "2026-12-07T10:04:21.079588+00:00",
     "total": 1920,
-    "qualifying": 383,
+    "qualifying": 384,
     "external": 362,
-    "blockchain": 322,
+    "blockchain": 323,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [
