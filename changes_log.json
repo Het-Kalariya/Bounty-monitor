@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-10-19T08:58:45.526747+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "zksyncera",
-    "name": "ZKsync Era",
-    "url": "https://immunefi.com/bug-bounty/zksyncera",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/matter-labs/zksync-protocol/tree/main/crates/zkevm_circuits/src/storage_application",
-        "description": "Storage Application"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xECE8e30bFc92c2A8e11e6cb2e17B70868572E3f6#code",
-        "description": "EmergencyUpgradeBoard.sol"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xE30Dca3047B37dc7d88849dE4A4Dc07937ad5Ab3",
-        "description": "ProtocolUpgradeHandler proxy TransparentUpgradeableProxy.sol"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/matter-labs/zksync-protocol/tree/main/crates/zkevm_circuits/src/ecrecover",
-        "description": "EC Recover"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x32400084c286cf3e17e7b677ea9583e60a000324",
-        "description": "DiamondProxy.sol"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x303a465B659cBB0ab36eE643eA362c509EEb5213#code",
-        "description": "Bridgehub proxy TransparentUpgradeableProxy.sol"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/matter-labs/zksync-protocol/tree/main/crates/zkevm_circuits/src/main_vm",
-        "description": "Main vm"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/matter-labs/zksync-crypto/tree/main/crates/snark-wrapper",
-        "description": "SNARK wrapper"
-      }
-    ],
-    "added": [
-      "https://www.tally.xyz/gov/zksync/proposal/39818012355511486328740463691883430307761328158522613751057493126514636439545?govid=eip155:324:0x76705327e682f2d96943280d99464ab61219e34f"
-    ],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-19T19:42:42.386761+00:00",
-    "event": "new_program",
-    "platform": "sherlock",
-    "handle": "433",
-    "name": "Kamino",
-    "url": "https://audits.sherlock.xyz/bug-bounties/433",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Kamino-Finance/audits",
-        "description": "sherlock scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Kamino-Finance/kfarms",
-        "description": "sherlock scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Kamino-Finance/klend",
-        "description": "sherlock scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Kamino-Finance/kliquidity-sdk",
-        "description": "sherlock scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Kamino-Finance/kvault",
-        "description": "sherlock scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Kamino-Finance/scope",
-        "description": "sherlock scope"
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-19T20:42:07.629511+00:00",
     "event": "new_program",
     "platform": "hackerone",
@@ -6871,6 +6773,67 @@
     "name": "Backblaze",
     "url": "https://hackerone.com/backblaze",
     "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-08T12:19:40.871765+00:00",
+    "event": "new_program",
+    "platform": "hackerone",
+    "handle": "omise",
+    "name": "Omise",
+    "url": "https://hackerone.com/omise",
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "github.com",
+        "description": "https://github.com/omise"
+      }
+    ],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-08T12:19:42.406479+00:00",
+    "event": "new_program",
+    "platform": "immunefi",
+    "handle": "audit-comp-polyester",
+    "name": "Audit Comp | Polyester",
+    "url": "https://immunefi.com/bug-bounty/audit-comp-polyester",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-polyester/tree/86c7854d74967dd4db5db672eb5b07cf963cd67d/src/active/bridge",
+        "description": "Zipper bridge: ZipperEndpoint (requests, votes, execution, refunds), ZipperFactoryChain, ZipperFactoryKey, ZipperFactoryFee, ZipperFactoryToken, DepositBatchRouter, ValidationBatchRouter. ZipperFactoryVault and ZipperFactorySubVault are out of scope"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-polyester/tree/86c7854d74967dd4db5db672eb5b07cf963cd67d/src/active/tokens/ZToken.sol",
+        "description": "ZToken, the ERC-20 created by ZipperFactoryToken for each source chain and source token. SToken.sol, a local test token, is out of scope"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-polyester/tree/86c7854d74967dd4db5db672eb5b07cf963cd67d/src/active/account",
+        "description": "FundingAccount, the uAsset ledger that holds every deposited zToken, with its interfaces"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-polyester/tree/86c7854d74967dd4db5db672eb5b07cf963cd67d/src/active/guard",
+        "description": "GuardRegistry, guard-signed approvals for FundingAccount allowlist changes, with its interface"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-polyester/tree/86c7854d74967dd4db5db672eb5b07cf963cd67d/src/active/libs",
+        "description": "MathLib and StringLib, as used by the contracts in scope"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/immunefi-team/audit-comp-polyester/tree/86c7854d74967dd4db5db672eb5b07cf963cd67d/src/active/utils",
+        "description": "RepeatCallGuard, as used by the contracts in scope"
+      }
+    ],
     "added": [],
     "removed": [],
     "github_repos": []
