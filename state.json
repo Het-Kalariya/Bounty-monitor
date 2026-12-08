@@ -339,7 +339,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 77,
+    "resp_eff": 78,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1152,7 +1152,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 47,
+    "resp_eff": 42,
     "bounty_days": 209.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -2864,7 +2864,7 @@
     "github_repos": []
   },
   "hackerone:visa": {
-    "hash": "5ec78a9a65b459b183f1f968311931956f96de7b",
+    "hash": "e00200ba962ab6e946b70d5b0ca72adbb6d2dec6",
     "bounty": true,
     "source": false,
     "name": "Visa",
@@ -3142,7 +3142,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 87,
+    "resp_eff": 86,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4255,7 +4255,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 83,
+    "resp_eff": 84,
     "bounty_days": 15.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9980,7 +9980,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 86,
+    "resp_eff": 85,
     "bounty_days": 464.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -41881,54 +41881,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:envelop-smart-contracts": {
-    "hash": "0e970255c180b4be8d32327e3429df10b0d3bb44",
-    "bounty": true,
-    "source": true,
-    "name": "ENVELOP Smart Contracts",
-    "url": "https://hackenproof.com/programs/envelop-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/WrapperBaseV1.sol",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/EnvelopwNFT721.sol",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/EnvelopwNFT1155.sol",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/AdvancedWhiteList.sol",
-        "description": ""
-      }
-    ],
-    "sc_total": 4,
-    "sc_ids": [
-      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/advancedwhitelist.sol",
-      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/envelopwnft1155.sol",
-      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/envelopwnft721.sol",
-      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/wrapperbasev1.sol"
-    ],
-    "github_repos": [
-      "dao-envelop/envelop-protocol-v1"
-    ]
-  },
   "hackenproof:current-smart-contracts": {
     "hash": "77e7ef4fa4376f5b2fe279fd3ba9f90af06ddd71",
     "bounty": true,
@@ -42618,6 +42570,54 @@
     ],
     "github_repos": [
       "enkryptcom/enkrypt"
+    ]
+  },
+  "hackenproof:envelop-smart-contracts": {
+    "hash": "0e970255c180b4be8d32327e3429df10b0d3bb44",
+    "bounty": true,
+    "source": true,
+    "name": "ENVELOP Smart Contracts",
+    "url": "https://hackenproof.com/programs/envelop-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/WrapperBaseV1.sol",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/EnvelopwNFT721.sol",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/EnvelopwNFT1155.sol",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/AdvancedWhiteList.sol",
+        "description": ""
+      }
+    ],
+    "sc_total": 4,
+    "sc_ids": [
+      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/advancedwhitelist.sol",
+      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/envelopwnft1155.sol",
+      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/envelopwnft721.sol",
+      "https://github.com/dao-envelop/envelop-protocol-v1/blob/master/contracts/wrapperbasev1.sol"
+    ],
+    "github_repos": [
+      "dao-envelop/envelop-protocol-v1"
     ]
   },
   "hackenproof:evaa-smart-contracts": {
@@ -50589,26 +50589,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "sherlock:11": {
-    "hash": "7af6b0d849520791768053b59108d41fff735b37",
-    "bounty": false,
-    "source": false,
-    "name": "Sherlock link - Sherlock",
-    "url": "https://audits.sherlock.xyz/bug-bounties/11",
-    "platform": "sherlock",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "?",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "sherlock:114": {
     "hash": "7af6b0d849520791768053b59108d41fff735b37",
     "bounty": false,
@@ -51315,6 +51295,26 @@
     "source": false,
     "name": "Sherlock link - Sherlock",
     "url": "https://audits.sherlock.xyz/bug-bounties/82",
+    "platform": "sherlock",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "?",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "sherlock:11": {
+    "hash": "7af6b0d849520791768053b59108d41fff735b37",
+    "bounty": false,
+    "source": false,
+    "name": "Sherlock link - Sherlock",
+    "url": "https://audits.sherlock.xyz/bug-bounties/11",
     "platform": "sherlock",
     "bounty_min": 0,
     "bounty_max": 0,
@@ -56867,7 +56867,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-08T20:46:38.892154+00:00",
+    "updated_at": "2026-12-08T21:16:56.882914+00:00",
     "total": 1905,
     "qualifying": 387,
     "external": 346,
