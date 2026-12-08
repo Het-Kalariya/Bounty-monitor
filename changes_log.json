@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-10-15T12:44:46.162428+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "dawn",
-    "name": "DAWN USD.infra Vault",
-    "url": "https://immunefi.com/bug-bounty/dawn",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://bscscan.com/address/0x15a6f1f2705b3916b5b1d2b19b10f320778744c1",
-        "description": "InfraFi's on-chain contract on BNB Chain that receives, validates and stores the vault exchange rate published by infrafi-api, implements additional sanity checks and is used for downstream oracle consumption. In scope: rate-publishing authorization, staleness/validation, and any path to posting a manipulated or ripcord-blocked rate."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://solscan.io/token/dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL",
-        "description": "USD.tel stablecoin \u2014 M0 wrapped-M issued on Solana's Token-2022 program with the Pausable extension. In scope: InfraFi's mint configuration and pause-authority operation."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://solscan.io/account/EZ8sq2FNnmqQo254irAMGNp7c6B7DPuKh22SyXAwuXSn",
-        "description": "Loopscale credit vault holding InfraFi capital - loan book, NAV and share price computed on-chain by Loopscale; DAWN is the sole whitelisted borrower via a Squads V4 multisig. On-chain Anchor IDL fetchable. In scope: InfraFi's vault configuration and integration \u2014 deposit/withdraw, borrow/repay, and deal-valuation integration; borrower authorization; and the exchange-rate/share-price semantics DAWN reads and publishes. Loopscale protocol and program internals are out of scope (see below)."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://solscan.io/account/4rXteUmbxiXvgLqP14eQwtqkLyVNXVCBHnXyLQ9vZkSh",
-        "description": "Loopscale credit vault holding InfraFi capital - loan book, NAV and share price computed on-chain by Loopscale; DAWN is the sole whitelisted borrower via a Squads V4 multisig. On-chain Anchor IDL fetchable. In scope: InfraFi's vault configuration and integration \u2014 deposit/withdraw, borrow/repay, and deal-valuation integration; borrower authorization; and the exchange-rate/share-price semantics DAWN reads and publishes. Loopscale protocol and program internals are out of scope (see below)."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://bscscan.com/address/0x8b7eA48F5F528F5bCf256f75623dA98152Ec95f3",
-        "description": "InfraFi's on-chain contract on BNB Chain that receives, validates and stores the vault exchange rate published by infrafi-api, implements additional sanity checks and is used for downstream oracle consumption. In scope: rate-publishing authorization, staleness/validation, and any path to posting a manipulated or ripcord-blocked rate. Feed is purely informational."
-      }
-    ],
-    "added": [
-      "https://bscscan.com/address/0x8b7ea48f5f528f5bcf256f75623da98152ec95f3"
-    ],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-15T21:34:09.633325+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "lombard-finance",
-    "name": "Lombard Finance",
-    "url": "https://immunefi.com/bug-bounty/lombard-finance",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x8236a87084f8b84306f72007f36f2618a5634494",
-        "description": "LBTC Mainnet"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x055E84e7FE8955E2781010B866f10Ef6E1E77e59",
-        "description": "Proxy Upgrade Timelock"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xdad58dfa5c1a7a34419afdbe1f0d610efeea95e4",
-        "description": "Consortium"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xc750eCAC7250E0D18ecE2C7a5F130E3A765dc260",
-        "description": "BasculeV1"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xC3ecFE771564e3f28CFB7a9b203F4d10279338eD",
-        "description": "GMPBasculeV1"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
-        "description": "BTC.b"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x9eCe5fB1aB62d9075c4ec814b321e24D8EA021ac",
-        "description": "AssetRouter"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x964677F337d6528d659b1892D0045B8B27183fc0",
-        "description": "Mailbox"
-      }
-    ],
-    "added": [
-      "https://github.com/lombard-finance/evm-smart-contracts/blob/main/contracts/strategy/multiassetwithasyncredemptionstrategy.sol"
-    ],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-19T08:58:43.957393+00:00",
     "event": "new_program",
     "platform": "hackerone",
@@ -6861,5 +6766,119 @@
     ],
     "removed": [],
     "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-08T04:50:08.897246+00:00",
+    "event": "scope_updated",
+    "platform": "hackerone",
+    "handle": "vercel",
+    "name": "Vercel",
+    "url": "https://hackerone.com/vercel",
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": " https://github.com/vercel-labs/**",
+        "description": "Only non-experimental repos"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/better-auth/better-auth",
+        "description": "In scope for core library issues, out of scope for example code / reference code or documentation unless documentation is severely putting users in harm way"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/nitrojs/nitro",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/nuxt/nuxt",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/sveltejs/kit",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/sveltejs/svelte",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/vercel",
+        "description": "If you have found a repository configuration issue (e.g. vulnerable GitHub Action), please report this here.\n\nOut of scope:\n- Vulnerable/outdated dependencies\n- Best practices\n- Bugs in the code itself: please report this to our responsible disclosure program instead."
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/vercel-labs/agent-skills",
+        "description": ""
+      }
+    ],
+    "added": [
+      "https://github.com/vercel-labs/**"
+    ],
+    "removed": [],
+    "github_repos": [
+      "vercel-labs/**"
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T04:50:10.538114+00:00",
+    "event": "new_repo",
+    "platform": "hackerone",
+    "handle": "vercel",
+    "name": "Vercel",
+    "url": "https://hackerone.com/vercel",
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": " https://github.com/vercel-labs/**",
+        "description": "Only non-experimental repos"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/better-auth/better-auth",
+        "description": "In scope for core library issues, out of scope for example code / reference code or documentation unless documentation is severely putting users in harm way"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/nitrojs/nitro",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/nuxt/nuxt",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/sveltejs/kit",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/sveltejs/svelte",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/vercel",
+        "description": "If you have found a repository configuration issue (e.g. vulnerable GitHub Action), please report this here.\n\nOut of scope:\n- Vulnerable/outdated dependencies\n- Best practices\n- Bugs in the code itself: please report this to our responsible disclosure program instead."
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/vercel-labs/agent-skills",
+        "description": ""
+      }
+    ],
+    "added": [
+      "https://github.com/vercel-labs/**"
+    ],
+    "removed": [],
+    "github_repos": [
+      "vercel-labs/**"
+    ]
   }
 ]
