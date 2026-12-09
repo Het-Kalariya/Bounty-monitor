@@ -1,321 +1,5 @@
 [
   {
-    "timestamp": "2026-10-20T00:44:33.877042+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "zoom",
-    "name": "Zoom",
-    "url": "https://explore.zoom.us/docs/ent/h1.html",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-20T10:37:24.523455+00:00",
-    "event": "new_program",
-    "platform": "hackerone",
-    "handle": "basecamp",
-    "name": "Basecamp",
-    "url": "https://hackerone.com/basecamp",
-    "sc_targets": [
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/basecamp/once-campfire",
-        "description": "[Campfire](https://once.com/campfire) is an installable, self-hosted group chat system designed, built, and backed by 37signals.\n\nhttps://once.com/campfire"
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/basecamp/trix",
-        "description": "[Trix](https://trix-editor.org/) is a rich text editor used in HEY. \n\nFindings in Trix that are reproducible in HEY are eligible for bounties, but other issues that are mitigated in HEY and only reproducible in standalone Trix or in a different app setting are not eligible for bounty. "
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/basecamp/writebook",
-        "description": "[Writebook](https://once.com/writebook) is an installable, self-hosted app to publish your own books on the web. \n\nhttps://once.com/writebook"
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-20T15:31:23.433549+00:00",
-    "event": "new_program",
-    "platform": "immunefi",
-    "handle": "paxos-labs",
-    "name": "Paxos Labs",
-    "url": "https://immunefi.com/bug-bounty/paxos-labs",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x49AAA987b1a7e9E4AE091dcD8332c39F322D7d28#code",
-        "description": "TransitStation contract. Receives orders and also allows execution of orders."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x91FE06C6E9F97E7DE4580A280E03046155f8e1e3",
-        "description": "Transit BoringVault contract. Custodies funds from user orders and allows it to be routed to various venues based on secure permissions."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x666156ab52bb9984F5c3985726f048Dd4A73887a#code",
-        "description": "Transit Manager contract. Part of BoringVault architecture that allows merkle root based permissions to move funds."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x3B4decc43d2173280198B46532Ef570062FCc8f5#code",
-        "description": "Transit RolesAuthority contract. Solmate library for auth logic."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xF34942E8612ccE476307B30a6246B43ce42B5D20#code",
-        "description": "Transit Decoder contract. Used in conjunction with the Manager contract for secure permissions."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x6c6494Fd9962eB98B94ffA48F6679058F820700e#code",
-        "description": "PAXGy Token BoringVault. Custodies funds and deploys them into strategies."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x353741aBa79974a90F88594f6CBd1a9c54651015#code",
-        "description": "PAXGy Manager Contract."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x397e38359f169748a02bc11f98D4f451FE88C1fd#code",
-        "description": "PAXGy Accountant contract. Stores the NAV of the vault shares."
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-20T16:55:44.738482+00:00",
-    "event": "scope_updated",
-    "platform": "hackerone",
-    "handle": "vercel",
-    "name": "Vercel",
-    "url": "https://hackerone.com/vercel",
-    "sc_targets": [
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/nitrojs/nitro",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/nuxt/nuxt",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/sveltejs/kit",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/sveltejs/svelte",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel",
-        "description": "If you have found a repository configuration issue (e.g. vulnerable GitHub Action), please report this here.\n\nOut of scope:\n- Vulnerable/outdated dependencies\n- Best practices\n- Bugs in the code itself: please report this to our responsible disclosure program instead."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel-labs/agent-skills",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel-labs/skills",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel/ai",
-        "description": ""
-      }
-    ],
-    "added": [
-      "https://github.com/sveltejs/kit"
-    ],
-    "removed": [],
-    "github_repos": [
-      "sveltejs/kit"
-    ]
-  },
-  {
-    "timestamp": "2026-10-20T16:55:46.250216+00:00",
-    "event": "new_repo",
-    "platform": "hackerone",
-    "handle": "vercel",
-    "name": "Vercel",
-    "url": "https://hackerone.com/vercel",
-    "sc_targets": [
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/nitrojs/nitro",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/nuxt/nuxt",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/sveltejs/kit",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/sveltejs/svelte",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel",
-        "description": "If you have found a repository configuration issue (e.g. vulnerable GitHub Action), please report this here.\n\nOut of scope:\n- Vulnerable/outdated dependencies\n- Best practices\n- Bugs in the code itself: please report this to our responsible disclosure program instead."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel-labs/agent-skills",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel-labs/skills",
-        "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/vercel/ai",
-        "description": ""
-      }
-    ],
-    "added": [
-      "https://github.com/sveltejs/kit"
-    ],
-    "removed": [],
-    "github_repos": [
-      "sveltejs/kit"
-    ]
-  },
-  {
-    "timestamp": "2026-10-20T16:55:47.735148+00:00",
-    "event": "bounty_enabled",
-    "platform": "immunefi",
-    "handle": "rootstocklabs",
-    "name": "RootstockLabs",
-    "url": "https://immunefi.com/bug-bounty/rootstocklabs",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/powpeg-node",
-        "description": "powpeg-node"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/rskj",
-        "description": "rskj"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/rsk-powhsm/releases/latest",
-        "description": "PowHSM"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/bridges-core-sdk",
-        "description": "bridges-core-sdk"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/flyover-sdk",
-        "description": "flyover-sdk"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/liquidity-provider-server",
-        "description": "liquidity-provider-server"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/2wp-api",
-        "description": "2wp-api"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/2wp-app",
-        "description": "2wp-app"
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-20T21:45:49.117243+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "rootstocklabs",
-    "name": "RootstockLabs",
-    "url": "https://immunefi.com/bug-bounty/rootstocklabs",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/powpeg-node",
-        "description": "powpeg-node"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/rskj",
-        "description": "rskj"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/rsk-powhsm/releases/latest",
-        "description": "PowHSM"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/bridges-core-sdk",
-        "description": "bridges-core-sdk"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/flyover-sdk",
-        "description": "flyover-sdk"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/rsksmart/liquidity-provider-server",
-        "description": "liquidity-provider-server"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://immunefi.com/bug-bounty/rootstocklabs",
-        "description": "Primacy of Impact"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://rootstock.blockscout.com/address/0x9270733402dc7c5730ea24268fc11039fd75e189",
-        "description": "PegInContract"
-      }
-    ],
-    "added": [],
-    "removed": [
-      "https://github.com/rsksmart/2wp-api",
-      "https://github.com/rsksmart/2wp-app"
-    ],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-21T20:50:13.385481+00:00",
     "event": "new_program",
     "platform": "sherlock",
@@ -6832,6 +6516,90 @@
     "handle": "linktree",
     "name": "Linktree",
     "url": "https://bugcrowd.com/linktree-mbb-og",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:37.440893+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zabbix",
+    "name": "Zabbix",
+    "url": "https://hackerone.com/zabbix",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:39.065547+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zapier",
+    "name": "Zapier",
+    "url": "https://zapier.com/engineering/bug-bounty-program/",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:40.667360+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zenly",
+    "name": "Zenly",
+    "url": "https://hackerone.com/zenly",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:42.289223+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zetachain",
+    "name": "ZetaChain",
+    "url": "https://hackenproof.com/zetachain",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:43.905116+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zerodha",
+    "name": "Zerodha",
+    "url": "https://zerodha.com/bug-bounty/",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:45.553791+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zilliqa",
+    "name": "Zilliqa",
+    "url": "https://hackerone.com/zilliqa",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-09T00:16:47.172219+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "zomato",
+    "name": "Zomato",
+    "url": "https://hackerone.com/zomato",
     "sc_targets": [],
     "added": [],
     "removed": [],
