@@ -1,182 +1,5 @@
 [
   {
-    "timestamp": "2026-10-22T16:09:14.723637+00:00",
-    "event": "new_program",
-    "platform": "hackenproof",
-    "handle": "redstone-smart-contracts",
-    "name": "RedStone Smart Contracts",
-    "url": "https://hackenproof.com/programs/redstone-smart-contracts",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/evm-connector/contracts",
-        "description": "EVM\r\nPull model contracts"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/evm-adapters/contracts",
-        "description": "EVM\r\nPull model contracts"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/rust-sdk/tree/main/crates/redstone",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/stellar-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/sui-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/solana-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/radix-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://app.redstone.finance/app/feeds",
-        "description": "All deployed contracts (on all supported chains) listed here"
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-23T02:47:06.594441+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "sbb---swiss-federal-railways",
-    "name": "SBB - Swiss Federal Railways",
-    "url": "https://app.intigriti.com/programs/sbb/sbbglobal/detail",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-23T12:52:50.653255+00:00",
-    "event": "scope_updated",
-    "platform": "hackerone",
-    "handle": "wordpress",
-    "name": "WordPress",
-    "url": "https://hackerone.com/wordpress",
-    "sc_targets": [
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "*.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org",
-        "description": "**Do _not_ pentest Trac instances**, it's very annoying to clean up after. Setup a local environment instead; the custom source code is available via the Git command below, in the `trac.wordpress.org` subfolder. **If you ignore this you'll forfeit any bounty.**\n\nThe projects here are kept mostly for archival purposes and non-critical information disclosure will generally not be eligible for a bounty.\n\nOnly report vulnerabilities in our custom code, don't report vulnerabilities that only exist upstream in Trac itself. Report those directly to info@edgewall.com.\n\nAll source code that isn't behind authentication is intended to be public. The source code itself has `High` CVSS impact scores. The applications that manage the code (Trac, Git, SVN, etc) have `Low` scores, except for vulnerabilities that allow modifications to the source code.\n\nMost of the source code in these domains is contained in the \"meta\" repository: `git clone git://meta.git.wordpress.org/`"
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "BuddyPress Core",
-        "description": "Download source code from: https://buddypress.org/download/\n\nIssues are in scope only if they can be exploited without an authenticated user account. Issues that require authenticated roles like Contributor+ or those that can only be granted by an admin are ineligible unless you can demonstrate a significant and high impact escalation, like a clear path to admin escalation or remote code execution."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "Create Block Theme",
-        "description": "The Create Block Theme plugin at https://github.com/WordPress/create-block-theme.\n\nIssues are in scope only if they can be exploited without an authenticated user account. Issues that require authenticated roles like Contributor+ or those that can only be granted by an admin are ineligible."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "GlotPress",
-        "description": "All code located under [the GlotPress organization](https://github.com/GlotPress/) on GitHub.\n\nThe most important target is the `glotpress-wp` repository. Other repositories are in scope, but may have a lower importance.\n\nIssues are in scope only if they can be exploited without an authenticated user account. Issues that require authenticated roles like Contributor+ or those that can only be granted by an admin are ineligible unless you can demonstrate a significant and high impact escalation, like a clear path to admin escalation or remote code execution."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "Gutenberg",
-        "description": "Download source code from https://github.com/WordPress/gutenberg"
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "Official WordPress plugins",
-        "description": "Only plugins that are officially maintained by WordPress.org are in scope. Most plugins have their own asset, use this asset only for those that don't.\n\nIssues are in scope only if they can be exploited without an authenticated user account. Issues that require authenticated roles like Contributor+ or those that can only be granted by an admin are ineligible unless you can demonstrate a significant and high impact escalation, like a clear path to admin escalation or remote code execution.\n\nNote that some third-party plugins incorrectly list `wordpressdotorg` as a contributor or developer. These are not in scope."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "Other github.com/wordpress repos",
-        "description": "Please check all other assets before using this one.\n\nThis only covers repos under https://github.com/wordpress that are not covered by any other asset.\n\nIssues are in scope only if they can be exploited without an authenticated user account. Issues that require authenticated roles like Contributor+ or those that can only be granted by an admin are ineligible."
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "Playground",
-        "description": "Covers https://playground.wordpress.net and https://github.com/WordPress/wordpress-playground .\n\nIssues are in scope only if they can be exploited without an authenticated user account. Issues that require authenticated roles like Contributor+ or those that can only be granted by an admin are ineligible unless you can demonstrate a significant and high impact escalation, like a clear path to admin escalation or remote code execution."
-      }
-    ],
-    "added": [
-      "other github.com/wordpress repos"
-    ],
-    "removed": [
-      "github.com/wordpress"
-    ],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-23T21:32:45.237653+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "paxos-labs",
-    "name": "Paxos Labs",
-    "url": "https://immunefi.com/bug-bounty/paxos-labs",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x49AAA987b1a7e9E4AE091dcD8332c39F322D7d28#code",
-        "description": "TransitStation contract. Receives orders and also allows execution of orders."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x91FE06C6E9F97E7DE4580A280E03046155f8e1e3",
-        "description": "Transit BoringVault contract. Custodies funds from user orders and allows it to be routed to various venues based on secure permissions."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x666156ab52bb9984F5c3985726f048Dd4A73887a#code",
-        "description": "Transit Manager contract. Part of BoringVault architecture that allows merkle root based permissions to move funds."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x3B4decc43d2173280198B46532Ef570062FCc8f5#code",
-        "description": "Transit RolesAuthority contract. Solmate library for auth logic."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xF34942E8612ccE476307B30a6246B43ce42B5D20#code",
-        "description": "Transit Decoder contract. Used in conjunction with the Manager contract for secure permissions."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x6c6494Fd9962eB98B94ffA48F6679058F820700e#code",
-        "description": "PAXGy Token BoringVault. Custodies funds and deploys them into strategies."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x353741aBa79974a90F88594f6CBd1a9c54651015#code",
-        "description": "PAXGy Manager Contract."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x397e38359f169748a02bc11f98D4f451FE88C1fd#code",
-        "description": "PAXGy Accountant contract. Stores the NAV of the vault shares."
-      }
-    ],
-    "added": [
-      "https://etherscan.io/address/0x91248711709bc6a09078baf79eb9f9be5035870a#code"
-    ],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-24T00:55:06.071612+00:00",
     "event": "new_external",
     "platform": "chaos",
@@ -6544,6 +6367,54 @@
     "handle": "soundcloud",
     "name": "SoundCloud",
     "url": "https://bugcrowd.com/soundcloud",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-11T00:35:08.794514+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "winni",
+    "name": "WINNI",
+    "url": "https://www.winni.in/bug-bounty",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-11T00:35:10.470354+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "wise",
+    "name": "Wise",
+    "url": "https://bugcrowd.com/wise",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-11T00:35:12.128820+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "wombat-exchange",
+    "name": "Wombat Exchange",
+    "url": "https://immunefi.com/bounty/wombatexchange/",
+    "sc_targets": [],
+    "added": [],
+    "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-11T00:35:13.794689+00:00",
+    "event": "new_external",
+    "platform": "chaos",
+    "handle": "yatra",
+    "name": "Yatra",
+    "url": "https://www.yatra.com/online/bug-bounty",
     "sc_targets": [],
     "added": [],
     "removed": [],
