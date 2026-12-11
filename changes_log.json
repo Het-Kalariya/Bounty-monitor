@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-10-24T00:55:06.071612+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "western-union",
-    "name": "Western Union",
-    "url": "https://bugcrowd.com/westernunion",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
-    "timestamp": "2026-10-24T05:16:10.217036+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "brave-software",
-    "name": "Brave Software",
-    "url": "https://hackerone.com/brave",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-26T00:54:40.089629+00:00",
     "event": "new_external",
     "platform": "chaos",
@@ -6419,5 +6395,129 @@
     "added": [],
     "removed": [],
     "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-11T04:05:19.586077+00:00",
+    "event": "scope_updated",
+    "platform": "immunefi",
+    "handle": "sky",
+    "name": "Sky",
+    "url": "https://immunefi.com/bug-bounty/sky",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/dai.sol",
+        "description": "MCD_DAI"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/spot.sol",
+        "description": "MCD_SPOT"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/pot.sol",
+        "description": "MCD_POT"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/flap.sol",
+        "description": "MCD_FLAP"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/flop.sol",
+        "description": "MCD_FLOP"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/vow.sol",
+        "description": "MCD_VOW"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/dapphub/ds-weth/blob/master/src/weth9.sol",
+        "description": "MCD_ETH"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/vat.sol",
+        "description": "MCD_VAT"
+      }
+    ],
+    "added": [
+      "https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/swap-asset/swapassetfacet.sol",
+      "https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-halo/nfathalofacet.sol",
+      "https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-prime/nfatprimefacet.sol",
+      "https://github.com/sky-ecosystem/l2-multicall-spell/blob/dev/src/l2multicallspell.sol",
+      "https://github.com/sky-ecosystem/nfat/blob/fa089fe0507fdc2c369562ae0d6ee262fb128a0e/src/nfatfacility.sol"
+    ],
+    "removed": [],
+    "github_repos": [
+      "sky-ecosystem/l2-multicall-spell",
+      "sky-ecosystem/nfat"
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T04:05:21.277956+00:00",
+    "event": "new_repo",
+    "platform": "immunefi",
+    "handle": "sky",
+    "name": "Sky",
+    "url": "https://immunefi.com/bug-bounty/sky",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/dai.sol",
+        "description": "MCD_DAI"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/spot.sol",
+        "description": "MCD_SPOT"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/pot.sol",
+        "description": "MCD_POT"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/flap.sol",
+        "description": "MCD_FLAP"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/flop.sol",
+        "description": "MCD_FLOP"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/vow.sol",
+        "description": "MCD_VOW"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/dapphub/ds-weth/blob/master/src/weth9.sol",
+        "description": "MCD_ETH"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/sky-ecosystem/dss/blob/master/src/vat.sol",
+        "description": "MCD_VAT"
+      }
+    ],
+    "added": [
+      "https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/swap-asset/swapassetfacet.sol",
+      "https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-halo/nfathalofacet.sol",
+      "https://github.com/sky-ecosystem/diamond-pau/blob/cbf71b2ac840ca9288eb867d3dd354e08089e1d7/src/facets/nfat-prime/nfatprimefacet.sol",
+      "https://github.com/sky-ecosystem/l2-multicall-spell/blob/dev/src/l2multicallspell.sol",
+      "https://github.com/sky-ecosystem/nfat/blob/fa089fe0507fdc2c369562ae0d6ee262fb128a0e/src/nfatfacility.sol"
+    ],
+    "removed": [],
+    "github_repos": [
+      "sky-ecosystem/l2-multicall-spell",
+      "sky-ecosystem/nfat"
+    ]
   }
 ]
