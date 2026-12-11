@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-10-26T00:54:40.089629+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "yandex",
-    "name": "Yandex",
-    "url": "https://yandex.com/bugbounty/index",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-26T00:54:41.580803+00:00",
     "event": "new_external",
     "platform": "chaos",
@@ -6519,5 +6507,66 @@
       "sky-ecosystem/l2-multicall-spell",
       "sky-ecosystem/nfat"
     ]
+  },
+  {
+    "timestamp": "2026-12-11T05:05:58.271771+00:00",
+    "event": "scope_updated",
+    "platform": "immunefi",
+    "handle": "sparklend",
+    "name": "Spark",
+    "url": "https://immunefi.com/bug-bounty/sparklend",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://basescan.org/address/0x983eC82E45C61a42FDDA7B3c43B8C767004c8A74",
+        "description": "ALM_RATE_LIMITS"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/sparkdotfi/spark-dev-docs",
+        "description": "Spark Developer Documentation (devs.spark.fi)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://arbiscan.io/address/0xcA61540eC2AC74E6954FA558B4aF836d95eCb91b#code",
+        "description": "DSR_RECEIVER"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x02C3eA4e34C0cBd694D2adFa2c690EECbC1793eE#code",
+        "description": "POOL_ADDRESSES_PROVIDER"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xF7b656C95420194b79687fc86D965FB51DA4799F#code",
+        "description": "POOL_CONFIGURATOR_IMPL"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x57a2957651DA467fCD4104D749f2F3684784c25a#code",
+        "description": "GNO_DEBT_TOKEN"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x4042127DecC0cF7cc0966791abebf7F76294DeF3#code",
+        "description": "OPTIMISM_DSR_FORWARDER"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/marsfoundation/xchain-ssr-oracle/blob/master/src/forwarders/SSROracleForwarderBase.sol",
+        "description": "SSROracleForwarderBase"
+      }
+    ],
+    "added": [
+      "https://optimistic.etherscan.io/address/0xf94473bf6ef648638a7b1eeef354fe440721ef41",
+      "https://www.oklink.com/xlayer/address/0x076a35b18c1bd7191c73681bd3e3f0ed014c47b4#code",
+      "https://www.oklink.com/xlayer/address/0x112e1284e89e4ca678bdb13bc22e33eab45e194c#code"
+    ],
+    "removed": [
+      "https://www.oklink.com/xlayer/address/0x039bc8cae7a5b2b981e5ed98b840c76c7fbacdac#code",
+      "https://www.oklink.com/xlayer/address/0x0b33b8974ede2985ac9e41931314337c01543ffe#code",
+      "https://www.oklink.com/xlayer/address/0xacae58f96c959a792faeaec72ca870c2e36b3c80#code"
+    ],
+    "github_repos": []
   }
 ]
