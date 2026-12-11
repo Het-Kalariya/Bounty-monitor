@@ -19919,6 +19919,105 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:rysk-finance": {
+    "hash": "a01e390b080e2d61a280406b9b45a335bee377b3",
+    "bounty": true,
+    "source": true,
+    "name": "Rysk Finance",
+    "url": "https://immunefi.com/bug-bounty/rysk-finance",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 150000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x24a44f1dc25540c62c1196FfC297dFC951C91aB4#code",
+        "description": "HyperEVM \u00b7 MarginPool (V12): holds all V12 option collateral"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x8C8bcb6D2c0E31c5789253EcC8431cA6209B4E35#code",
+        "description": "HyperEVM \u00b7 Rysk (operator contract): authorized caller that settles RFQ trades, transfers, redemptions and settlement"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x691a5fc3a81a144e36c6C4fBCa1fC82843c80d0d#code",
+        "description": "HyperEVM \u00b7 MMarket: market-maker deposits that pay premiums"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x84d84e481b49b8bc5a55f17aaf8181c21a29b212#code",
+        "description": "HyperEVM \u00b7 Controller: entry point for every option action"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://repo.sourcify.dev/999/0x577b846A95711015769452F7f29d8054Cf087964",
+        "description": "HyperEVM \u00b7 ControllerLogic (proxy): redeem, settle and physical settlement logic"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://repo.sourcify.dev/999/0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6",
+        "description": "HyperEVM \u00b7 ControllerLogic implementation 0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6 (behind the HyperEVM ControllerLogic proxy, verified source)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://repo.sourcify.dev/999/0x664aD80F6891cD663228Dc9d1510a6A5Db57e815",
+        "description": "HyperEVM \u00b7 Oracle: expiry prices used for settlement, and the pricers it names"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0x9219ad4bfe15d2a65d96e935aa75f645aa6b9f22#code",
+        "description": "HyperEVM \u00b7 MarginCalculator: margin and payout calculation"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0xd3fed88e2a1723802873e0bb74ab198d01644e18#code",
+        "description": "HyperEVM \u00b7 OtokenFactory and oTokens (Otoken implementation 0x7E2C588f5f532041a62B2771eaf6Ee5Df2c94fd4)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hyperevmscan.io/address/0xd11429254441eefe066c40c54170b54179521ba0#code",
+        "description": "HyperEVM \u00b7 Whitelist and AddressBook (AddressBook 0xFfCE2d20e0f68dcEDbCE657175684845f9593f34)"
+      }
+    ],
+    "sc_total": 27,
+    "sc_ids": [
+      "https://etherscan.io/address/0x0fc2c168eb667d8a3a79d8d93fa104b35b0ab17c#code",
+      "https://etherscan.io/address/0x12a86ae14992c5a5e8671d30cfd60289f9d0afbe#code",
+      "https://etherscan.io/address/0x597b71795a0358137a5eae5ee6f35c4f58f53f13#code",
+      "https://etherscan.io/address/0x684404f2aebad87a6803f13741b1d638bfe2c671#code",
+      "https://etherscan.io/address/0x6c02b4044473668bcd4fb1d5d6d0644567128ddb#code",
+      "https://etherscan.io/address/0x6f878af459a2ebfee13bc2b047cc240d5e08540d#code",
+      "https://etherscan.io/address/0x73ec54ab513055e211e09a0f9ce9758332088f24#code",
+      "https://etherscan.io/address/0x7a3ddeac7a0ae6dfa9391c764499a3564f3c2aad#code",
+      "https://etherscan.io/address/0x7c42e7ce0cda60833b5c7f9d647798d573bbed6c#code",
+      "https://etherscan.io/address/0xb293323daf4e5f1313f7804fe58818f633747d0d#code",
+      "https://etherscan.io/address/0xc01c9ef5de5862354add9501a29e8765cff01c32#code",
+      "https://etherscan.io/address/0xc11a4767d83fb2ab643cfc30288a7ee9690009a7#code",
+      "https://etherscan.io/address/0xc64453119e2728e956f0815447efb1e1eb30df2d#code",
+      "https://hyperevmscan.io/address/0x04789ddfd9f775ce9c26bf2d10085d75ecc3f84a#code",
+      "https://hyperevmscan.io/address/0x24a44f1dc25540c62c1196ffc297dfc951c91ab4#code",
+      "https://hyperevmscan.io/address/0x425ffab71cefc7ab96cbfbb75282e731234c1885#code",
+      "https://hyperevmscan.io/address/0x691a5fc3a81a144e36c6c4fbca1fc82843c80d0d#code",
+      "https://hyperevmscan.io/address/0x84d84e481b49b8bc5a55f17aaf8181c21a29b212#code",
+      "https://hyperevmscan.io/address/0x8c8bcb6d2c0e31c5789253ecc8431ca6209b4e35#code",
+      "https://hyperevmscan.io/address/0x9219ad4bfe15d2a65d96e935aa75f645aa6b9f22#code",
+      "https://hyperevmscan.io/address/0xade51f1c5de15010adacccf2d19ad0d0bb610204#code",
+      "https://hyperevmscan.io/address/0xd11429254441eefe066c40c54170b54179521ba0#code",
+      "https://hyperevmscan.io/address/0xd3fed88e2a1723802873e0bb74ab198d01644e18#code",
+      "https://hyperevmscan.io/address/0xfb0c9d092e024a4576ba07aee7bbc96f7cfb7bed#code",
+      "https://repo.sourcify.dev/999/0x577b846a95711015769452f7f29d8054cf087964",
+      "https://repo.sourcify.dev/999/0x664ad80f6891cd663228dc9d1510a6a5db57e815",
+      "https://repo.sourcify.dev/999/0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6"
+    ],
+    "github_repos": []
+  },
   "immunefi:leather": {
     "hash": "39a4ad725089445813ae0bb0168c3f6ed0e22328",
     "bounty": true,
@@ -24345,105 +24444,6 @@
       "aleo-labs-protocol/snarkos",
       "aleo-labs-protocol/snarkvm"
     ]
-  },
-  "immunefi:rysk-finance": {
-    "hash": "a01e390b080e2d61a280406b9b45a335bee377b3",
-    "bounty": true,
-    "source": true,
-    "name": "Rysk Finance",
-    "url": "https://immunefi.com/bug-bounty/rysk-finance",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 150000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0x24a44f1dc25540c62c1196FfC297dFC951C91aB4#code",
-        "description": "HyperEVM \u00b7 MarginPool (V12): holds all V12 option collateral"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0x8C8bcb6D2c0E31c5789253EcC8431cA6209B4E35#code",
-        "description": "HyperEVM \u00b7 Rysk (operator contract): authorized caller that settles RFQ trades, transfers, redemptions and settlement"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0x691a5fc3a81a144e36c6C4fBCa1fC82843c80d0d#code",
-        "description": "HyperEVM \u00b7 MMarket: market-maker deposits that pay premiums"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0x84d84e481b49b8bc5a55f17aaf8181c21a29b212#code",
-        "description": "HyperEVM \u00b7 Controller: entry point for every option action"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://repo.sourcify.dev/999/0x577b846A95711015769452F7f29d8054Cf087964",
-        "description": "HyperEVM \u00b7 ControllerLogic (proxy): redeem, settle and physical settlement logic"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://repo.sourcify.dev/999/0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6",
-        "description": "HyperEVM \u00b7 ControllerLogic implementation 0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6 (behind the HyperEVM ControllerLogic proxy, verified source)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://repo.sourcify.dev/999/0x664aD80F6891cD663228Dc9d1510a6A5Db57e815",
-        "description": "HyperEVM \u00b7 Oracle: expiry prices used for settlement, and the pricers it names"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0x9219ad4bfe15d2a65d96e935aa75f645aa6b9f22#code",
-        "description": "HyperEVM \u00b7 MarginCalculator: margin and payout calculation"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0xd3fed88e2a1723802873e0bb74ab198d01644e18#code",
-        "description": "HyperEVM \u00b7 OtokenFactory and oTokens (Otoken implementation 0x7E2C588f5f532041a62B2771eaf6Ee5Df2c94fd4)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hyperevmscan.io/address/0xd11429254441eefe066c40c54170b54179521ba0#code",
-        "description": "HyperEVM \u00b7 Whitelist and AddressBook (AddressBook 0xFfCE2d20e0f68dcEDbCE657175684845f9593f34)"
-      }
-    ],
-    "sc_total": 27,
-    "sc_ids": [
-      "https://etherscan.io/address/0x0fc2c168eb667d8a3a79d8d93fa104b35b0ab17c#code",
-      "https://etherscan.io/address/0x12a86ae14992c5a5e8671d30cfd60289f9d0afbe#code",
-      "https://etherscan.io/address/0x597b71795a0358137a5eae5ee6f35c4f58f53f13#code",
-      "https://etherscan.io/address/0x684404f2aebad87a6803f13741b1d638bfe2c671#code",
-      "https://etherscan.io/address/0x6c02b4044473668bcd4fb1d5d6d0644567128ddb#code",
-      "https://etherscan.io/address/0x6f878af459a2ebfee13bc2b047cc240d5e08540d#code",
-      "https://etherscan.io/address/0x73ec54ab513055e211e09a0f9ce9758332088f24#code",
-      "https://etherscan.io/address/0x7a3ddeac7a0ae6dfa9391c764499a3564f3c2aad#code",
-      "https://etherscan.io/address/0x7c42e7ce0cda60833b5c7f9d647798d573bbed6c#code",
-      "https://etherscan.io/address/0xb293323daf4e5f1313f7804fe58818f633747d0d#code",
-      "https://etherscan.io/address/0xc01c9ef5de5862354add9501a29e8765cff01c32#code",
-      "https://etherscan.io/address/0xc11a4767d83fb2ab643cfc30288a7ee9690009a7#code",
-      "https://etherscan.io/address/0xc64453119e2728e956f0815447efb1e1eb30df2d#code",
-      "https://hyperevmscan.io/address/0x04789ddfd9f775ce9c26bf2d10085d75ecc3f84a#code",
-      "https://hyperevmscan.io/address/0x24a44f1dc25540c62c1196ffc297dfc951c91ab4#code",
-      "https://hyperevmscan.io/address/0x425ffab71cefc7ab96cbfbb75282e731234c1885#code",
-      "https://hyperevmscan.io/address/0x691a5fc3a81a144e36c6c4fbca1fc82843c80d0d#code",
-      "https://hyperevmscan.io/address/0x84d84e481b49b8bc5a55f17aaf8181c21a29b212#code",
-      "https://hyperevmscan.io/address/0x8c8bcb6d2c0e31c5789253ecc8431ca6209b4e35#code",
-      "https://hyperevmscan.io/address/0x9219ad4bfe15d2a65d96e935aa75f645aa6b9f22#code",
-      "https://hyperevmscan.io/address/0xade51f1c5de15010adacccf2d19ad0d0bb610204#code",
-      "https://hyperevmscan.io/address/0xd11429254441eefe066c40c54170b54179521ba0#code",
-      "https://hyperevmscan.io/address/0xd3fed88e2a1723802873e0bb74ab198d01644e18#code",
-      "https://hyperevmscan.io/address/0xfb0c9d092e024a4576ba07aee7bbc96f7cfb7bed#code",
-      "https://repo.sourcify.dev/999/0x577b846a95711015769452f7f29d8054cf087964",
-      "https://repo.sourcify.dev/999/0x664ad80f6891cd663228dc9d1510a6a5db57e815",
-      "https://repo.sourcify.dev/999/0xeb2c85f517cb1eb86a9a3162fa5c43d0865b4cc6"
-    ],
-    "github_repos": []
   },
   "immunefi:pancakeswap": {
     "hash": "568f186612f163d25fef865e01b6377232e6b9fb",
@@ -41753,26 +41753,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:deepfi-games": {
-    "hash": "690d1c2f6705c9dc7454b79893cfbb241b13437b",
-    "bounty": true,
-    "source": false,
-    "name": "DeepFi Games",
-    "url": "https://hackenproof.com/programs/deepfi-games",
-    "platform": "hackenproof",
-    "bounty_min": 200,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackenproof:current-smart-contracts": {
     "hash": "77e7ef4fa4376f5b2fe279fd3ba9f90af06ddd71",
     "bounty": true,
@@ -41834,6 +41814,26 @@
     "resp_eff": null,
     "bounty_days": null,
     "live_status": "PAUSED",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:deepfi-games": {
+    "hash": "690d1c2f6705c9dc7454b79893cfbb241b13437b",
+    "bounty": true,
+    "source": false,
+    "name": "DeepFi Games",
+    "url": "https://hackenproof.com/programs/deepfi-games",
+    "platform": "hackenproof",
+    "bounty_min": 200,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
     "sc_targets": [],
     "sc_total": 0,
     "sc_ids": [],
@@ -56711,7 +56711,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-11T08:37:53.732297+00:00",
+    "updated_at": "2026-12-11T09:05:34.577858+00:00",
     "total": 1902,
     "qualifying": 386,
     "external": 343,
