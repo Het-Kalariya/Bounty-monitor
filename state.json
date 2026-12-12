@@ -3874,7 +3874,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 9430,
-    "resp_eff": 63,
+    "resp_eff": 65,
     "bounty_days": 675.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8576,35 +8576,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "hackerone:brave": {
-    "hash": "a2f354a6ca0291c4ce7e9e674bab11bc723f80a1",
-    "bounty": true,
-    "source": true,
-    "name": "Brave Software",
-    "url": "https://hackerone.com/brave",
-    "platform": "hackerone",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "",
-    "bounty_note": "amount not in upstream feed",
-    "domains": 423,
-    "resp_eff": 100,
-    "bounty_days": 91.0,
-    "sc_targets": [
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/brave/*, https://github.com/brave-intl/*",
-        "description": "In general we're interested in vulnerabilities in all GitHub repos under brave/ and brave-intl/, barring explicit exclusions. Also exclude forks and archived repos."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/brave/*, https://github.com/brave-intl/*"
-    ],
-    "github_repos": [
-      "brave/*, https:"
-    ]
   },
   "hackerone:portswigger": {
     "hash": "22096e343eeaf5065d5071cac777b886ac6e3279",
@@ -51775,6 +51746,22 @@
     "bounty_days": null,
     "sc_targets": []
   },
+  "chaos:brave-software": {
+    "hash": "",
+    "bounty": true,
+    "source": false,
+    "name": "Brave Software",
+    "url": "https://hackerone.com/brave",
+    "platform": "chaos",
+    "origin": "hackerone",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "domains": 423,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": []
+  },
   "chaos:boozt-fashion": {
     "hash": "",
     "bounty": true,
@@ -56721,10 +56708,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-12T00:56:56.225693+00:00",
+    "updated_at": "2026-12-12T01:24:21.380615+00:00",
     "total": 1902,
-    "qualifying": 386,
-    "external": 342,
+    "qualifying": 385,
+    "external": 343,
     "blockchain": 323,
     "feed_ids": {
       "immunefi": [],
