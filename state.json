@@ -871,7 +871,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 72,
+    "resp_eff": 73,
     "bounty_days": 230.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3798,7 +3798,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 68,
+    "resp_eff": 66,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -41585,6 +41585,36 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:hinkal-bug-bounty": {
+    "hash": "e9bd696660688c89816108a07347d41add59d16a",
+    "bounty": true,
+    "source": true,
+    "name": "Hinkal Bug Bounty",
+    "url": "https://hackenproof.com/programs/hinkal-bug-bounty",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/Hinkal-Protocol/Hinkal-Contracts-Circuits",
+        "description": "Repo holding Hinkal Protocol's core smart contracts and Circom zero-knowledge circuits \u2014 the on-chain logic and proof system behind its private, EVM-based transactions."
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/hinkal-protocol/hinkal-contracts-circuits"
+    ],
+    "github_repos": [
+      "hinkal-protocol/hinkal-contracts-circuits"
+    ]
+  },
   "hackenproof:current-smart-contracts": {
     "hash": "77e7ef4fa4376f5b2fe279fd3ba9f90af06ddd71",
     "bounty": true,
@@ -43150,36 +43180,6 @@
     "github_repos": [
       "hackenproof-public/hasui-bug-bounty",
       "hackenproof-public/hawal-bug-bounty"
-    ]
-  },
-  "hackenproof:hinkal-bug-bounty": {
-    "hash": "e9bd696660688c89816108a07347d41add59d16a",
-    "bounty": true,
-    "source": true,
-    "name": "Hinkal Bug Bounty",
-    "url": "https://hackenproof.com/programs/hinkal-bug-bounty",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Hinkal-Protocol/Hinkal-Contracts-Circuits",
-        "description": "Repo holding Hinkal Protocol's core smart contracts and Circom zero-knowledge circuits \u2014 the on-chain logic and proof system behind its private, EVM-based transactions."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/hinkal-protocol/hinkal-contracts-circuits"
-    ],
-    "github_repos": [
-      "hinkal-protocol/hinkal-contracts-circuits"
     ]
   },
   "hackenproof:horizon-protocol-smart-contracts": {
@@ -56479,7 +56479,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-13T13:13:41.914026+00:00",
+    "updated_at": "2026-12-13T13:43:53.745001+00:00",
     "total": 1890,
     "qualifying": 384,
     "external": 339,
