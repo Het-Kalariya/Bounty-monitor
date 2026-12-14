@@ -1,56 +1,5 @@
 [
   {
-    "timestamp": "2026-10-27T18:27:27.249941+00:00",
-    "event": "scope_updated",
-    "platform": "hackenproof",
-    "handle": "redstone-smart-contracts",
-    "name": "RedStone Smart Contracts",
-    "url": "https://hackenproof.com/programs/redstone-smart-contracts",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/evm-connector/contracts",
-        "description": "EVM\nPull model contracts"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/rust-sdk/tree/main/crates/redstone",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/stellar-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/sui-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/solana-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/radix-connector",
-        "description": "Non-EVM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://app.redstone.finance/app/feeds",
-        "description": "All deployed contracts (on all supported chains) listed here"
-      }
-    ],
-    "added": [],
-    "removed": [
-      "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/evm-adapters/contracts",
-      "https://github.com/redstone-finance/redstone-oracles-monorepo/tree/main/packages/on-chain-relayer"
-    ],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-27T18:51:20.096866+00:00",
     "event": "scope_updated",
     "platform": "hackenproof",
@@ -6534,6 +6483,24 @@
     "removed": [
       "https://github.com/aleo-labs-protocol/leo"
     ],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-14T09:58:13.506594+00:00",
+    "event": "new_program",
+    "platform": "intigriti",
+    "handle": "upholdcom",
+    "name": "Uphold",
+    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+    "sc_targets": [
+      {
+        "asset_type": "wildcard",
+        "identifier": "github.com/uphold/*",
+        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
+      }
+    ],
+    "added": [],
+    "removed": [],
     "github_repos": []
   }
 ]
