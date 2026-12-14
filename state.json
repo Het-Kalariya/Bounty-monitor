@@ -173,7 +173,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 67,
+    "resp_eff": 68,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -928,7 +928,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 71,
+    "resp_eff": 75,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -3080,7 +3080,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 89,
+    "resp_eff": 88,
     "bounty_days": 24.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -5812,7 +5812,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 80,
+    "resp_eff": 79,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -6678,7 +6678,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 62,
+    "resp_eff": 63,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -7335,7 +7335,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 7151,
-    "resp_eff": 75,
+    "resp_eff": 76,
     "bounty_days": 2482.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8619,7 +8619,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 3730,
-    "resp_eff": 100,
+    "resp_eff": 98,
     "bounty_days": 922.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8861,7 +8861,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 5471,
-    "resp_eff": 69,
+    "resp_eff": 67,
     "bounty_days": 922.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -17990,25 +17990,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "intigriti:saltohomesolutions": {
-    "hash": "c95a26fde38f7882b75b87c2b7ed9e2e5d4dea63",
-    "bounty": true,
-    "source": false,
-    "name": "Salto Home Solutions",
-    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "platform": "intigriti",
-    "bounty_min": 5,
-    "bounty_max": 2000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "intigriti:saltovulnerabilitydisclosure": {
     "hash": "4234583b369abd8a892c2c33f5a02c717f6c158c",
     "bounty": false,
@@ -19765,6 +19746,120 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:lido": {
+    "hash": "00332866e79be8be509ab7a05c3426657862afd7",
+    "bounty": true,
+    "source": true,
+    "name": "Lido",
+    "url": "https://immunefi.com/bug-bounty/lido",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 2000000,
+    "bounty_ccy": "USDC/USDS/DAI/USDT",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://docs.lido.fi/deployed-contracts",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/core",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/aave-delivery-infrastructure",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/governance-crosschain-bridges",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/lido-l2",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/lido-l2-with-steth",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/mev-boost-relay-allowed-list",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/circuit-breaker",
+        "description": "circuit breaker"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/lidofinance/onchain-mon",
+        "description": "Auxiliary Services"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/lidofinance/community-staking-module",
+        "description": ""
+      }
+    ],
+    "sc_total": 21,
+    "sc_ids": [
+      "https://docs.lido.fi/deployed-contracts",
+      "https://github.com/lidofinance/aave-delivery-infrastructure",
+      "https://github.com/lidofinance/aragon-apps",
+      "https://github.com/lidofinance/circuit-breaker",
+      "https://github.com/lidofinance/community-staking-module",
+      "https://github.com/lidofinance/core",
+      "https://github.com/lidofinance/dual-governance",
+      "https://github.com/lidofinance/easy-track",
+      "https://github.com/lidofinance/governance-crosschain-bridges",
+      "https://github.com/lidofinance/lido-council-daemon",
+      "https://github.com/lidofinance/lido-keys-api",
+      "https://github.com/lidofinance/lido-l2",
+      "https://github.com/lidofinance/lido-l2-with-steth",
+      "https://github.com/lidofinance/lido-oracle",
+      "https://github.com/lidofinance/lido-vesting-escrow",
+      "https://github.com/lidofinance/mev-boost-relay-allowed-list",
+      "https://github.com/lidofinance/onchain-mon",
+      "https://github.com/lidofinance/oz-merkle-tree",
+      "https://github.com/lidofinance/stonks",
+      "https://github.com/lidofinance/validator-ejector",
+      "https://github.com/lidofinance/vaults-wrapper"
+    ],
+    "github_repos": [
+      "lidofinance/aave-delivery-infrastructure",
+      "lidofinance/aragon-apps",
+      "lidofinance/circuit-breaker",
+      "lidofinance/community-staking-module",
+      "lidofinance/core",
+      "lidofinance/dual-governance",
+      "lidofinance/easy-track",
+      "lidofinance/governance-crosschain-bridges",
+      "lidofinance/lido-council-daemon",
+      "lidofinance/lido-keys-api",
+      "lidofinance/lido-l2",
+      "lidofinance/lido-l2-with-steth",
+      "lidofinance/lido-oracle",
+      "lidofinance/lido-vesting-escrow",
+      "lidofinance/mev-boost-relay-allowed-list",
+      "lidofinance/onchain-mon",
+      "lidofinance/oz-merkle-tree",
+      "lidofinance/stonks",
+      "lidofinance/validator-ejector",
+      "lidofinance/vaults-wrapper"
+    ]
+  },
   "immunefi:katana": {
     "hash": "0e05e0c5c075d4d54d967ad0bb8a617d0403c617",
     "bounty": true,
@@ -20117,118 +20212,6 @@
     "github_repos": [
       "aleo-labs-protocol/snarkos",
       "aleo-labs-protocol/snarkvm"
-    ]
-  },
-  "immunefi:lido": {
-    "hash": "2669e09a5825fa32c61d6db8dd38905c3de84e80",
-    "bounty": true,
-    "source": true,
-    "name": "Lido",
-    "url": "https://immunefi.com/bug-bounty/lido",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 2000000,
-    "bounty_ccy": "USDC/USDS/DAI/USDT",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://docs.lido.fi/deployed-contracts",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/core",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/aave-delivery-infrastructure",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/governance-crosschain-bridges",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/lido-l2",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/lido-l2-with-steth",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/mev-boost-relay-allowed-list",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/circuit-breaker",
-        "description": "circuit breaker"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/lidofinance/onchain-mon",
-        "description": "Auxiliary Services"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/lidofinance/community-staking-module",
-        "description": ""
-      }
-    ],
-    "sc_total": 20,
-    "sc_ids": [
-      "https://docs.lido.fi/deployed-contracts",
-      "https://github.com/lidofinance/aave-delivery-infrastructure",
-      "https://github.com/lidofinance/aragon-apps",
-      "https://github.com/lidofinance/circuit-breaker",
-      "https://github.com/lidofinance/community-staking-module",
-      "https://github.com/lidofinance/core",
-      "https://github.com/lidofinance/dual-governance",
-      "https://github.com/lidofinance/easy-track",
-      "https://github.com/lidofinance/governance-crosschain-bridges",
-      "https://github.com/lidofinance/lido-council-daemon",
-      "https://github.com/lidofinance/lido-keys-api",
-      "https://github.com/lidofinance/lido-l2",
-      "https://github.com/lidofinance/lido-l2-with-steth",
-      "https://github.com/lidofinance/lido-oracle",
-      "https://github.com/lidofinance/lido-vesting-escrow",
-      "https://github.com/lidofinance/mev-boost-relay-allowed-list",
-      "https://github.com/lidofinance/onchain-mon",
-      "https://github.com/lidofinance/oz-merkle-tree",
-      "https://github.com/lidofinance/stonks",
-      "https://github.com/lidofinance/validator-ejector"
-    ],
-    "github_repos": [
-      "lidofinance/aave-delivery-infrastructure",
-      "lidofinance/aragon-apps",
-      "lidofinance/circuit-breaker",
-      "lidofinance/community-staking-module",
-      "lidofinance/core",
-      "lidofinance/dual-governance",
-      "lidofinance/easy-track",
-      "lidofinance/governance-crosschain-bridges",
-      "lidofinance/lido-council-daemon",
-      "lidofinance/lido-keys-api",
-      "lidofinance/lido-l2",
-      "lidofinance/lido-l2-with-steth",
-      "lidofinance/lido-oracle",
-      "lidofinance/lido-vesting-escrow",
-      "lidofinance/mev-boost-relay-allowed-list",
-      "lidofinance/onchain-mon",
-      "lidofinance/oz-merkle-tree",
-      "lidofinance/stonks",
-      "lidofinance/validator-ejector"
     ]
   },
   "immunefi:chainlink": {
@@ -56764,8 +56747,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-14T16:29:29.895038+00:00",
-    "total": 1910,
+    "updated_at": "2026-12-14T16:59:41.191634+00:00",
+    "total": 1909,
     "qualifying": 382,
     "external": 357,
     "blockchain": 322,
