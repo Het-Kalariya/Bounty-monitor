@@ -1365,7 +1365,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 67,
+    "resp_eff": 68,
     "bounty_days": 118.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -2956,7 +2956,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 56,
+    "resp_eff": 55,
     "bounty_days": 217.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8570,7 +8570,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 51611,
-    "resp_eff": 46,
+    "resp_eff": 43,
     "bounty_days": 2035.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9739,7 +9739,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 85,
+    "resp_eff": 87,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -19747,6 +19747,43 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:aleo": {
+    "hash": "7d4905fc932125f89ee73605f33e3bd550a094f1",
+    "bounty": true,
+    "source": true,
+    "name": "Aleo",
+    "url": "https://immunefi.com/bug-bounty/aleo",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 30000,
+    "bounty_ccy": "USDCx",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/aleo-labs-protocol/snarkVM",
+        "description": "snarkVM"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/aleo-labs-protocol/snarkOS",
+        "description": "snarkOS"
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://github.com/aleo-labs-protocol/snarkos",
+      "https://github.com/aleo-labs-protocol/snarkvm"
+    ],
+    "github_repos": [
+      "aleo-labs-protocol/snarkos",
+      "aleo-labs-protocol/snarkvm"
+    ]
+  },
   "immunefi:katana": {
     "hash": "8a79e71cf51667fb15b86f7ea9dbe4c04a3b17a8",
     "bounty": true,
@@ -24476,50 +24513,6 @@
       "https://www.asterdex.com/en"
     ],
     "github_repos": []
-  },
-  "immunefi:aleo": {
-    "hash": "e66617ff1baca612b2fbdfe73ffb2b59d5bde7f8",
-    "bounty": true,
-    "source": true,
-    "name": "Aleo",
-    "url": "https://immunefi.com/bug-bounty/aleo",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 30000,
-    "bounty_ccy": "USDCx",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/aleo-labs-protocol/snarkVM",
-        "description": "snarkVM"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/aleo-labs-protocol/snarkOS",
-        "description": "snarkOS"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/aleo-labs-protocol/leo",
-        "description": "Leo compiler"
-      }
-    ],
-    "sc_total": 3,
-    "sc_ids": [
-      "https://github.com/aleo-labs-protocol/leo",
-      "https://github.com/aleo-labs-protocol/snarkos",
-      "https://github.com/aleo-labs-protocol/snarkvm"
-    ],
-    "github_repos": [
-      "aleo-labs-protocol/leo",
-      "aleo-labs-protocol/snarkos",
-      "aleo-labs-protocol/snarkvm"
-    ]
   },
   "immunefi:pancakeswap": {
     "hash": "568f186612f163d25fef865e01b6377232e6b9fb",
@@ -41622,26 +41615,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:detee-hackers-challenge": {
-    "hash": "14afa53aa2c51bd35a55a55ae55296c5f77834ae",
-    "bounty": true,
-    "source": false,
-    "name": "DeTEE Hackers Challenge",
-    "url": "https://hackenproof.com/programs/detee-hackers-challenge",
-    "platform": "hackenproof",
-    "bounty_min": 0,
-    "bounty_max": 14380,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackenproof:deepfi-games": {
     "hash": "690d1c2f6705c9dc7454b79893cfbb241b13437b",
     "bounty": true,
@@ -41730,6 +41703,26 @@
       "deltaprimelabs/deltaprime-contracts",
       "deltaprimelabs/deltaprime-contracts-v2"
     ]
+  },
+  "hackenproof:detee-hackers-challenge": {
+    "hash": "14afa53aa2c51bd35a55a55ae55296c5f77834ae",
+    "bounty": true,
+    "source": false,
+    "name": "DeTEE Hackers Challenge",
+    "url": "https://hackenproof.com/programs/detee-hackers-challenge",
+    "platform": "hackenproof",
+    "bounty_min": 0,
+    "bounty_max": 14380,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
   },
   "hackenproof:dex-trade": {
     "hash": "3fb79196c0cf5a0a89c705c3d2c2e587adc92000",
@@ -56754,7 +56747,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-14T07:57:23.902764+00:00",
+    "updated_at": "2026-12-14T08:27:33.774811+00:00",
     "total": 1908,
     "qualifying": 383,
     "external": 358,
