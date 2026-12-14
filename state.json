@@ -1080,7 +1080,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 82,
+    "resp_eff": 83,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -2792,7 +2792,7 @@
     "github_repos": []
   },
   "hackerone:toolsforhumanity": {
-    "hash": "cc335caa5be179e2e01e50e5593fa8408bb2b154",
+    "hash": "ea4a0ea1eea489ae7587f004357b7c8384594820",
     "bounty": true,
     "source": true,
     "name": "Tools for Humanity",
@@ -2845,9 +2845,14 @@
         "asset_type": "SOURCE_CODE",
         "identifier": "https://github.com/worldcoin/orb-software",
         "description": "**Primary Asset**"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/worldfnd/provekit",
+        "description": ""
       }
     ],
-    "sc_total": 8,
+    "sc_total": 9,
     "sc_ids": [
       "https://github.com/worldcoin",
       "https://github.com/worldcoin/orb-core",
@@ -2856,7 +2861,8 @@
       "https://github.com/worldcoin/orb-relay-messages",
       "https://github.com/worldcoin/orb-rustzone",
       "https://github.com/worldcoin/orb-secure-element",
-      "https://github.com/worldcoin/orb-software"
+      "https://github.com/worldcoin/orb-software",
+      "https://github.com/worldfnd/provekit"
     ],
     "github_repos": [
       "worldcoin/orb-core",
@@ -2865,7 +2871,8 @@
       "worldcoin/orb-relay-messages",
       "worldcoin/orb-rustzone",
       "worldcoin/orb-secure-element",
-      "worldcoin/orb-software"
+      "worldcoin/orb-software",
+      "worldfnd/provekit"
     ]
   },
   "hackerone:alshaya": {
@@ -3288,7 +3295,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 95,
+    "resp_eff": 94,
     "bounty_days": 540.0,
     "sc_targets": [
       {
@@ -4558,7 +4565,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 80,
+    "resp_eff": 81,
     "bounty_days": 0.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -40057,26 +40064,6 @@
       "bitrue/bitrue-official-api-docs"
     ]
   },
-  "hackenproof:bitstorage-web-and-api": {
-    "hash": "203d8ba1d48900c91e8bb5079cdf25748d0dbd4f",
-    "bounty": true,
-    "source": false,
-    "name": "BitStorage Web & API",
-    "url": "https://hackenproof.com/programs/bitstorage-web-and-api",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackenproof:bittrex": {
     "hash": "c05ff6cfb30b67c6e2a187013352aadc48dc4487",
     "bounty": true,
@@ -40842,66 +40829,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:civic-smart-contracts": {
-    "hash": "5e5d1a121997b262f12cc3574f6a185dc02384b8",
-    "bounty": true,
-    "source": true,
-    "name": "Civic Smart Contracts",
-    "url": "https://hackenproof.com/programs/civic-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 100,
-    "bounty_max": 20000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/tree/main/ethereum",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana",
-        "description": "Only Program is within scope. Program v2 to be excluded (see Out of Scope)."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana/program_v2",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/blob/main/ethereum/gatekeeper-cli/src/utils/oclif/flags.ts#L10",
-        "description": "Baked-in private keys for testing the CLIs are to be excluded."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper-network.json",
-        "description": "Baked-in private keys for testing the CLIs are to be excluded."
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper.json",
-        "description": "Baked-in private keys for testing the CLIs are to be excluded."
-      }
-    ],
-    "sc_total": 6,
-    "sc_ids": [
-      "https://github.com/identity-com/on-chain-identity-gateway/blob/main/ethereum/gatekeeper-cli/src/utils/oclif/flags.ts#l10",
-      "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper-network.json",
-      "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper.json",
-      "https://github.com/identity-com/on-chain-identity-gateway/tree/main/ethereum",
-      "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana",
-      "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana/program_v2"
-    ],
-    "github_repos": [
-      "identity-com/on-chain-identity-gateway"
-    ]
-  },
   "hackenproof:codex-exchange": {
     "hash": "a9c4186fc1736244ab6a91b5ac1b0995bb5889f2",
     "bounty": true,
@@ -41620,6 +41547,86 @@
       "https://suiscan.xyz/mainnet/object/0xec244262968307f6b502f28bbf03aed94140e7467d1638b01a29ec5cc43fd769"
     ],
     "github_repos": []
+  },
+  "hackenproof:bitstorage-web-and-api": {
+    "hash": "203d8ba1d48900c91e8bb5079cdf25748d0dbd4f",
+    "bounty": true,
+    "source": false,
+    "name": "BitStorage Web & API",
+    "url": "https://hackenproof.com/programs/bitstorage-web-and-api",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:civic-smart-contracts": {
+    "hash": "5e5d1a121997b262f12cc3574f6a185dc02384b8",
+    "bounty": true,
+    "source": true,
+    "name": "Civic Smart Contracts",
+    "url": "https://hackenproof.com/programs/civic-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 100,
+    "bounty_max": 20000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/tree/main/ethereum",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana",
+        "description": "Only Program is within scope. Program v2 to be excluded (see Out of Scope)."
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana/program_v2",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/blob/main/ethereum/gatekeeper-cli/src/utils/oclif/flags.ts#L10",
+        "description": "Baked-in private keys for testing the CLIs are to be excluded."
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper-network.json",
+        "description": "Baked-in private keys for testing the CLIs are to be excluded."
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper.json",
+        "description": "Baked-in private keys for testing the CLIs are to be excluded."
+      }
+    ],
+    "sc_total": 6,
+    "sc_ids": [
+      "https://github.com/identity-com/on-chain-identity-gateway/blob/main/ethereum/gatekeeper-cli/src/utils/oclif/flags.ts#l10",
+      "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper-network.json",
+      "https://github.com/identity-com/on-chain-identity-gateway/blob/main/solana/gatekeeper-cli/src/util/test-gatekeeper.json",
+      "https://github.com/identity-com/on-chain-identity-gateway/tree/main/ethereum",
+      "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana",
+      "https://github.com/identity-com/on-chain-identity-gateway/tree/main/solana/program_v2"
+    ],
+    "github_repos": [
+      "identity-com/on-chain-identity-gateway"
+    ]
   },
   "hackenproof:deepcoin-web-and-mobile": {
     "hash": "97d1d3a67b41c345b85fb327e257354cbe91ad75",
@@ -56741,7 +56748,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-14T20:59:40.695388+00:00",
+    "updated_at": "2026-12-14T21:29:53.872735+00:00",
     "total": 1908,
     "qualifying": 383,
     "external": 356,
