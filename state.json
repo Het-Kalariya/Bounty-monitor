@@ -173,7 +173,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 72,
+    "resp_eff": 67,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -2351,7 +2351,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 87,
+    "resp_eff": 88,
     "bounty_days": 234.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3703,7 +3703,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 58,
+    "resp_eff": 59,
     "bounty_days": 831.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -6716,7 +6716,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 86,
+    "resp_eff": 87,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -17275,6 +17275,25 @@
       "kilo-org/kilocode (source code)"
     ]
   },
+  "intigriti:website": {
+    "hash": "0452261b3459e340a0b0c85060b962c8c40456e7",
+    "bounty": true,
+    "source": false,
+    "name": "Kinepolis Group",
+    "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
+    "platform": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 5000,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:kiwavdp": {
     "hash": "e30195d368d82dd82f1d33366a01910d15b01cef",
     "bounty": false,
@@ -18125,6 +18144,25 @@
     "platform": "intigriti",
     "bounty_min": 250,
     "bounty_max": 6000,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "intigriti:skodaautoprivatebugbountyprogram": {
+    "hash": "47f705de17d3cdb2263a70d2828e3209d09dc9df",
+    "bounty": true,
+    "source": false,
+    "name": "Skoda Auto Bug Bounty Program",
+    "url": "https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail",
+    "platform": "intigriti",
+    "bounty_min": 200,
+    "bounty_max": 5000,
     "bounty_ccy": "EUR",
     "bounty_note": "",
     "domains": 0,
@@ -19813,6 +19851,108 @@
     "sc_targets": [],
     "sc_total": 0,
     "sc_ids": [],
+    "github_repos": []
+  },
+  "immunefi:granite-protocol": {
+    "hash": "9437841eef2ff313762cb0cb32af76977b8c982c",
+    "bounty": true,
+    "source": true,
+    "name": "Granite Protocol",
+    "url": "https://immunefi.com/bug-bounty/granite-protocol",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 100000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://immunefi.com",
+        "description": "Primacy of Impact"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.state-v1?chain=mainnet",
+        "description": "USDCx Market"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.liquidity-provider-v1?chain=mainnet",
+        "description": "Supplier USDCx"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.liquidator-v1?chain=mainnet",
+        "description": "Liquidator USDCx"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.linear-kinked-ir-v1?chain=mainnet",
+        "description": "USDCx interest rate kink"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.borrower-v1?chain=mainnet",
+        "description": "Borrow USDCx"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP119QJ4NVE3RQP8RXJVW5EXAV3XD4CJZWRCEEAAR.borrower-v1?chain=mainnet",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SPSX722NK9V3A8D3CVQT0CDY4EBQ3E9FSDDE61FT.governance-v1?chain=mainnet",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SPSX722NK9V3A8D3CVQT0CDY4EBQ3E9FSDDE61FT.pyth-adapter-v1?chain=mainnet",
+        "description": ""
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SPSX722NK9V3A8D3CVQT0CDY4EBQ3E9FSDDE61FT.liquidity-provider-v1?chain=mainnet",
+        "description": ""
+      }
+    ],
+    "sc_total": 34,
+    "sc_ids": [
+      "https://explorer.hiro.so/txid/0x0a9f1bf8fa6439cbcddbe5c05f486a1f1179ebdb91d99b13f1904c9ac8b223b5?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x132f1a6ffec5ab0d0184e738ff20f096f5b1f05f1b3e2d1aee478f6e819d593c?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x19e8500f37e6a82972afb08b3fd204db05c86d8d747fd776257b48877b156a38?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x57550ac4401f8e57c1c18d22eb246b4585b4ff35428a7cf8668e9b8e46473ecc?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x6069114a3275b983e864761c8fb4ea977facf7a20ec3d168f0b9e836ae9a58ca?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x86d1bb19ed9b103cf2c0840fd3eed16c8fa0b61a1d8cb728da547429eb771ddb?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x90b2b5ffaec838a58682514b89985abe17d99bb6104f6fc48e801c9a086044b6?chain=mainnet",
+      "https://explorer.hiro.so/txid/0xa057ebce9c8c1501cf56b18185ea3eed4e35a72934446bb9599508637d476520?chain=mainnet",
+      "https://explorer.hiro.so/txid/0xc4bc67a8a9ddd84e92a818eea1a921c5cb464299d39e25cbac150160cc5be977?chain=mainnet",
+      "https://explorer.hiro.so/txid/0xe05b5a92318bbb1dc555c1f32faf02d6c8d9f12c8d5ffac045f892fcb9a906e5?chain=mainnet",
+      "https://explorer.hiro.so/txid/0xf4cc59c2769921d84226db4e0243f618684581fb4a14c2bcaed7db80f00d262d?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp119qj4nve3rqp8rxjvw5exav3xd4cjzwrceeaar.borrower-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp26ngv9afzbx7xbdbs2c7ec7fcpsav9pkreqnmvs.trait-flash-loan-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp35e2bbmdt2y1hb0ntk139ybgyv3papk3wa8brna.constants-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp35e2bbmdt2y1hb0ntk139ybgyv3papk3wa8brna.staking-reward-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp35e2bbmdt2y1hb0ntk139ybgyv3papk3wa8brna.state-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3bjr4p3w2y9g22ha595z59vhbc9eqyrfwskg743.constants-v2?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.borrower-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.flash-loan-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.governance-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.linear-kinked-ir-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.liquidator-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.liquidity-provider-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.meta-governance-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.pyth-adapter-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.state-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/spsx722nk9v3a8d3cvqt0cdy4ebq3e9fsdde61ft.governance-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/spsx722nk9v3a8d3cvqt0cdy4ebq3e9fsdde61ft.liquidity-provider-v1?chain=mainnet",
+      "https://explorer.hiro.so/txid/spsx722nk9v3a8d3cvqt0cdy4ebq3e9fsdde61ft.pyth-adapter-v1?chain=mainnet",
+      "https://immunefi.com"
+    ],
     "github_repos": []
   },
   "immunefi:optimism": {
@@ -23382,108 +23522,6 @@
       "https://basescan.org/address/0xf1eee0957267b1a474323ff9cff7719e964969fa",
       "https://basescan.org/address/0xfd62e454a75357b039fed34a0c92b60ef115c713#code",
       "https://basescan.org/token/0x0000000f2eb9f69274678c76222b35eec7588a65",
-      "https://immunefi.com"
-    ],
-    "github_repos": []
-  },
-  "immunefi:granite-protocol": {
-    "hash": "9437841eef2ff313762cb0cb32af76977b8c982c",
-    "bounty": true,
-    "source": true,
-    "name": "Granite Protocol",
-    "url": "https://immunefi.com/bug-bounty/granite-protocol",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 100000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://immunefi.com",
-        "description": "Primacy of Impact"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.state-v1?chain=mainnet",
-        "description": "USDCx Market"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.liquidity-provider-v1?chain=mainnet",
-        "description": "Supplier USDCx"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.liquidator-v1?chain=mainnet",
-        "description": "Liquidator USDCx"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.linear-kinked-ir-v1?chain=mainnet",
-        "description": "USDCx interest rate kink"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP3M2BYF7RGF8WKW5FVDNJ6WR8D7AR9BHDXAKPXZE.borrower-v1?chain=mainnet",
-        "description": "Borrow USDCx"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP119QJ4NVE3RQP8RXJVW5EXAV3XD4CJZWRCEEAAR.borrower-v1?chain=mainnet",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SPSX722NK9V3A8D3CVQT0CDY4EBQ3E9FSDDE61FT.governance-v1?chain=mainnet",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SPSX722NK9V3A8D3CVQT0CDY4EBQ3E9FSDDE61FT.pyth-adapter-v1?chain=mainnet",
-        "description": ""
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SPSX722NK9V3A8D3CVQT0CDY4EBQ3E9FSDDE61FT.liquidity-provider-v1?chain=mainnet",
-        "description": ""
-      }
-    ],
-    "sc_total": 34,
-    "sc_ids": [
-      "https://explorer.hiro.so/txid/0x0a9f1bf8fa6439cbcddbe5c05f486a1f1179ebdb91d99b13f1904c9ac8b223b5?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x132f1a6ffec5ab0d0184e738ff20f096f5b1f05f1b3e2d1aee478f6e819d593c?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x19e8500f37e6a82972afb08b3fd204db05c86d8d747fd776257b48877b156a38?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x57550ac4401f8e57c1c18d22eb246b4585b4ff35428a7cf8668e9b8e46473ecc?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x6069114a3275b983e864761c8fb4ea977facf7a20ec3d168f0b9e836ae9a58ca?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x86d1bb19ed9b103cf2c0840fd3eed16c8fa0b61a1d8cb728da547429eb771ddb?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x90b2b5ffaec838a58682514b89985abe17d99bb6104f6fc48e801c9a086044b6?chain=mainnet",
-      "https://explorer.hiro.so/txid/0xa057ebce9c8c1501cf56b18185ea3eed4e35a72934446bb9599508637d476520?chain=mainnet",
-      "https://explorer.hiro.so/txid/0xc4bc67a8a9ddd84e92a818eea1a921c5cb464299d39e25cbac150160cc5be977?chain=mainnet",
-      "https://explorer.hiro.so/txid/0xe05b5a92318bbb1dc555c1f32faf02d6c8d9f12c8d5ffac045f892fcb9a906e5?chain=mainnet",
-      "https://explorer.hiro.so/txid/0xf4cc59c2769921d84226db4e0243f618684581fb4a14c2bcaed7db80f00d262d?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp119qj4nve3rqp8rxjvw5exav3xd4cjzwrceeaar.borrower-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp26ngv9afzbx7xbdbs2c7ec7fcpsav9pkreqnmvs.trait-flash-loan-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp35e2bbmdt2y1hb0ntk139ybgyv3papk3wa8brna.constants-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp35e2bbmdt2y1hb0ntk139ybgyv3papk3wa8brna.staking-reward-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp35e2bbmdt2y1hb0ntk139ybgyv3papk3wa8brna.state-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3bjr4p3w2y9g22ha595z59vhbc9eqyrfwskg743.constants-v2?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.borrower-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.flash-loan-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.governance-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.linear-kinked-ir-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.liquidator-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.liquidity-provider-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.meta-governance-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.pyth-adapter-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3m2byf7rgf8wkw5fvdnj6wr8d7ar9bhdxakpxze.state-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/spsx722nk9v3a8d3cvqt0cdy4ebq3e9fsdde61ft.governance-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/spsx722nk9v3a8d3cvqt0cdy4ebq3e9fsdde61ft.liquidity-provider-v1?chain=mainnet",
-      "https://explorer.hiro.so/txid/spsx722nk9v3a8d3cvqt0cdy4ebq3e9fsdde61ft.pyth-adapter-v1?chain=mainnet",
       "https://immunefi.com"
     ],
     "github_repos": []
@@ -56799,8 +56837,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-14T14:28:51.199953+00:00",
-    "total": 1911,
+    "updated_at": "2026-12-14T14:58:51.499601+00:00",
+    "total": 1913,
     "qualifying": 383,
     "external": 357,
     "blockchain": 322,
