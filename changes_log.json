@@ -1,65 +1,5 @@
 [
   {
-    "timestamp": "2026-10-29T03:48:01.519938+00:00",
-    "event": "scope_updated",
-    "platform": "immunefi",
-    "handle": "stargate",
-    "name": "Stargate",
-    "url": "https://immunefi.com/bug-bounty/stargate",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://immunefi.com",
-        "description": "Primacy of Impact"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xAcdDAC6C77318B615f7F6fB9bb67c6833e9c05f1",
-        "description": "lzMultiCall (EVM)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x72fAEbF58A62e33C044c37D8D973a961633ea294#code",
-        "description": "TransferDelegate (EVM)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.solana.com/address/BRoueHsu3h2SfEse9ohXipm1R9uRGRSe3zPYsAT8RySr",
-        "description": "lzMultiCall (Solana)"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/stargate-protocol/stargate-v2/tree/main/packages/stg-evm-v2/deployments",
-        "description": "StargateV2 Deployments"
-      }
-    ],
-    "added": [
-      "https://etherscan.io/address/0x72faebf58a62e33c044c37d8d973a961633ea294#code",
-      "https://etherscan.io/address/0xacddac6c77318b615f7f6fb9bb67c6833e9c05f1",
-      "https://explorer.solana.com/address/brouehsu3h2sfese9ohxipm1r9urgrse3zpysat8rysr",
-      "https://github.com/stargate-protocol/stargate-v2/tree/main/packages/stg-evm-v2/deployments"
-    ],
-    "removed": [
-      "https://etherscan.io/address/0x1041d127b2d4bc700f0f563883bc689502606918",
-      "https://etherscan.io/address/0x268ca24daeff1fac2ed883c598200ccbb79e931d",
-      "https://etherscan.io/address/0x3e368b6c95c6fefb7a16dcc0d756389f3c658a06",
-      "https://etherscan.io/address/0x52b35406cb2fb5e0038edecfc129a152a1f74087",
-      "https://etherscan.io/address/0x5871a7f88b0f3f5143bf599fd45f8c0dc237e881",
-      "https://etherscan.io/address/0x6d5521f46b2cba9443fefc09cbac3b15ae0f73eb",
-      "https://etherscan.io/address/0x6d6620efa72948c5f68a3c8646d58c00d3f4a980",
-      "https://etherscan.io/address/0x6dd69717b1194b81a92105b7e0f94cb40f68a3e3",
-      "https://etherscan.io/address/0x77b2043768d28e9c9ab44e1abfc95944bce57931",
-      "https://etherscan.io/address/0x933597a323eb81cae705c5bc29985172fd5a3973",
-      "https://etherscan.io/address/0xc026395860db2d07ee33e05fe50ed7bd583189c7",
-      "https://etherscan.io/address/0xcdafb1b2db43f366e48e6f614b8dccbfeefeecd3",
-      "https://etherscan.io/address/0xe171afcd1e0394b3312e68ca823d5bc87f3db311",
-      "https://etherscan.io/address/0xff551feddbedc0aee764139ccd9cb644bb04a6bd"
-    ],
-    "github_repos": [
-      "stargate-protocol/stargate-v2"
-    ]
-  },
-  {
     "timestamp": "2026-10-29T03:48:03.063789+00:00",
     "event": "new_repo",
     "platform": "immunefi",
@@ -6512,6 +6452,61 @@
     "removed": [
       "https://suiscan.xyz/mainnet/object/0x45bae0425e9098ce5cba3d3fa2836220ad24c9f88aa0dffffb5a52b49319fc70'",
       "https://suiscan.xyz/mainnet/object/0xaab00c7753c4843716981350f869af1d0e57de360d3f5f5a3da5a52cd2aade47'"
+    ],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-16T18:16:40.491976+00:00",
+    "event": "scope_updated",
+    "platform": "hackerone",
+    "handle": "vercel",
+    "name": "Vercel",
+    "url": "https://hackerone.com/vercel",
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": " https://github.com/vercel-labs/**",
+        "description": "Only non-experimental repos"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/better-auth/better-auth",
+        "description": "In scope for core library issues, out of scope for example code / reference code or documentation unless documentation is severely putting users in harm way"
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/nitrojs/nitro",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/nuxt/nuxt",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/sveltejs/kit",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/sveltejs/svelte",
+        "description": ""
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/vercel",
+        "description": "If you have found a repository configuration issue (e.g. vulnerable GitHub Action), please report this here.\n\nOut of scope:\n- Vulnerable/outdated dependencies\n- Best practices\n- Bugs in the code itself: please report this to our responsible disclosure program instead."
+      },
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/vercel-labs/agent-skills",
+        "description": ""
+      }
+    ],
+    "added": [],
+    "removed": [
+      "https://github.com/vercel/async-sema"
     ],
     "github_repos": []
   }
