@@ -1,27 +1,5 @@
 [
   {
-    "timestamp": "2026-10-28T19:46:13.715998+00:00",
-    "event": "new_repo",
-    "platform": "hackerone",
-    "handle": "databricks",
-    "name": "Databricks",
-    "url": "https://hackerone.com/databricks",
-    "sc_targets": [
-      {
-        "asset_type": "WILDCARD",
-        "identifier": "https://github.com/databricks/*",
-        "description": ""
-      }
-    ],
-    "added": [
-      "https://github.com/databricks/*"
-    ],
-    "removed": [],
-    "github_repos": [
-      "databricks/*"
-    ]
-  },
-  {
     "timestamp": "2026-10-29T03:47:59.985358+00:00",
     "event": "scope_updated",
     "platform": "immunefi",
@@ -6515,6 +6493,63 @@
     "sc_targets": [],
     "added": [],
     "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-16T08:43:40.917340+00:00",
+    "event": "scope_updated",
+    "platform": "immunefi",
+    "handle": "kelp-dao",
+    "name": "Kelp DAO",
+    "url": "https://immunefi.com/bug-bounty/kelp-dao",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x947Cb49334e6571ccBFEF1f1f1178d8469D65ec7",
+        "description": "LRT Config"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xA1290d69c65A6Fe4DF752f95823fae25cB99e5A7",
+        "description": "rsETH"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x036676389e48133B63a802f8635AD39E752D375D",
+        "description": "LRT Deposit Pool"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x349A73444b1a310BAe67ef67973022020d70020d",
+        "description": "LRT Oracle"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x3D08ccb47ccCde84755924ED6B0642F9aB30dFd2",
+        "description": "EthXPriceOracle"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xdbc3363de051550d122d9c623cbaff441afb477c",
+        "description": "FeeReceiver"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x598dbcb99711e5577ff76ef4577417197b939dfa",
+        "description": "LRTConverter"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x62De59c08eB5dAE4b7E6F7a8cAd3006d6965ec16",
+        "description": "LRTWithdrawalManager"
+      }
+    ],
+    "added": [
+      "https://etherscan.io/address/0x79f17234746344e0365d40be50d8d43db9082c32"
+    ],
+    "removed": [
+      "https://etherscan.io/address/0x07b96cf1183c9bff2e43acf0e547a8c4e4429473"
+    ],
     "github_repos": []
   }
 ]
