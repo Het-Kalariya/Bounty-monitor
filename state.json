@@ -1650,7 +1650,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 52,
+    "resp_eff": 51,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -4894,7 +4894,7 @@
     "github_repos": []
   },
   "hackerone:fiserv": {
-    "hash": "b3850b4583716eaf0b058d8e3c087ba5b1b43394",
+    "hash": "87cfd3a05c763e9d28289685ebd5157e6b16744b",
     "bounty": false,
     "source": false,
     "name": "Fiserv",
@@ -7922,7 +7922,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 81,
+    "resp_eff": 80,
     "bounty_days": 1254.0,
     "sc_targets": [
       {
@@ -9333,7 +9333,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 1681,
-    "resp_eff": 94,
+    "resp_eff": 95,
     "bounty_days": 663.0,
     "sc_targets": [
       {
@@ -32691,117 +32691,6 @@
     "sc_targets": [],
     "sc_total": 0,
     "sc_ids": [],
-    "github_repos": []
-  },
-  "immunefi:derive": {
-    "hash": "fc246a9e6162f67cd8a516083c0ada36d96777d7",
-    "bounty": false,
-    "source": true,
-    "name": "Derive",
-    "url": "https://immunefi.com/bug-bounty/derive",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 50000,
-    "bounty_ccy": "USDC or ETH",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x9B3FE5E5a3bcEa5df4E08c41Ce89C4e3Ff01Ace3",
-        "description": "DepositModule"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0xeB8d770ec18DB98Db922E9D83260A585b9F0DeAD",
-        "description": "Matching"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0xB8D20c2B7a1Ad2EE33Bc50eF10876eD3035b5e7b",
-        "description": "TradeModule"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x01259207A40925b794C8ac320456F7F6c8FE2636",
-        "description": "TransferModule"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x9d0E8f5b25384C7310CB8C6aE32C8fbeb645d083",
-        "description": "WithdrawalModule"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0xC51E95b72e116020B138cd5D97Ed4A72DE8Dc48B",
-        "description": "DutchAuction"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x57B03E14d409ADC7fAb6CFc44b5886CAD2D5f02b",
-        "description": "CashAsset"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x4e798659b9846F1da7B6D6B5d09d581270aB6FEC",
-        "description": "InterestRateModel"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x8dC92fB0e1C1F1Def6e424E50aaA66dbB124eb54",
-        "description": "SecurityModule"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.lyra.finance/address/0x28c9ddF9A3B29c2E6a561c1BC520954e5A33de5D",
-        "description": "StandardManager"
-      }
-    ],
-    "sc_total": 39,
-    "sc_ids": [
-      "https://explorer.lyra.finance/address/0x01259207a40925b794c8ac320456f7f6c8fe2636",
-      "https://explorer.lyra.finance/address/0x28c9ddf9a3b29c2e6a561c1bc520954e5a33de5d",
-      "https://explorer.lyra.finance/address/0x30a6e6a3851c18aa67429acc8a1dfafe20a29feb",
-      "https://explorer.lyra.finance/address/0x33e18f4f508d7ad3e958aa2dcf4b3ecaec38d7c6",
-      "https://explorer.lyra.finance/address/0x34bc7fe1965b4e9f4071b69f2e60b8dc88f34475",
-      "https://explorer.lyra.finance/address/0x35d4d9bc79b0a543934b1769304b90d752691cad",
-      "https://explorer.lyra.finance/address/0x388341d9e5a7d7d5accd738b2a31b0622e0c1b87",
-      "https://explorer.lyra.finance/address/0x45da02b9ccf384d7dbdd7b2b13e705badb43db0d",
-      "https://explorer.lyra.finance/address/0x4bb4c3cdc7562f08e9910a0c7d8bb7e108861eb4",
-      "https://explorer.lyra.finance/address/0x4d6e33bf88ab44212b10bac4da448e41a191cb4c",
-      "https://explorer.lyra.finance/address/0x4e798659b9846f1da7b6d6b5d09d581270ab6fec",
-      "https://explorer.lyra.finance/address/0x57b03e14d409adc7fab6cfc44b5886cad2d5f02b",
-      "https://explorer.lyra.finance/address/0x5eb59391e7870807ad2c8792e8c5e75838e0fdb0",
-      "https://explorer.lyra.finance/address/0x6fef1bb8ade9a836663d4c15afd5985fb545004f",
-      "https://explorer.lyra.finance/address/0x727ad65db6ae99db5dbee8f202846dd6009bf6d5",
-      "https://explorer.lyra.finance/address/0x791a570f5785fbdb02ea5c7a794c43111ae2f948",
-      "https://explorer.lyra.finance/address/0x7da2d398ddddfc946efd2c758c4688d21887790d",
-      "https://explorer.lyra.finance/address/0x81ed5dc90f708dd908dccffd5128b5c3405f74c5",
-      "https://explorer.lyra.finance/address/0x8dc92fb0e1c1f1def6e424e50aaa66dbb124eb54",
-      "https://explorer.lyra.finance/address/0x958c54bfacc0e2dee586564b31bf3f171f256279",
-      "https://explorer.lyra.finance/address/0x9b3fe5e5a3bcea5df4e08c41ce89c4e3ff01ace3",
-      "https://explorer.lyra.finance/address/0x9c61888497d716f5bbd93d5e13d443cc375f1424",
-      "https://explorer.lyra.finance/address/0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
-      "https://explorer.lyra.finance/address/0xa364498b361d563921c9a144264205cdaaf1b5e0",
-      "https://explorer.lyra.finance/address/0xaa8f9d05599f1a5d5929c40342c06a5da063a4de",
-      "https://explorer.lyra.finance/address/0xaf65752c4643e25c02f693f9d4fe19cf23a095e3",
-      "https://explorer.lyra.finance/address/0xb27cb6b08e6c298c8634d73d5f6649665e90d160",
-      "https://explorer.lyra.finance/address/0xb8d20c2b7a1ad2ee33bc50ef10876ed3035b5e7b",
-      "https://explorer.lyra.finance/address/0xbfe7cd69d3983299d3d18d1ae5c411e1ff61a993",
-      "https://explorer.lyra.finance/address/0xc51e95b72e116020b138cd5d97ed4a72de8dc48b",
-      "https://explorer.lyra.finance/address/0xcae44c93f7b3b519fc28f9d4f7ae22de770a907b",
-      "https://explorer.lyra.finance/address/0xd0711b9ebe84b778483709cde62bacfdbae13623",
-      "https://explorer.lyra.finance/address/0xd464170afe0ee2a4865b2ca6dbcc6dfb8f4bf125",
-      "https://explorer.lyra.finance/address/0xdba83c0c654db1cd914fa2710ba743e925b53086",
-      "https://explorer.lyra.finance/address/0xe201fcefd4852f96810c069f66560dc25b2c7a55",
-      "https://explorer.lyra.finance/address/0xe7603df191d699d8bd9891b821347dbab889e5a5",
-      "https://explorer.lyra.finance/address/0xe7cd9370cde6c9b5eabce8f86d01822d3de205a0",
-      "https://explorer.lyra.finance/address/0xeb8d770ec18db98db922e9d83260a585b9f0dead",
-      "https://explorer.lyra.finance/address/0xfa7f1a242b819a8ec97fd92674c3f0868395b0d3"
-    ],
     "github_repos": []
   },
   "immunefi:blockpinetwork": {
@@ -56417,8 +56306,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-17T12:44:38.819437+00:00",
-    "total": 1888,
+    "updated_at": "2026-12-17T13:14:29.721991+00:00",
+    "total": 1887,
     "qualifying": 381,
     "external": 340,
     "blockchain": 321,
