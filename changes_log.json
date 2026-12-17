@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-10-30T00:24:38.950135+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "zoho",
-    "name": "Zoho",
-    "url": "https://bugbounty.zoho.com/bb/info",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-10-30T12:08:02.488326+00:00",
     "event": "scope_updated",
     "platform": "immunefi",
@@ -6493,6 +6481,59 @@
     "removed": [
       "https://github.com/buildonspark/spark"
     ],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-17T12:44:38.863382+00:00",
+    "event": "new_program",
+    "platform": "immunefi",
+    "handle": "derive-v3",
+    "name": "Derive v3",
+    "url": "https://immunefi.com/bug-bounty/derive-v3",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xd330145C17fB6EF2a21ACf1275Ce683A305F58BB",
+        "description": "VerifiableApp (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xE366CcA474968e33b777E13905829A3b800CFAD3",
+        "description": "OnchainActionManager (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x7c743D79C9C595cE332314503d84cBBb4E85FA63",
+        "description": "WithdrawalOutbox (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x2e7dF4fAf35a1599979C7E764444e112d936ec42",
+        "description": "SpotVault (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xB8B9bE9497811B11B7a7b93Eb446b5e73F8732ff",
+        "description": "SlowDeposit"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xFec48bBC648bd2284520d862Ec67fc68F709915e",
+        "description": "WithdrawFactory"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x0BE350083E2b8Cd328Ef403DA7a2E6478bcF1Ba8",
+        "description": "SlowDeposit escrow implementation"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xA20f87a5443E3Be4925109cA189134c825932560",
+        "description": "WithdrawFactory escrow implementation"
+      }
+    ],
+    "added": [],
+    "removed": [],
     "github_repos": []
   }
 ]

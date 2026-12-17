@@ -890,7 +890,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 82,
+    "resp_eff": 83,
     "bounty_days": 309.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4264,7 +4264,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 65,
+    "resp_eff": 66,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -4894,7 +4894,7 @@
     "github_repos": []
   },
   "hackerone:fiserv": {
-    "hash": "fa1cd18b12dd8f1b51a1f4caa179b052cb4fab0b",
+    "hash": "b3850b4583716eaf0b058d8e3c087ba5b1b43394",
     "bounty": false,
     "source": false,
     "name": "Fiserv",
@@ -8833,7 +8833,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 22,
+    "resp_eff": 24,
     "bounty_days": 712.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8885,7 +8885,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 1698,
-    "resp_eff": 78,
+    "resp_eff": 79,
     "bounty_days": 647.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -18430,6 +18430,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:wpenginebugbounty": {
+    "hash": "249b2d5fafa99f0440279e4c8806b1c53e1c4c7b",
+    "bounty": true,
+    "source": false,
+    "name": "WP Engine Bug Bounty",
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+    "platform": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 2500,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:wpengine": {
     "hash": "a805f157920e9873179d99ff02ac84b9898a320d",
     "bounty": false,
@@ -19585,6 +19604,108 @@
     "sc_targets": [],
     "sc_total": 0,
     "sc_ids": [],
+    "github_repos": []
+  },
+  "immunefi:derive-v3": {
+    "hash": "81f1cc5043d9463641318dea426b1a1284643670",
+    "bounty": true,
+    "source": true,
+    "name": "Derive v3",
+    "url": "https://immunefi.com/bug-bounty/derive-v3",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 250000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xd330145C17fB6EF2a21ACf1275Ce683A305F58BB",
+        "description": "VerifiableApp (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xE366CcA474968e33b777E13905829A3b800CFAD3",
+        "description": "OnchainActionManager (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x7c743D79C9C595cE332314503d84cBBb4E85FA63",
+        "description": "WithdrawalOutbox (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x2e7dF4fAf35a1599979C7E764444e112d936ec42",
+        "description": "SpotVault (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xB8B9bE9497811B11B7a7b93Eb446b5e73F8732ff",
+        "description": "SlowDeposit"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xFec48bBC648bd2284520d862Ec67fc68F709915e",
+        "description": "WithdrawFactory"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x0BE350083E2b8Cd328Ef403DA7a2E6478bcF1Ba8",
+        "description": "SlowDeposit escrow implementation"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xA20f87a5443E3Be4925109cA189134c825932560",
+        "description": "WithdrawFactory escrow implementation"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x2e3023ca882Ee359EBfa69b740bE318dF1B5cD7c",
+        "description": "cbBTC hub OFT (OFTToken8) (proxy)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://basescan.org/address/0x0eCA5fA53b2951F78E916C9B29F45C8D909F1cb2",
+        "description": "cbBTC adapter (TokenOFTAdapter) (proxy)"
+      }
+    ],
+    "sc_total": 30,
+    "sc_ids": [
+      "https://arbiscan.io/address/0x77b7787a09818502305c95d68a2571f090abb135",
+      "https://basescan.org/address/0x0eca5fa53b2951f78e916c9b29f45c8d909f1cb2",
+      "https://basescan.org/address/0x591382db5d153be499e9b9694b4fb43530f2fee7",
+      "https://basescan.org/address/0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
+      "https://etherscan.io/address/0x0762365e088fb8d285b295d782bb7b23690713e2",
+      "https://etherscan.io/address/0x0be350083e2b8cd328ef403da7a2e6478bcf1ba8",
+      "https://etherscan.io/address/0x13fd17b60735be034b874e31ef4aed2cd613c9f9",
+      "https://etherscan.io/address/0x2e3023ca882ee359ebfa69b740be318df1b5cd7c",
+      "https://etherscan.io/address/0x2e7df4faf35a1599979c7e764444e112d936ec42",
+      "https://etherscan.io/address/0x515cfd2ead10c174ba42abecf630945ffb27189a",
+      "https://etherscan.io/address/0x7c743d79c9c595ce332314503d84cbbb4e85fa63",
+      "https://etherscan.io/address/0x86e5c346f2f6a221b2beae428848fb84af96f277",
+      "https://etherscan.io/address/0xa20f87a5443e3be4925109ca189134c825932560",
+      "https://etherscan.io/address/0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be",
+      "https://etherscan.io/address/0xb5ead284cd00fd0eb37e84327a4ee781172a07d6",
+      "https://etherscan.io/address/0xb8b9be9497811b11b7a7b93eb446b5e73f8732ff",
+      "https://etherscan.io/address/0xc2908db337aa16fb22b01bd4e8ff91460b23ff4b",
+      "https://etherscan.io/address/0xd21d1d05a980503c9682c9802860ea363efe35ca",
+      "https://etherscan.io/address/0xd330145c17fb6ef2a21acf1275ce683a305f58bb",
+      "https://etherscan.io/address/0xd903ee77c30d435f0d833b084ed878ea0f85737e",
+      "https://etherscan.io/address/0xe366cca474968e33b777e13905829a3b800cfad3",
+      "https://etherscan.io/address/0xfec48bbc648bd2284520d862ec67fc68f709915e",
+      "https://flare-explorer.flare.network/address/0x8f8c29b0271d4c60435daf148df4a84edcb21c98",
+      "https://hyperevmscan.io/address/0x1e0470ef72d029bdc87d3b8543fb62fc04db9670",
+      "https://hyperevmscan.io/address/0x9628bba16db41ea7fe1fd84f9ce53bc27c63f59b",
+      "https://optimistic.etherscan.io/address/0x33800de7e817a70a694f31476313a7c572bba100",
+      "https://robin.etherscan.io/address/0x3d1a9bb61210e2d996d770038adc9769271f30bf",
+      "https://solscan.io/account/46kaqgec2gkzpqazf1x71z8g2siagyezz5atu1dr4tyf",
+      "https://solscan.io/account/9aearhgetzggd4c7i13emte5zmmceri1n2veegk3zejf",
+      "https://solscan.io/account/9ipyjomdwyqsyw5xb2v5heqpnzl2w13xuecamerpxrzj"
+    ],
     "github_repos": []
   },
   "immunefi:ssvnetwork": {
@@ -48337,6 +48458,82 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackenproof:whitebit": {
+    "hash": "0c83870020f46b70d51f3558c99e41ad0b2fc194",
+    "bounty": true,
+    "source": false,
+    "name": "WhiteBIT",
+    "url": "https://hackenproof.com/programs/whitebit",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:whitebit-blog": {
+    "hash": "8d7fecfe73fcffd6d593649e5f43ea0737785820",
+    "bounty": true,
+    "source": false,
+    "name": "WhiteBIT Blog",
+    "url": "https://hackenproof.com/programs/whitebit-blog",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 1500,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "hackenproof:whitechain": {
+    "hash": "775beb1842cab89ebce5549f01ff4a061cdaeed4",
+    "bounty": false,
+    "source": true,
+    "name": "Whitechain",
+    "url": "https://hackenproof.com/programs/whitechain",
+    "platform": "hackenproof",
+    "bounty_min": 200,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "PAUSED",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/whitechain-labs/whitechain-bootstrap/tree/main",
+        "description": "l1-addresses.json"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "Smart Contracts",
+        "description": "https://docs.whitechain.io/build/bridge/bridge-assets#contract-addresses"
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://github.com/whitechain-labs/whitechain-bootstrap/tree/main",
+      "smart contracts"
+    ],
+    "github_repos": [
+      "whitechain-labs/whitechain-bootstrap"
+    ]
+  },
   "hackenproof:whitechain-bridge": {
     "hash": "a1050ec83b34fbf0aefafe21682dffbc33556c31",
     "bounty": true,
@@ -48436,82 +48633,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "hackenproof:whitebit": {
-    "hash": "0c83870020f46b70d51f3558c99e41ad0b2fc194",
-    "bounty": true,
-    "source": false,
-    "name": "WhiteBIT",
-    "url": "https://hackenproof.com/programs/whitebit",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:whitebit-blog": {
-    "hash": "8d7fecfe73fcffd6d593649e5f43ea0737785820",
-    "bounty": true,
-    "source": false,
-    "name": "WhiteBIT Blog",
-    "url": "https://hackenproof.com/programs/whitebit-blog",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 1500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "hackenproof:whitechain": {
-    "hash": "775beb1842cab89ebce5549f01ff4a061cdaeed4",
-    "bounty": false,
-    "source": true,
-    "name": "Whitechain",
-    "url": "https://hackenproof.com/programs/whitechain",
-    "platform": "hackenproof",
-    "bounty_min": 200,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "PAUSED",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/whitechain-labs/whitechain-bootstrap/tree/main",
-        "description": "l1-addresses.json"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "Smart Contracts",
-        "description": "https://docs.whitechain.io/build/bridge/bridge-assets#contract-addresses"
-      }
-    ],
-    "sc_total": 2,
-    "sc_ids": [
-      "https://github.com/whitechain-labs/whitechain-bootstrap/tree/main",
-      "smart contracts"
-    ],
-    "github_repos": [
-      "whitechain-labs/whitechain-bootstrap"
-    ]
   },
   "hackenproof:zeko-protocol": {
     "hash": "45c79a86ae8c7af156f117162c30784b24c9d098",
@@ -56296,11 +56417,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-17T12:14:21.003150+00:00",
-    "total": 1886,
-    "qualifying": 380,
+    "updated_at": "2026-12-17T12:44:38.819437+00:00",
+    "total": 1888,
+    "qualifying": 381,
     "external": 340,
-    "blockchain": 320,
+    "blockchain": 321,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [
