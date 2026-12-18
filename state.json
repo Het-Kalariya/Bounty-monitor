@@ -1346,7 +1346,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 69,
+    "resp_eff": 68,
     "bounty_days": 118.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3423,7 +3423,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 88,
+    "resp_eff": 89,
     "bounty_days": 159.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -5343,7 +5343,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 223,
-    "resp_eff": 78,
+    "resp_eff": 79,
     "bounty_days": 736.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7192,7 +7192,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 2295,
-    "resp_eff": 42,
+    "resp_eff": 43,
     "bounty_days": 1725.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7640,7 +7640,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 4696,
-    "resp_eff": 95,
+    "resp_eff": 94,
     "bounty_days": 165.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8133,7 +8133,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 4,
+    "resp_eff": 3,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -9095,7 +9095,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 91,
+    "resp_eff": 92,
     "bounty_days": 635.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -10688,25 +10688,6 @@
     "source": false,
     "name": "BrizoIT",
     "url": "https://bugcrowd.com/engagements/brizoit",
-    "platform": "bugcrowd",
-    "bounty_min": 0,
-    "bounty_max": 1500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "bugcrowd:Broken Build Bug Bounty": {
-    "hash": "80432ed803b1bce275d8e7a7b5dadf91cf4a3bdf",
-    "bounty": true,
-    "source": false,
-    "name": "Broken Build Bug Bounty",
-    "url": "https://bugcrowd.com/engagements/brokenbuild",
     "platform": "bugcrowd",
     "bounty_min": 0,
     "bounty_max": 1500,
@@ -13152,7 +13133,7 @@
     "github_repos": []
   },
   "bugcrowd:Monash University Bug Bounty": {
-    "hash": "4830a5490cb3cfe7d9c2fa9677ad00fcfcc137c3",
+    "hash": "4a966e3033217c54e9b595889e441c317ca27b30",
     "bounty": true,
     "source": false,
     "name": "Monash University Bug Bounty",
@@ -18172,35 +18153,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "intigriti:upholdcom": {
-    "hash": "e2afaf265c5354a190b56591ed935526bc3849ff",
-    "bounty": true,
-    "source": true,
-    "name": "Uphold",
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 6000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [
-      {
-        "asset_type": "wildcard",
-        "identifier": "github.com/uphold/*",
-        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "github.com/uphold/*"
-    ],
-    "github_repos": [
-      "uphold/*"
-    ]
   },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
@@ -55879,6 +55831,22 @@
     "bounty_days": null,
     "sc_targets": []
   },
+  "chaos:uphold": {
+    "hash": "",
+    "bounty": true,
+    "source": false,
+    "name": "Uphold",
+    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "chaos",
+    "origin": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": []
+  },
   "chaos:unionpay": {
     "hash": "",
     "bounty": true,
@@ -55977,10 +55945,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-18T01:57:54.015031+00:00",
-    "total": 1868,
-    "qualifying": 382,
-    "external": 329,
+    "updated_at": "2026-12-18T03:18:01.123083+00:00",
+    "total": 1867,
+    "qualifying": 381,
+    "external": 330,
     "blockchain": 322,
     "feed_ids": {
       "immunefi": [],
