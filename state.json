@@ -30,7 +30,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 86,
+    "resp_eff": 85,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -249,7 +249,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 95,
+    "resp_eff": 94,
     "bounty_days": 694.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -1479,7 +1479,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 70,
+    "resp_eff": 71,
     "bounty_days": 1217.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -1536,7 +1536,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 71,
+    "resp_eff": 73,
     "bounty_days": 1400.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -1650,7 +1650,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 52,
+    "resp_eff": 53,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -3822,7 +3822,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 9466,
-    "resp_eff": 62,
+    "resp_eff": 63,
     "bounty_days": 746.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4894,7 +4894,7 @@
     "github_repos": []
   },
   "hackerone:fiserv": {
-    "hash": "e966fcba7fb9d8df299853532ae2cf1ea9c63d94",
+    "hash": "88ea179e0db46601c1c53ca5bbf1f784e97396e8",
     "bounty": false,
     "source": false,
     "name": "Fiserv",
@@ -7287,7 +7287,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 23056,
-    "resp_eff": 68,
+    "resp_eff": 66,
     "bounty_days": 425.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7724,7 +7724,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 95,
+    "resp_eff": 94,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -7876,7 +7876,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 183,
-    "resp_eff": 55,
+    "resp_eff": 53,
     "bounty_days": 6244.0,
     "sc_targets": [
       {
@@ -9057,7 +9057,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 73,
+    "resp_eff": 69,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -9379,7 +9379,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 70,
+    "resp_eff": 71,
     "bounty_days": 1019.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9474,7 +9474,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 793,
-    "resp_eff": 90,
+    "resp_eff": 89,
     "bounty_days": 1563.0,
     "sc_targets": [
       {
@@ -11338,6 +11338,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "bugcrowd:Craft Coders Marketplace Bug Bounty": {
+    "hash": "159929ff32340701e4722386812da8779be38373",
+    "bounty": true,
+    "source": false,
+    "name": "Craft Coders Marketplace Bug Bounty",
+    "url": "https://bugcrowd.com/engagements/craftcoders",
+    "platform": "bugcrowd",
+    "bounty_min": 0,
+    "bounty_max": 1500,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "bugcrowd:Creativas": {
     "hash": "b5fd3f181bad161b0d3a31c4d790e78f5294bd17",
     "bounty": true,
@@ -12959,7 +12978,7 @@
     "github_repos": []
   },
   "bugcrowd:Mattermost Public Bug Bounty Engagement ": {
-    "hash": "5f1af9780eee23d7bb454e19b76a95dcde4968a0",
+    "hash": "d8bae02f29c989b0e5df2f82ad94dc5415de5e91",
     "bounty": true,
     "source": true,
     "name": "Mattermost Public Bug Bounty Engagement ",
@@ -12973,6 +12992,11 @@
     "resp_eff": null,
     "bounty_days": null,
     "sc_targets": [
+      {
+        "asset_type": "api",
+        "identifier": "https://github.com/mattermost/mattermost",
+        "description": "Mattermost Server"
+      },
       {
         "asset_type": "other",
         "identifier": "https://github.com/mattermost/mattermost-plugin-jira ",
@@ -13017,15 +13041,11 @@
         "asset_type": "other",
         "identifier": "https://github.com/mattermost/mattermost-plugin-mscalendar",
         "description": "Mattermost Microsoft Calendar Plugin"
-      },
-      {
-        "asset_type": "other",
-        "identifier": "https://github.com/mattermost/mattermost-plugin-msteams-meetings",
-        "description": "Mattermost Plugin for Microsoft Teams Meetings"
       }
     ],
-    "sc_total": 13,
+    "sc_total": 14,
     "sc_ids": [
+      "https://github.com/mattermost/mattermost",
       "https://github.com/mattermost/mattermost-plugin-ai",
       "https://github.com/mattermost/mattermost-plugin-boards",
       "https://github.com/mattermost/mattermost-plugin-calls",
@@ -13041,6 +13061,7 @@
       "https://github.com/mattermost/mattermost-plugin-zoom"
     ],
     "github_repos": [
+      "mattermost/mattermost",
       "mattermost/mattermost-plugin-ai",
       "mattermost/mattermost-plugin-boards",
       "mattermost/mattermost-plugin-calls",
@@ -18135,25 +18156,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "intigriti:uzleuven": {
-    "hash": "fb423e186fb1486df020947cbc16229bea887434",
-    "bounty": true,
-    "source": false,
-    "name": "UZ Leuven",
-    "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
-    "platform": "intigriti",
-    "bounty_min": 50,
-    "bounty_max": 5000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "intigriti:ubisoftvdp": {
     "hash": "704d131eb6fc391f4b6d504190a52074c88f4ddc",
     "bounty": false,
@@ -18296,25 +18298,6 @@
     "platform": "intigriti",
     "bounty_min": 0,
     "bounty_max": 0,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "intigriti:wpenginebugbounty": {
-    "hash": "249b2d5fafa99f0440279e4c8806b1c53e1c4c7b",
-    "bounty": true,
-    "source": false,
-    "name": "WP Engine Bug Bounty",
-    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 2500,
     "bounty_ccy": "EUR",
     "bounty_note": "",
     "domains": 0,
@@ -50176,6 +50159,26 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "sherlock:27": {
+    "hash": "7af6b0d849520791768053b59108d41fff735b37",
+    "bounty": false,
+    "source": false,
+    "name": "Sherlock link - Sherlock",
+    "url": "https://audits.sherlock.xyz/bug-bounties/27",
+    "platform": "sherlock",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "?",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "sherlock:272": {
     "hash": "7af6b0d849520791768053b59108d41fff735b37",
     "bounty": false,
@@ -50642,26 +50645,6 @@
     "source": false,
     "name": "Sherlock link - Sherlock",
     "url": "https://audits.sherlock.xyz/bug-bounties/82",
-    "platform": "sherlock",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "?",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "sherlock:27": {
-    "hash": "7af6b0d849520791768053b59108d41fff735b37",
-    "bounty": false,
-    "source": false,
-    "name": "Sherlock link - Sherlock",
-    "url": "https://audits.sherlock.xyz/bug-bounties/27",
     "platform": "sherlock",
     "bounty_min": 0,
     "bounty_max": 0,
@@ -55974,8 +55957,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-18T14:34:00.089583+00:00",
-    "total": 1872,
+    "updated_at": "2026-12-18T15:39:43.057957+00:00",
+    "total": 1871,
     "qualifying": 380,
     "external": 331,
     "blockchain": 321,
