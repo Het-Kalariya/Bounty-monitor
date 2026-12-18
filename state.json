@@ -2087,7 +2087,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 78,
+    "resp_eff": 79,
     "bounty_days": 87.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4150,7 +4150,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 92,
+    "resp_eff": 93,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4734,7 +4734,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 65,
+    "resp_eff": 66,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -5170,7 +5170,7 @@
     ]
   },
   "hackerone:stripe": {
-    "hash": "3170f0ecba32bf9d920adb42bcc959065c091f95",
+    "hash": "40a62f5497cca0b2a071adf831e14b325d7fa0ac",
     "bounty": true,
     "source": false,
     "name": "Stripe",
@@ -6945,7 +6945,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 1198,
-    "resp_eff": 97,
+    "resp_eff": 95,
     "bounty_days": 1028.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7268,7 +7268,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 17174,
-    "resp_eff": 91,
+    "resp_eff": 90,
     "bounty_days": 1609.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7724,7 +7724,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 94,
+    "resp_eff": 95,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -16735,25 +16735,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "intigriti:hostingersprintprogrampov": {
-    "hash": "c326eb6b2566d7ac3fcf7e83796bd9decba82ff5",
-    "bounty": true,
-    "source": false,
-    "name": "Hostinger Sprint Program (POV)",
-    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
-    "platform": "intigriti",
-    "bounty_min": 100,
-    "bounty_max": 25000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "intigriti:houseofhrvulnerabilitydisclosureprogram": {
     "hash": "a083ea843ac0ccae1039d9c4b9d31b6cd866d129",
     "bounty": false,
@@ -18212,6 +18193,35 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "intigriti:upholdcom": {
+    "hash": "e2afaf265c5354a190b56591ed935526bc3849ff",
+    "bounty": true,
+    "source": true,
+    "name": "Uphold",
+    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 6000,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [
+      {
+        "asset_type": "wildcard",
+        "identifier": "github.com/uphold/*",
+        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "github.com/uphold/*"
+    ],
+    "github_repos": [
+      "uphold/*"
+    ]
   },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
@@ -48926,10 +48936,10 @@
     "github_repos": []
   },
   "cantina:32e64f2e-5f01-4a0b-bbe3-76f32c17b99f": {
-    "hash": "15c53b0d17e19f8cf67dfa0e69397020232f04e9",
-    "bounty": true,
+    "hash": "ea7dd33904f3f9f6ca7ec780dd24fe338662c259",
+    "bounty": false,
     "source": true,
-    "name": "USDai",
+    "name": "32e64f2e-5f01-4a0b-bbe3-76f32c17b99f",
     "url": "https://cantina.xyz/bounties/32e64f2e-5f01-4a0b-bbe3-76f32c17b99f",
     "platform": "cantina",
     "bounty_min": 0,
@@ -48939,7 +48949,7 @@
     "domains": 0,
     "resp_eff": null,
     "bounty_days": null,
-    "live_status": "LIVE",
+    "live_status": "MIGRATED",
     "sc_targets": [
       {
         "asset_type": "SMART_CONTRACT",
@@ -55843,22 +55853,6 @@
     "bounty_days": null,
     "sc_targets": []
   },
-  "chaos:uphold": {
-    "hash": "",
-    "bounty": true,
-    "source": false,
-    "name": "Uphold",
-    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "chaos",
-    "origin": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": []
-  },
   "chaos:unionpay": {
     "hash": "",
     "bounty": true,
@@ -55957,11 +55951,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-18T17:10:53.961029+00:00",
-    "total": 1871,
+    "updated_at": "2026-12-18T17:40:51.317651+00:00",
+    "total": 1870,
     "qualifying": 380,
-    "external": 331,
-    "blockchain": 321,
+    "external": 330,
+    "blockchain": 320,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [
