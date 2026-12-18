@@ -7173,7 +7173,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 77,
+    "resp_eff": 76,
     "bounty_days": 1337.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -19425,6 +19425,254 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "immunefi:debridge": {
+    "hash": "0e6c465f66a5b33906451cde505274849a9bc81c",
+    "bounty": true,
+    "source": true,
+    "name": "deBridge",
+    "url": "https://immunefi.com/bug-bounty/debridge",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 200000,
+    "bounty_ccy": "USDC or USDT",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin ETH"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://bscscan.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin BSC"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://polygonscan.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin MATIC"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://hecoinfo.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin HECO"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://arbiscan.io/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin ARBI"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin AVAX"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://ftmscan.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
+        "description": "ProxyAdmin FTM"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://etherscan.io/address/0x43dE2d77BF8027e25dBD179B491e8d64f38398aA",
+        "description": "deBridgeGate Proxy ETH"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://bscscan.com/address/0x43dE2d77BF8027e25dBD179B491e8d64f38398aA",
+        "description": "deBridgeGate Proxy BSC"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://polygonscan.com/address/0x43dE2d77BF8027e25dBD179B491e8d64f38398aA",
+        "description": "deBridgeGate Proxy MATIC"
+      }
+    ],
+    "sc_total": 90,
+    "sc_ids": [
+      "https://arbiscan.io/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
+      "https://arbiscan.io/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
+      "https://arbiscan.io/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://arbiscan.io/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://arbiscan.io/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://arbiscan.io/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://arbiscan.io/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://arbiscan.io/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
+      "https://arbiscan.io/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://arbiscan.io/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://arbiscan.io/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
+      "https://arbiscan.io/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
+      "https://bscscan.com/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
+      "https://bscscan.com/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
+      "https://bscscan.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://bscscan.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://bscscan.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://bscscan.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://bscscan.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://bscscan.com/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
+      "https://bscscan.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://bscscan.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://bscscan.com/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
+      "https://bscscan.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
+      "https://bscscan.com/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
+      "https://etherscan.io/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
+      "https://etherscan.io/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
+      "https://etherscan.io/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://etherscan.io/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://etherscan.io/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://etherscan.io/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://etherscan.io/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://etherscan.io/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
+      "https://etherscan.io/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://etherscan.io/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://etherscan.io/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
+      "https://etherscan.io/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
+      "https://etherscan.io/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
+      "https://ftmscan.com/address/0x27406ebf0b76923d93b4c6c6224bcab7fff11f87",
+      "https://ftmscan.com/address/0x2a3e72ed893b5958690e16c3bbe1bd92137b6250",
+      "https://ftmscan.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://ftmscan.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://ftmscan.com/address/0x55c93b20dd2f790ac429d6341a022a781791654a",
+      "https://ftmscan.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://ftmscan.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://ftmscan.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://ftmscan.com/address/0xb1a20d1c885fd775df97396397d6f8f07abdd20d",
+      "https://ftmscan.com/address/0xc1656b63d9eeba6d114f6be19565177893e5bcbf",
+      "https://ftmscan.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://ftmscan.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://ftmscan.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
+      "https://hecoinfo.com/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
+      "https://hecoinfo.com/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
+      "https://hecoinfo.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://hecoinfo.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://hecoinfo.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://hecoinfo.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://hecoinfo.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://hecoinfo.com/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
+      "https://hecoinfo.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://hecoinfo.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://hecoinfo.com/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
+      "https://hecoinfo.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
+      "https://hecoinfo.com/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
+      "https://polygonscan.com/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
+      "https://polygonscan.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://polygonscan.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://polygonscan.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://polygonscan.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://polygonscan.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://polygonscan.com/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
+      "https://polygonscan.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://polygonscan.com/address/0xcc7571c12b6f4647c4b8c851b62721f6a373c695",
+      "https://polygonscan.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://polygonscan.com/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
+      "https://polygonscan.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
+      "https://polygonscan.com/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
+      "https://snowtrace.io/address/0x27406ebf0b76923d93b4c6c6224bcab7fff11f87",
+      "https://snowtrace.io/address/0x2a3e72ed893b5958690e16c3bbe1bd92137b6250",
+      "https://snowtrace.io/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+      "https://snowtrace.io/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
+      "https://snowtrace.io/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+      "https://snowtrace.io/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+      "https://snowtrace.io/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+      "https://snowtrace.io/address/0xb1a20d1c885fd775df97396397d6f8f07abdd20d",
+      "https://snowtrace.io/address/0xc1656b63d9eeba6d114f6be19565177893e5bcbf",
+      "https://snowtrace.io/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+      "https://snowtrace.io/address/0xd34c2302f497b8a7fe2d07865f31dbe04d5044d6",
+      "https://snowtrace.io/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
+      "https://snowtrace.io/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59"
+    ],
+    "github_repos": []
+  },
+  "immunefi:hedera": {
+    "hash": "de12f37e2c320f8ec9766e934fb96201d73480cb",
+    "bounty": true,
+    "source": true,
+    "name": "Hedera",
+    "url": "https://immunefi.com/bug-bounty/hedera",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 30000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-consensus-node",
+        "description": "Hedera Services Codebase"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-mirror-node",
+        "description": "Hedera Mirror Node Codebase"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-json-rpc-relay",
+        "description": "JSON RPC Relay"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-cryptography",
+        "description": "Hedera Cryptography Codebase"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hashgraph/hedera-transaction-tool",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-sdk-go",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-sdk-js",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-sdk-java",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/hiero-ledger/hiero-block-node",
+        "description": "Hedera Block Node Codebase"
+      }
+    ],
+    "sc_total": 9,
+    "sc_ids": [
+      "https://github.com/hashgraph/hedera-transaction-tool",
+      "https://github.com/hiero-ledger/hiero-block-node",
+      "https://github.com/hiero-ledger/hiero-consensus-node",
+      "https://github.com/hiero-ledger/hiero-cryptography",
+      "https://github.com/hiero-ledger/hiero-json-rpc-relay",
+      "https://github.com/hiero-ledger/hiero-mirror-node",
+      "https://github.com/hiero-ledger/hiero-sdk-go",
+      "https://github.com/hiero-ledger/hiero-sdk-java",
+      "https://github.com/hiero-ledger/hiero-sdk-js"
+    ],
+    "github_repos": [
+      "hashgraph/hedera-transaction-tool",
+      "hiero-ledger/hiero-block-node",
+      "hiero-ledger/hiero-consensus-node",
+      "hiero-ledger/hiero-cryptography",
+      "hiero-ledger/hiero-json-rpc-relay",
+      "hiero-ledger/hiero-mirror-node",
+      "hiero-ledger/hiero-sdk-go",
+      "hiero-ledger/hiero-sdk-java",
+      "hiero-ledger/hiero-sdk-js"
+    ]
+  },
   "immunefi:raydium": {
     "hash": "881b23aa8bc2544da7578f30a7715194809948b1",
     "bounty": true,
@@ -27609,168 +27857,6 @@
     ],
     "github_repos": []
   },
-  "immunefi:debridge": {
-    "hash": "0e6c465f66a5b33906451cde505274849a9bc81c",
-    "bounty": true,
-    "source": true,
-    "name": "deBridge",
-    "url": "https://immunefi.com/bug-bounty/debridge",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 200000,
-    "bounty_ccy": "USDC or USDT",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin ETH"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://bscscan.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin BSC"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://polygonscan.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin MATIC"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://hecoinfo.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin HECO"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://arbiscan.io/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin ARBI"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://snowtrace.io/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin AVAX"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://ftmscan.com/address/0xE4427af3555CD9303D728C491364FAdFDD7494Fe",
-        "description": "ProxyAdmin FTM"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://etherscan.io/address/0x43dE2d77BF8027e25dBD179B491e8d64f38398aA",
-        "description": "deBridgeGate Proxy ETH"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://bscscan.com/address/0x43dE2d77BF8027e25dBD179B491e8d64f38398aA",
-        "description": "deBridgeGate Proxy BSC"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://polygonscan.com/address/0x43dE2d77BF8027e25dBD179B491e8d64f38398aA",
-        "description": "deBridgeGate Proxy MATIC"
-      }
-    ],
-    "sc_total": 90,
-    "sc_ids": [
-      "https://arbiscan.io/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
-      "https://arbiscan.io/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
-      "https://arbiscan.io/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://arbiscan.io/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://arbiscan.io/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://arbiscan.io/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://arbiscan.io/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://arbiscan.io/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
-      "https://arbiscan.io/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://arbiscan.io/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://arbiscan.io/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
-      "https://arbiscan.io/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
-      "https://bscscan.com/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
-      "https://bscscan.com/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
-      "https://bscscan.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://bscscan.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://bscscan.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://bscscan.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://bscscan.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://bscscan.com/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
-      "https://bscscan.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://bscscan.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://bscscan.com/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
-      "https://bscscan.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
-      "https://bscscan.com/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
-      "https://etherscan.io/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
-      "https://etherscan.io/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
-      "https://etherscan.io/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://etherscan.io/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://etherscan.io/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://etherscan.io/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://etherscan.io/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://etherscan.io/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
-      "https://etherscan.io/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://etherscan.io/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://etherscan.io/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
-      "https://etherscan.io/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
-      "https://etherscan.io/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
-      "https://ftmscan.com/address/0x27406ebf0b76923d93b4c6c6224bcab7fff11f87",
-      "https://ftmscan.com/address/0x2a3e72ed893b5958690e16c3bbe1bd92137b6250",
-      "https://ftmscan.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://ftmscan.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://ftmscan.com/address/0x55c93b20dd2f790ac429d6341a022a781791654a",
-      "https://ftmscan.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://ftmscan.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://ftmscan.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://ftmscan.com/address/0xb1a20d1c885fd775df97396397d6f8f07abdd20d",
-      "https://ftmscan.com/address/0xc1656b63d9eeba6d114f6be19565177893e5bcbf",
-      "https://ftmscan.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://ftmscan.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://ftmscan.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
-      "https://hecoinfo.com/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
-      "https://hecoinfo.com/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
-      "https://hecoinfo.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://hecoinfo.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://hecoinfo.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://hecoinfo.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://hecoinfo.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://hecoinfo.com/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
-      "https://hecoinfo.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://hecoinfo.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://hecoinfo.com/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
-      "https://hecoinfo.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
-      "https://hecoinfo.com/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
-      "https://polygonscan.com/address/0x37a52ddb753c924f8c914de65ef00b5210caa83c",
-      "https://polygonscan.com/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://polygonscan.com/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://polygonscan.com/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://polygonscan.com/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://polygonscan.com/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://polygonscan.com/address/0xbd3d657ae87671ec6f8d6272a9f431a7c4a9b6f8",
-      "https://polygonscan.com/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://polygonscan.com/address/0xcc7571c12b6f4647c4b8c851b62721f6a373c695",
-      "https://polygonscan.com/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://polygonscan.com/address/0xf8a2902c0a5f817f5e22c82f453538d3f0734c2b",
-      "https://polygonscan.com/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
-      "https://polygonscan.com/address/0xfe7de3c1e1bd252c67667b56347cabfc6df08df4",
-      "https://snowtrace.io/address/0x27406ebf0b76923d93b4c6c6224bcab7fff11f87",
-      "https://snowtrace.io/address/0x2a3e72ed893b5958690e16c3bbe1bd92137b6250",
-      "https://snowtrace.io/address/0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
-      "https://snowtrace.io/address/0x4c7ca8fcffe77281a8b81d4580cff8257d785491",
-      "https://snowtrace.io/address/0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
-      "https://snowtrace.io/address/0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
-      "https://snowtrace.io/address/0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
-      "https://snowtrace.io/address/0xb1a20d1c885fd775df97396397d6f8f07abdd20d",
-      "https://snowtrace.io/address/0xc1656b63d9eeba6d114f6be19565177893e5bcbf",
-      "https://snowtrace.io/address/0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
-      "https://snowtrace.io/address/0xd34c2302f497b8a7fe2d07865f31dbe04d5044d6",
-      "https://snowtrace.io/address/0xe4427af3555cd9303d728c491364fadfdd7494fe",
-      "https://snowtrace.io/address/0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59"
-    ],
-    "github_repos": []
-  },
   "immunefi:dhedge": {
     "hash": "4d50849e8ae3dd2b990c284c520e710edf0e562b",
     "bounty": true,
@@ -32011,84 +32097,6 @@
       "berachain/beacon-kit",
       "berachain/bera-reth",
       "berachain/contracts"
-    ]
-  },
-  "immunefi:hedera": {
-    "hash": "ad2ddfa877bf48c712d07d4abbbfd57c722f454e",
-    "bounty": true,
-    "source": true,
-    "name": "Hedera",
-    "url": "https://immunefi.com/bug-bounty/hedera",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 30000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-consensus-node",
-        "description": "Hedera Services Codebase"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-mirror-node",
-        "description": "Hedera Mirror Node Codebase"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-json-rpc-relay",
-        "description": "JSON RPC Relay"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-cryptography",
-        "description": "Hedera Cryptography Codebase"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/has...edera-transaction-tool",
-        "description": ""
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-sdk-go",
-        "description": ""
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-sdk-js",
-        "description": ""
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/hiero-ledger/hiero-sdk-java",
-        "description": ""
-      }
-    ],
-    "sc_total": 8,
-    "sc_ids": [
-      "https://github.com/has...edera-transaction-tool",
-      "https://github.com/hiero-ledger/hiero-consensus-node",
-      "https://github.com/hiero-ledger/hiero-cryptography",
-      "https://github.com/hiero-ledger/hiero-json-rpc-relay",
-      "https://github.com/hiero-ledger/hiero-mirror-node",
-      "https://github.com/hiero-ledger/hiero-sdk-go",
-      "https://github.com/hiero-ledger/hiero-sdk-java",
-      "https://github.com/hiero-ledger/hiero-sdk-js"
-    ],
-    "github_repos": [
-      "hiero-ledger/hiero-consensus-node",
-      "hiero-ledger/hiero-cryptography",
-      "hiero-ledger/hiero-json-rpc-relay",
-      "hiero-ledger/hiero-mirror-node",
-      "hiero-ledger/hiero-sdk-go",
-      "hiero-ledger/hiero-sdk-java",
-      "hiero-ledger/hiero-sdk-js"
     ]
   },
   "immunefi:1inch-SmartContracts": {
@@ -48341,137 +48349,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackenproof:zeko-protocol": {
-    "hash": "45c79a86ae8c7af156f117162c30784b24c9d098",
-    "bounty": true,
-    "source": true,
-    "name": "Zeko Protocol",
-    "url": "https://hackenproof.com/programs/zeko-protocol",
-    "platform": "hackenproof",
-    "bounty_min": 300,
-    "bounty_max": 3000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/zeko-labs/zeko",
-        "description": ""
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/zeko-labs/santa_clawz-private_agents",
-        "description": "SantaClawz Github repo"
-      },
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/zeko-labs/x402-zeko",
-        "description": "x402 Github repo"
-      }
-    ],
-    "sc_total": 3,
-    "sc_ids": [
-      "https://github.com/zeko-labs/santa_clawz-private_agents",
-      "https://github.com/zeko-labs/x402-zeko",
-      "https://github.com/zeko-labs/zeko"
-    ],
-    "github_repos": [
-      "zeko-labs/santa_clawz-private_agents",
-      "zeko-labs/x402-zeko",
-      "zeko-labs/zeko"
-    ]
-  },
-  "hackenproof:zest-protocol-smart-contracts": {
-    "hash": "fc7a2402d8561160a086ce7ad9cb910649a526df",
-    "bounty": true,
-    "source": true,
-    "name": "Zest Protocol Smart Contracts",
-    "url": "https://hackenproof.com/programs/zest-protocol-smart-contracts",
-    "platform": "hackenproof",
-    "bounty_min": 1000,
-    "bounty_max": 100000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-assets?chain=mainnet",
-        "description": "Smart Contract - v0-assets"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-vault-usdc?chain=mainnet",
-        "description": "Smart Contract - v0-vault-usdc"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/0xaa6dc8f25dee3cda1bf2fca6c7b65a8c230f9e2dae2f0c6d4f377b19e1189645?chain=mainnet",
-        "description": "Smart Contract - vault-traits"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/0xcb9f16912e5045c61ad2cdada636a244b9c021deb21d9c742547db5a71af14ca?chain=mainnet",
-        "description": "Smart Contract - dao-multisig"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/0x8b54f4d0d5b4fcbf8f881f6a33744b4c51a73851143b51aba26f6509ffd21fed?chain=mainnet",
-        "description": "Smart Contract - dao-treasury"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-egroup?chain=mainnet",
-        "description": "Smart Contract - v0-egroup"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-vault-ststx?chain=mainnet",
-        "description": "Smart Contract - v0-vault-ststx"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/0x12f3fa6b08d34737610d43a3a1d6b5662a89076f04224c0691ad151f4d8b2e31?chain=mainnet",
-        "description": "Smart Contract - market-trait"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-vault-sbtc?chain=mainnet",
-        "description": "Smart Contract - v0-vault-sbtc"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://explorer.hiro.so/txid/SP3YCQZYWQR0CA6TT35301B28DV9D926VBZBBJWR7.dao-traits?chain=mainnet",
-        "description": "Smart Contract - dao-traits"
-      }
-    ],
-    "sc_total": 15,
-    "sc_ids": [
-      "https://explorer.hiro.so/txid/0x110c04dab690e12be239ebd41df6b8a4e71a55782c2c592cbb3350c31e1bdb19?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x12f3fa6b08d34737610d43a3a1d6b5662a89076f04224c0691ad151f4d8b2e31?chain=mainnet",
-      "https://explorer.hiro.so/txid/0x8b54f4d0d5b4fcbf8f881f6a33744b4c51a73851143b51aba26f6509ffd21fed?chain=mainnet",
-      "https://explorer.hiro.so/txid/0xaa6dc8f25dee3cda1bf2fca6c7b65a8c230f9e2dae2f0c6d4f377b19e1189645?chain=mainnet",
-      "https://explorer.hiro.so/txid/0xcb9f16912e5045c61ad2cdada636a244b9c021deb21d9c742547db5a71af14ca?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-8-market?chain=mainnet&tab=availablefunctions",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-assets?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-egroup?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-sbtc?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-ststx?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-ststxbtc?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-stx?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-usdc?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-usdh?chain=mainnet",
-      "https://explorer.hiro.so/txid/sp3ycqzywqr0ca6tt35301b28dv9d926vbzbbjwr7.dao-traits?chain=mainnet"
-    ],
-    "github_repos": []
-  },
   "hackenproof:zetachain-blockchain-software": {
     "hash": "eda4166bd06d08c6f6bfdaa2468ca325caa30cb6",
     "bounty": false,
@@ -48681,6 +48558,137 @@
       "zofinance/zo-contracts-public",
       "zofinance/zo-contracts-usdz-public"
     ]
+  },
+  "hackenproof:zeko-protocol": {
+    "hash": "45c79a86ae8c7af156f117162c30784b24c9d098",
+    "bounty": true,
+    "source": true,
+    "name": "Zeko Protocol",
+    "url": "https://hackenproof.com/programs/zeko-protocol",
+    "platform": "hackenproof",
+    "bounty_min": 300,
+    "bounty_max": 3000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/zeko-labs/zeko",
+        "description": ""
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/zeko-labs/santa_clawz-private_agents",
+        "description": "SantaClawz Github repo"
+      },
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/zeko-labs/x402-zeko",
+        "description": "x402 Github repo"
+      }
+    ],
+    "sc_total": 3,
+    "sc_ids": [
+      "https://github.com/zeko-labs/santa_clawz-private_agents",
+      "https://github.com/zeko-labs/x402-zeko",
+      "https://github.com/zeko-labs/zeko"
+    ],
+    "github_repos": [
+      "zeko-labs/santa_clawz-private_agents",
+      "zeko-labs/x402-zeko",
+      "zeko-labs/zeko"
+    ]
+  },
+  "hackenproof:zest-protocol-smart-contracts": {
+    "hash": "fc7a2402d8561160a086ce7ad9cb910649a526df",
+    "bounty": true,
+    "source": true,
+    "name": "Zest Protocol Smart Contracts",
+    "url": "https://hackenproof.com/programs/zest-protocol-smart-contracts",
+    "platform": "hackenproof",
+    "bounty_min": 1000,
+    "bounty_max": 100000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-assets?chain=mainnet",
+        "description": "Smart Contract - v0-assets"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-vault-usdc?chain=mainnet",
+        "description": "Smart Contract - v0-vault-usdc"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/0xaa6dc8f25dee3cda1bf2fca6c7b65a8c230f9e2dae2f0c6d4f377b19e1189645?chain=mainnet",
+        "description": "Smart Contract - vault-traits"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/0xcb9f16912e5045c61ad2cdada636a244b9c021deb21d9c742547db5a71af14ca?chain=mainnet",
+        "description": "Smart Contract - dao-multisig"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/0x8b54f4d0d5b4fcbf8f881f6a33744b4c51a73851143b51aba26f6509ffd21fed?chain=mainnet",
+        "description": "Smart Contract - dao-treasury"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-egroup?chain=mainnet",
+        "description": "Smart Contract - v0-egroup"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-vault-ststx?chain=mainnet",
+        "description": "Smart Contract - v0-vault-ststx"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/0x12f3fa6b08d34737610d43a3a1d6b5662a89076f04224c0691ad151f4d8b2e31?chain=mainnet",
+        "description": "Smart Contract - market-trait"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7.v0-vault-sbtc?chain=mainnet",
+        "description": "Smart Contract - v0-vault-sbtc"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://explorer.hiro.so/txid/SP3YCQZYWQR0CA6TT35301B28DV9D926VBZBBJWR7.dao-traits?chain=mainnet",
+        "description": "Smart Contract - dao-traits"
+      }
+    ],
+    "sc_total": 15,
+    "sc_ids": [
+      "https://explorer.hiro.so/txid/0x110c04dab690e12be239ebd41df6b8a4e71a55782c2c592cbb3350c31e1bdb19?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x12f3fa6b08d34737610d43a3a1d6b5662a89076f04224c0691ad151f4d8b2e31?chain=mainnet",
+      "https://explorer.hiro.so/txid/0x8b54f4d0d5b4fcbf8f881f6a33744b4c51a73851143b51aba26f6509ffd21fed?chain=mainnet",
+      "https://explorer.hiro.so/txid/0xaa6dc8f25dee3cda1bf2fca6c7b65a8c230f9e2dae2f0c6d4f377b19e1189645?chain=mainnet",
+      "https://explorer.hiro.so/txid/0xcb9f16912e5045c61ad2cdada636a244b9c021deb21d9c742547db5a71af14ca?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-8-market?chain=mainnet&tab=availablefunctions",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-assets?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-egroup?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-sbtc?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-ststx?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-ststxbtc?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-stx?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-usdc?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp1a27kfy4xerqccrcarcyd1cc5n7m6688bsyadj7.v0-vault-usdh?chain=mainnet",
+      "https://explorer.hiro.so/txid/sp3ycqzywqr0ca6tt35301b28dv9d926vbzbbjwr7.dao-traits?chain=mainnet"
+    ],
+    "github_repos": []
   },
   "hackenproof:zo-finance-web": {
     "hash": "66e5950ac6feef2d2843da9e61bccbd647c427ab",
@@ -55964,7 +55972,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-18T06:07:49.090606+00:00",
+    "updated_at": "2026-12-18T06:38:20.466322+00:00",
     "total": 1868,
     "qualifying": 381,
     "external": 330,
