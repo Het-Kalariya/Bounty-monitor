@@ -4894,7 +4894,7 @@
     "github_repos": []
   },
   "hackerone:fiserv": {
-    "hash": "dffa66f7fd9a523b589ed2e1c4729ad748e5c116",
+    "hash": "e2aba00a7c9696e77b19a49b66af4d1474686f93",
     "bounty": false,
     "source": false,
     "name": "Fiserv",
@@ -9157,7 +9157,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 27690,
-    "resp_eff": 37,
+    "resp_eff": 36,
     "bounty_days": 318.0,
     "sc_targets": [
       {
@@ -11328,25 +11328,6 @@
     "platform": "bugcrowd",
     "bounty_min": 0,
     "bounty_max": 7500,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "bugcrowd:Craft Coders Marketplace Bug Bounty": {
-    "hash": "159929ff32340701e4722386812da8779be38373",
-    "bounty": true,
-    "source": false,
-    "name": "Craft Coders Marketplace Bug Bounty",
-    "url": "https://bugcrowd.com/engagements/craftcoders",
-    "platform": "bugcrowd",
-    "bounty_min": 0,
-    "bounty_max": 1500,
     "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
@@ -15884,6 +15865,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:nmt": {
+    "hash": "d2770747a39f7f8684d5330ce909bca62de4f09d",
+    "bounty": true,
+    "source": false,
+    "name": "Axel Springer National Media & Tech",
+    "url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+    "platform": "intigriti",
+    "bounty_min": 15,
+    "bounty_max": 2500,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:axelspringersevulnerabilitydisclosureprogram": {
     "hash": "e9d4aa3efc512761d6acabc98f50e47cbde47155",
     "bounty": false,
@@ -18211,35 +18211,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "intigriti:upholdcom": {
-    "hash": "e2afaf265c5354a190b56591ed935526bc3849ff",
-    "bounty": true,
-    "source": true,
-    "name": "Uphold",
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 6000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [
-      {
-        "asset_type": "wildcard",
-        "identifier": "github.com/uphold/*",
-        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "github.com/uphold/*"
-    ],
-    "github_repos": [
-      "uphold/*"
-    ]
-  },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
     "bounty": true,
@@ -19510,6 +19481,110 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "immunefi:avalanche": {
+    "hash": "95985c9c18f53edbd409f972eff083ec948fa966",
+    "bounty": true,
+    "source": true,
+    "name": "Ava Labs Avalanche",
+    "url": "https://immunefi.com/bug-bounty/avalanche",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 30000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0xd586e7f844cea2f87f50152665bcbc2c279d8d70",
+        "description": "DAI.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0xa7d7079b0fead91f3e65f86e8915cb59c1a4c664",
+        "description": "USDC.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x98443b96ea4b0858fdf3219cd13e98c7a4690588",
+        "description": "BAT.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
+        "description": "WETH.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "description": "BTC.b"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x8ebaf22b6f053dffeaf46f4dd9efa95d89ba8580",
+        "description": "UNI.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x9eaac1b23d935365bd7b542fe22ceee2922f52dc",
+        "description": "YFI.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x3bd2b1c7ed8d396dbb98ded3aebb41350a5b2339",
+        "description": "UMA.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x50b7545627a5162f82a992c33b87adc75187b218",
+        "description": "WBTC.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0xbec243c995409e6520d7c41e404da5deba4b209b",
+        "description": "SNX.e"
+      }
+    ],
+    "sc_total": 28,
+    "sc_ids": [
+      "https://github.com/ava-labs/avalanchego/tree/v1.15.4",
+      "https://github.com/ava-labs/icm-services/tree/validator-manager-v2.1.0/contracts",
+      "https://github.com/ava-labs/libevm/tree/a335c2ecf4df9fbd8460ae09c615860a27504c40",
+      "https://snowtrace.io/address/0x02d980a0d7af3fb7cf7df8cb35d9edbcf355f665",
+      "https://snowtrace.io/address/0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+      "https://snowtrace.io/address/0x19860ccb0a68fd4213ab9d8266f7bbf05a8dde98",
+      "https://snowtrace.io/address/0x2147efff675e4a4ee1c2f918d181cdbd7a8e208f",
+      "https://snowtrace.io/address/0x249848beca43ac405b8102ec90dd5f22ca513c06",
+      "https://snowtrace.io/address/0x37b608519f91f70f2eeb0e5ed9af4061722e4f76",
+      "https://snowtrace.io/address/0x3bd2b1c7ed8d396dbb98ded3aebb41350a5b2339",
+      "https://snowtrace.io/address/0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
+      "https://snowtrace.io/address/0x50b7545627a5162f82a992c33b87adc75187b218",
+      "https://snowtrace.io/address/0x5947bb275c521040051d82396192181b413227a3",
+      "https://snowtrace.io/address/0x596fa47043f99a4e0f122243b841e55375cde0d2",
+      "https://snowtrace.io/address/0x63a72806098bd3d9520cc43356dd78afe5d386d9",
+      "https://snowtrace.io/address/0x88128fd4b259552a9a1d457f435a6527aab72d42",
+      "https://snowtrace.io/address/0x8a0cac13c7da965a312f08ea4229c37869e85cb9",
+      "https://snowtrace.io/address/0x8ebaf22b6f053dffeaf46f4dd9efa95d89ba8580",
+      "https://snowtrace.io/address/0x98443b96ea4b0858fdf3219cd13e98c7a4690588",
+      "https://snowtrace.io/address/0x9eaac1b23d935365bd7b542fe22ceee2922f52dc",
+      "https://snowtrace.io/address/0xa7d7079b0fead91f3e65f86e8915cb59c1a4c664",
+      "https://snowtrace.io/address/0xabc9547b534519ff73921b1fba6e672b5f58d083",
+      "https://snowtrace.io/address/0xbec243c995409e6520d7c41e404da5deba4b209b",
+      "https://snowtrace.io/address/0xc3048e19e76cb9a3aa9d77d8c03c29fc906e2437",
+      "https://snowtrace.io/address/0xc7198437980c041c805a1edcba50c1ce5db95118",
+      "https://snowtrace.io/address/0xc7b5d72c836e718cda8888eaf03707faef675079",
+      "https://snowtrace.io/address/0xd501281565bf7789224523144fe5d98e8b28f267",
+      "https://snowtrace.io/address/0xd586e7f844cea2f87f50152665bcbc2c279d8d70"
+    ],
+    "github_repos": [
+      "ava-labs/avalanchego",
+      "ava-labs/icm-services",
+      "ava-labs/libevm"
+    ]
   },
   "immunefi:debridge": {
     "hash": "0e6c465f66a5b33906451cde505274849a9bc81c",
@@ -49881,26 +49956,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "sherlock:12": {
-    "hash": "7af6b0d849520791768053b59108d41fff735b37",
-    "bounty": false,
-    "source": false,
-    "name": "Sherlock link - Sherlock",
-    "url": "https://audits.sherlock.xyz/bug-bounties/12",
-    "platform": "sherlock",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "?",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "sherlock:122": {
     "hash": "7af6b0d849520791768053b59108d41fff735b37",
     "bounty": false,
@@ -50567,6 +50622,26 @@
     "source": false,
     "name": "Sherlock link - Sherlock",
     "url": "https://audits.sherlock.xyz/bug-bounties/82",
+    "platform": "sherlock",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "?",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "sherlock:12": {
+    "hash": "7af6b0d849520791768053b59108d41fff735b37",
+    "bounty": false,
+    "source": false,
+    "name": "Sherlock link - Sherlock",
+    "url": "https://audits.sherlock.xyz/bug-bounties/12",
     "platform": "sherlock",
     "bounty_min": 0,
     "bounty_max": 0,
@@ -55765,6 +55840,22 @@
     "bounty_days": null,
     "sc_targets": []
   },
+  "chaos:uphold": {
+    "hash": "",
+    "bounty": true,
+    "source": false,
+    "name": "Uphold",
+    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "chaos",
+    "origin": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": []
+  },
   "chaos:unionpay": {
     "hash": "",
     "bounty": true,
@@ -55863,11 +55954,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-18T13:31:27.062353+00:00",
-    "total": 1870,
+    "updated_at": "2026-12-18T14:01:46.718813+00:00",
+    "total": 1871,
     "qualifying": 380,
-    "external": 330,
-    "blockchain": 320,
+    "external": 331,
+    "blockchain": 321,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [

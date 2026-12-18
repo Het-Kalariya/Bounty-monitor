@@ -1,38 +1,5 @@
 [
   {
-    "timestamp": "2026-11-02T14:26:21.386647+00:00",
-    "event": "new_program",
-    "platform": "immunefi",
-    "handle": "plether",
-    "name": "Audit Competition | Plether",
-    "url": "https://immunefi.com/bug-bounty/plether",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-plether/blob/a82d4fefb02768e5b3bddcc97dee371eee24fea8/packages/perps/src/MarginClearinghouse.sol",
-        "description": "MarginClearinghouse.sol - Holds trader USDG - 1,343 nSLOC"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-plether/blob/a82d4fefb02768e5b3bddcc97dee371eee24fea8/packages/perps/src/HousePool.sol",
-        "description": "HousePool.sol - Holds active LP USDG - 1,427 nSLOC"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-plether/blob/a82d4fefb02768e5b3bddcc97dee371eee24fea8/packages/perps/src/TrancheVault.sol",
-        "description": "TrancheVault.sol - Handles pending LP deposits and funded withdrawals. Deployed as two instances, one per tranche; both are in scope - 1,657 nSLOC"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/immunefi-team/audit-comp-plether/tree/a82d4fefb02768e5b3bddcc97dee371eee24fea8/packages/perps/src",
-        "description": "All other contracts, libraries, router contracts and interfaces in packages/perps/src, except the six view-only contracts listed as out of scope below - about 17,000 nSLOC"
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-11-03T13:36:04.277903+00:00",
     "event": "scope_updated",
     "platform": "immunefi",
@@ -6474,5 +6441,58 @@
       "hashgraph/hedera-transaction-tool",
       "hiero-ledger/hiero-block-node"
     ]
+  },
+  {
+    "timestamp": "2026-12-18T14:01:46.757864+00:00",
+    "event": "new_program",
+    "platform": "immunefi",
+    "handle": "avalanche",
+    "name": "Ava Labs Avalanche",
+    "url": "https://immunefi.com/bug-bounty/avalanche",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0xd586e7f844cea2f87f50152665bcbc2c279d8d70",
+        "description": "DAI.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0xa7d7079b0fead91f3e65f86e8915cb59c1a4c664",
+        "description": "USDC.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x98443b96ea4b0858fdf3219cd13e98c7a4690588",
+        "description": "BAT.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
+        "description": "WETH.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "description": "BTC.b"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x8ebaf22b6f053dffeaf46f4dd9efa95d89ba8580",
+        "description": "UNI.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x9eaac1b23d935365bd7b542fe22ceee2922f52dc",
+        "description": "YFI.e"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x3bd2b1c7ed8d396dbb98ded3aebb41350a5b2339",
+        "description": "UMA.e"
+      }
+    ],
+    "added": [],
+    "removed": [],
+    "github_repos": []
   }
 ]
