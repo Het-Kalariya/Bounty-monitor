@@ -3594,7 +3594,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 63,
+    "resp_eff": 64,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -9360,7 +9360,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 11408,
-    "resp_eff": 80,
+    "resp_eff": 79,
     "bounty_days": 84.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -13598,6 +13598,35 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "bugcrowd:OpenSea Managed Bug Bounty Program": {
+    "hash": "cff9d79e6558e68b9e54207252db09434f60dd97",
+    "bounty": true,
+    "source": true,
+    "name": "OpenSea Managed Bug Bounty Program",
+    "url": "https://bugcrowd.com/engagements/opensea",
+    "platform": "bugcrowd",
+    "bounty_min": 0,
+    "bounty_max": 3000000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [
+      {
+        "asset_type": "other",
+        "identifier": "https://github.com/ProjectOpenSea/seaport#deployments",
+        "description": "https://github.com/ProjectOpenSea/seaport#deployments"
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/projectopensea/seaport#deployments"
+    ],
+    "github_repos": [
+      "projectopensea/seaport#deployments"
+    ]
+  },
   "bugcrowd:Opera Public Bug Bounty": {
     "hash": "51d9c7748ab9eef57cf0cde41261f4c3f58e6232",
     "bounty": true,
@@ -16932,25 +16961,6 @@
       "kilo-org/kilocode (source code)"
     ]
   },
-  "intigriti:website": {
-    "hash": "0452261b3459e340a0b0c85060b962c8c40456e7",
-    "bounty": true,
-    "source": false,
-    "name": "Kinepolis Group",
-    "url": "https://www.intigriti.com/programs/kinepolis/website/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 5000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "intigriti:kiwavdp": {
     "hash": "e30195d368d82dd82f1d33366a01910d15b01cef",
     "bounty": false,
@@ -17158,25 +17168,6 @@
     "bounty_min": 0,
     "bounty_max": 5000,
     "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "intigriti:nvidiapublicbugbounty": {
-    "hash": "57f5d4d4d58b22f1e075ca40c94f8f4361d188f7",
-    "bounty": true,
-    "source": false,
-    "name": "NVIDIA Public Bug Bounty",
-    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
-    "platform": "intigriti",
-    "bounty_min": 150,
-    "bounty_max": 15000,
-    "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
     "resp_eff": null,
@@ -18164,35 +18155,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "intigriti:upholdcom": {
-    "hash": "e2afaf265c5354a190b56591ed935526bc3849ff",
-    "bounty": true,
-    "source": true,
-    "name": "Uphold",
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 6000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [
-      {
-        "asset_type": "wildcard",
-        "identifier": "github.com/uphold/*",
-        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "github.com/uphold/*"
-    ],
-    "github_repos": [
-      "uphold/*"
-    ]
   },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
@@ -55824,6 +55786,22 @@
     "bounty_days": null,
     "sc_targets": []
   },
+  "chaos:uphold": {
+    "hash": "",
+    "bounty": true,
+    "source": false,
+    "name": "Uphold",
+    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "chaos",
+    "origin": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": []
+  },
   "chaos:unionpay": {
     "hash": "",
     "bounty": true,
@@ -55922,10 +55900,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-18T18:32:48.754594+00:00",
-    "total": 1869,
+    "updated_at": "2026-12-18T19:03:03.020933+00:00",
+    "total": 1868,
     "qualifying": 379,
-    "external": 330,
+    "external": 331,
     "blockchain": 320,
     "feed_ids": {
       "immunefi": [],
