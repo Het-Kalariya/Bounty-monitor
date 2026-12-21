@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-11-08T00:25:43.808528+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "zomato",
-    "name": "Zomato",
-    "url": "https://hackerone.com/zomato",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-11-09T09:26:35.881171+00:00",
     "event": "new_program",
     "platform": "hackerone",
@@ -6677,6 +6665,49 @@
       "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsinflation.sol",
       "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsmegapool.sol"
     ],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-21T13:32:26.831962+00:00",
+    "event": "new_program",
+    "platform": "immunefi",
+    "handle": "plyra",
+    "name": "Plyra",
+    "url": "https://immunefi.com/bug-bounty/plyra",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x156102CBe1DEA177cF2c5C68CaE5B7837d5C46f3",
+        "description": "PortfolioSeal"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/ForgeVaultV2.sol",
+        "description": "ForgeVaultV2 (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/ForgeFactoryV2.sol",
+        "description": "ForgeFactoryV2 and ForgeVaultV2Deployer (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/WaterfallDistributor.sol",
+        "description": "WaterfallDistributor (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/MeridianMath.sol",
+        "description": "MeridianMath (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/interfaces/IPortfolioSealLike.sol",
+        "description": "IPortfolioSealLike (not deployed - source at commit)"
+      }
+    ],
+    "added": [],
+    "removed": [],
     "github_repos": []
   }
 ]

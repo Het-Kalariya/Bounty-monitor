@@ -2173,7 +2173,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 53,
+    "resp_eff": 52,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -2378,7 +2378,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 100,
+    "resp_eff": 74,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -2529,7 +2529,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 90,
+    "resp_eff": 89,
     "bounty_days": 335.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3898,7 +3898,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 221,
-    "resp_eff": 69,
+    "resp_eff": 72,
     "bounty_days": 1131.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4658,7 +4658,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 82,
+    "resp_eff": 81,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4715,7 +4715,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 68,
+    "resp_eff": 67,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4875,7 +4875,7 @@
     "github_repos": []
   },
   "hackerone:fiserv": {
-    "hash": "871de86de8f9985e98c584aa05afcff1d06d58da",
+    "hash": "a1d07dc3ef5f8e261e5ed672894bd876c34376ce",
     "bounty": false,
     "source": false,
     "name": "Fiserv",
@@ -5646,7 +5646,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 79,
+    "resp_eff": 78,
     "bounty_days": 427.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -6888,7 +6888,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 67,
+    "resp_eff": 68,
     "bounty_days": 8178.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7306,7 +7306,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 66,
+    "resp_eff": 65,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -7838,7 +7838,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 80,
+    "resp_eff": 81,
     "bounty_days": 603.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8785,7 +8785,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 26,
+    "resp_eff": 27,
     "bounty_days": 712.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9331,7 +9331,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 11408,
-    "resp_eff": 81,
+    "resp_eff": 80,
     "bounty_days": 84.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -19806,6 +19806,66 @@
       "ava-labs/avalanchego",
       "ava-labs/icm-services",
       "ava-labs/libevm"
+    ]
+  },
+  "immunefi:plyra": {
+    "hash": "095de5f26d50020f5b585d0199531de0b529c2dd",
+    "bounty": true,
+    "source": true,
+    "name": "Plyra",
+    "url": "https://immunefi.com/bug-bounty/plyra",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 1000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x156102CBe1DEA177cF2c5C68CaE5B7837d5C46f3",
+        "description": "PortfolioSeal"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/ForgeVaultV2.sol",
+        "description": "ForgeVaultV2 (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/ForgeFactoryV2.sol",
+        "description": "ForgeFactoryV2 and ForgeVaultV2Deployer (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/WaterfallDistributor.sol",
+        "description": "WaterfallDistributor (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/MeridianMath.sol",
+        "description": "MeridianMath (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/interfaces/IPortfolioSealLike.sol",
+        "description": "IPortfolioSealLike (not deployed - source at commit)"
+      }
+    ],
+    "sc_total": 6,
+    "sc_ids": [
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/forgefactoryv2.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/forgevaultv2.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/interfaces/iportfolioseallike.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/meridianmath.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/waterfalldistributor.sol",
+      "https://snowtrace.io/address/0x156102cbe1dea177cf2c5c68cae5b7837d5c46f3"
+    ],
+    "github_repos": [
+      "plyracode/plyra-protocol"
     ]
   },
   "immunefi:debridge": {
@@ -55983,11 +56043,11 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-21T13:02:03.022331+00:00",
-    "total": 1873,
-    "qualifying": 379,
+    "updated_at": "2026-12-21T13:32:26.804173+00:00",
+    "total": 1874,
+    "qualifying": 380,
     "external": 334,
-    "blockchain": 320,
+    "blockchain": 321,
     "feed_ids": {
       "immunefi": [],
       "hackenproof": [
