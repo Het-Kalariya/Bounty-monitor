@@ -339,7 +339,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 73,
+    "resp_eff": 60,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1517,7 +1517,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 91,
+    "resp_eff": 90,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -2075,25 +2075,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "hackerone:klarna": {
-    "hash": "8ca516075363c219ff11cd9266b5dc6a8142759c",
-    "bounty": true,
-    "source": false,
-    "name": "Klarna",
-    "url": "https://hackerone.com/klarna",
-    "platform": "hackerone",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "",
-    "bounty_note": "amount not in upstream feed",
-    "domains": 0,
-    "resp_eff": 80,
-    "bounty_days": 85.0,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "hackerone:unico_idtech": {
     "hash": "cf3447b3681d2df456c50571e7350edb2b84d802",
     "bounty": true,
@@ -2548,7 +2529,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 89,
+    "resp_eff": 90,
     "bounty_days": 335.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3238,7 +3219,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 96,
+    "resp_eff": 97,
     "bounty_days": 10.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7040,7 +7021,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 71,
+    "resp_eff": 56,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -16028,6 +16009,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:insiderinc": {
+    "hash": "6a28877bf12aca13bc7a4e0a6badf0d270cec078",
+    "bounty": false,
+    "source": false,
+    "name": "Business Insider",
+    "url": "https://www.intigriti.com/programs/axelspringerse/insiderinc/detail",
+    "platform": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:buhlergroupvdp": {
     "hash": "9a79d1e5a3c5acb9410708f92ad7a2d363b8d888",
     "bounty": false,
@@ -18164,6 +18164,35 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "intigriti:upholdcom": {
+    "hash": "e2afaf265c5354a190b56591ed935526bc3849ff",
+    "bounty": true,
+    "source": true,
+    "name": "Uphold",
+    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 6000,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [
+      {
+        "asset_type": "wildcard",
+        "identifier": "github.com/uphold/*",
+        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "github.com/uphold/*"
+    ],
+    "github_repos": [
+      "uphold/*"
+    ]
   },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
@@ -55808,22 +55837,6 @@
     "bounty_days": null,
     "sc_targets": []
   },
-  "chaos:uphold": {
-    "hash": "",
-    "bounty": true,
-    "source": false,
-    "name": "Uphold",
-    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "chaos",
-    "origin": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": []
-  },
   "chaos:upstox": {
     "hash": "",
     "bounty": true,
@@ -55970,10 +55983,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-21T11:31:06.608556+00:00",
+    "updated_at": "2026-12-21T12:01:40.579990+00:00",
     "total": 1873,
-    "qualifying": 378,
-    "external": 335,
+    "qualifying": 379,
+    "external": 334,
     "blockchain": 320,
     "feed_ids": {
       "immunefi": [],
