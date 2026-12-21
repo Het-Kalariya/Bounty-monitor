@@ -1,38 +1,5 @@
 [
   {
-    "timestamp": "2026-11-07T12:13:35.407326+00:00",
-    "event": "bounty_enabled",
-    "platform": "cantina",
-    "handle": "32e64f2e-5f01-4a0b-bbe3-76f32c17b99f",
-    "name": "USDai",
-    "url": "https://cantina.xyz/bounties/32e64f2e-5f01-4a0b-bbe3-76f32c17b99f",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/usdai-foundation/usdai-contracts/tree/devel",
-        "description": "cantina scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/usdai-foundation/usdai-governance-contracts/tree/main",
-        "description": "cantina scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/usdai-foundation/usdai-loan-router-contracts/tree/devel",
-        "description": "cantina scope"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "cantina:32e64f2e",
-        "description": "Smart Contracts; USDai contracts; Loan Router; Governance; General"
-      }
-    ],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-11-08T00:25:43.808528+00:00",
     "event": "new_external",
     "platform": "chaos",
@@ -6615,6 +6582,101 @@
       "https://github.com/aurora-is-near/aurora-engine/tree/develop/engine-transactions"
     ],
     "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-21T06:26:39.301105+00:00",
+    "event": "scope_updated",
+    "platform": "immunefi",
+    "handle": "rocketpool",
+    "name": "Rocket Pool",
+    "url": "https://immunefi.com/bug-bounty/rocketpool",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketBase.sol",
+        "description": "Base contract inherited by all network contracts, providing RocketStorage access and access-control modifiers"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketStorage.sol",
+        "description": "Central eternal storage contract holding all network state and contract address registrations"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketVault.sol",
+        "description": "Vault holding ETH, RPL and rETH balances on behalf of network contracts, isolated from upgrades"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/auction/RocketAuctionManager.sol",
+        "description": "Auction manager for selling slashed RPL for ETH"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/RocketDAOProposal.sol",
+        "description": "Shared proposal management (creation, voting, execution) for the oDAO and Security Council"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrusted.sol",
+        "description": "Oracle DAO (oDAO) membership and state"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol",
+        "description": "Oracle DAO member actions (join, leave, challenge, bond handling)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol",
+        "description": "Oracle DAO proposal types and execution"
+      }
+    ],
+    "added": [
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/auction/rocketauctionmanager.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/rocketdaonodetrusted.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/rocketdaonodetrustedactions.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/rocketdaonodetrustedproposals.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/rocketdaonodetrustedupgrade.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/rocketdaonodetrustedsettings.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsmembers.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsminipool.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsproposals.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsrewards.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/rocketdaoprotocol.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/rocketdaoprotocolactions.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/rocketdaoprotocolproposal.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/rocketdaoprotocolproposals.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/rocketdaoprotocolverifier.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettings.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsauction.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsdeposit.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsinflation.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsmegapool.sol"
+    ],
+    "removed": [
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/auction/rocketauctionmanager.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/rocketdaonodetrusted.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/rocketdaonodetrustedactions.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/rocketdaonodetrustedproposals.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/rocketdaonodetrustedupgrade.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/rocketdaonodetrustedsettings.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsmembers.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsminipool.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsproposals.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/rocketdaonodetrustedsettingsrewards.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/rocketdaoprotocol.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/rocketdaoprotocolactions.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/rocketdaoprotocolproposal.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/rocketdaoprotocolproposals.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/rocketdaoprotocolverifier.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettings.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsauction.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsdeposit.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsinflation.sol",
+      "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/rocketdaoprotocolsettingsmegapool.sol"
+    ],
     "github_repos": []
   }
 ]
