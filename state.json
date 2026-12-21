@@ -4468,7 +4468,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 85,
+    "resp_eff": 86,
     "bounty_days": 0.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4525,7 +4525,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 3091,
-    "resp_eff": 92,
+    "resp_eff": 91,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4875,7 +4875,7 @@
     "github_repos": []
   },
   "hackerone:fiserv": {
-    "hash": "a1d07dc3ef5f8e261e5ed672894bd876c34376ce",
+    "hash": "1a8f9d1bb52cb0c83ff4122687922708df4065a7",
     "bounty": false,
     "source": false,
     "name": "Fiserv",
@@ -16538,25 +16538,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "intigriti:flywirevulnerabilitydiscloseprogram": {
-    "hash": "f9b5bc9010671250d501e916ca00cd4299d1491f",
-    "bounty": false,
-    "source": false,
-    "name": "Flywire Vulnerability Disclose Program",
-    "url": "https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "intigriti:grafanalabsvdp": {
     "hash": "5243ef2d1f7aa810a0c9599e0e2fdcd67ec3a748",
     "bounty": false,
@@ -17395,6 +17376,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:pdqcomprivate": {
+    "hash": "ff726184513622dad5ec5f3b67e1782bd1c3ab4c",
+    "bounty": true,
+    "source": false,
+    "name": "PDQ bug bounty program",
+    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
+    "platform": "intigriti",
+    "bounty_min": 50,
+    "bounty_max": 3500,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:partenaprofessionalvdp": {
     "hash": "ab48b79f513fc06ad1ae31a57af43b7cbba5f960",
     "bounty": false,
@@ -18164,35 +18164,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "intigriti:upholdcom": {
-    "hash": "e2afaf265c5354a190b56591ed935526bc3849ff",
-    "bounty": true,
-    "source": true,
-    "name": "Uphold",
-    "url": "https://www.intigriti.com/programs/Uphold/upholdcom/detail",
-    "platform": "intigriti",
-    "bounty_min": 0,
-    "bounty_max": 6000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 98,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [
-      {
-        "asset_type": "wildcard",
-        "identifier": "github.com/uphold/*",
-        "description": "The wildcard scope github.com/uphold/* covers any public repositories made available by Uphold on GitHub. These repositories may include SDKs, developer tools, open-source projects, documentation, and other publicly accessible codebases that support Uphold\u2019s ecosystem.\n\nWe are only considering findings that reach our systems or can impact the repository itself: leaked secrets, compromised pipelines, and the like. \nEverything else will be considered out of scope."
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "github.com/uphold/*"
-    ],
-    "github_repos": [
-      "uphold/*"
-    ]
   },
   "intigriti:vrtnv": {
     "hash": "aaae61181f7f9141f4eb6aa68340af405b3cd444",
@@ -50457,26 +50428,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "sherlock:407": {
-    "hash": "7af6b0d849520791768053b59108d41fff735b37",
-    "bounty": false,
-    "source": false,
-    "name": "Sherlock link - Sherlock",
-    "url": "https://audits.sherlock.xyz/bug-bounties/407",
-    "platform": "sherlock",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "?",
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "sherlock:412": {
     "hash": "7af6b0d849520791768053b59108d41fff735b37",
     "bounty": false,
@@ -50683,6 +50634,26 @@
     "source": false,
     "name": "Sherlock link - Sherlock",
     "url": "https://audits.sherlock.xyz/bug-bounties/82",
+    "platform": "sherlock",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "?",
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "sherlock:407": {
+    "hash": "7af6b0d849520791768053b59108d41fff735b37",
+    "bounty": false,
+    "source": false,
+    "name": "Sherlock link - Sherlock",
+    "url": "https://audits.sherlock.xyz/bug-bounties/407",
     "platform": "sherlock",
     "bounty_min": 0,
     "bounty_max": 0,
@@ -55897,6 +55868,22 @@
     "bounty_days": null,
     "sc_targets": []
   },
+  "chaos:uphold": {
+    "hash": "",
+    "bounty": true,
+    "source": false,
+    "name": "Uphold",
+    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
+    "platform": "chaos",
+    "origin": "intigriti",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "domains": 98,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": []
+  },
   "chaos:upstox": {
     "hash": "",
     "bounty": true,
@@ -56043,10 +56030,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-21T13:32:26.804173+00:00",
+    "updated_at": "2026-12-21T14:02:58.354705+00:00",
     "total": 1874,
-    "qualifying": 380,
-    "external": 334,
+    "qualifying": 379,
+    "external": 335,
     "blockchain": 321,
     "feed_ids": {
       "immunefi": [],
