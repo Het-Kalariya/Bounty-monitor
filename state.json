@@ -2106,7 +2106,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 71,
+    "resp_eff": 70,
     "bounty_days": null,
     "sc_targets": [
       {
@@ -2472,7 +2472,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 64,
+    "resp_eff": 65,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -5095,7 +5095,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 85,
+    "resp_eff": 86,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -5246,7 +5246,7 @@
     "github_repos": []
   },
   "hackerone:cbre": {
-    "hash": "dc9d8e1014c2fe8fd8c6415760baa6f7dd8a48d7",
+    "hash": "2d7a5c993892375f9d8dcc13cb4c62f9bc713a62",
     "bounty": false,
     "source": false,
     "name": "CBRE",
@@ -5779,7 +5779,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 97,
+    "resp_eff": 95,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -7078,7 +7078,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 7170,
-    "resp_eff": 77,
+    "resp_eff": 78,
     "bounty_days": 2602.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7838,7 +7838,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 183,
-    "resp_eff": 51,
+    "resp_eff": 50,
     "bounty_days": 6244.0,
     "sc_targets": [
       {
@@ -9600,7 +9600,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 1090,
-    "resp_eff": 90,
+    "resp_eff": 91,
     "bounty_days": 791.0,
     "sc_targets": [
       {
@@ -17674,25 +17674,6 @@
     "bounty_ccy": "EUR",
     "bounty_note": "",
     "domains": 6870,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "intigriti:saltohomesolutions": {
-    "hash": "c95a26fde38f7882b75b87c2b7ed9e2e5d4dea63",
-    "bounty": true,
-    "source": false,
-    "name": "Salto Home Solutions",
-    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "platform": "intigriti",
-    "bounty_min": 5,
-    "bounty_max": 2000,
-    "bounty_ccy": "EUR",
-    "bounty_note": "",
-    "domains": 0,
     "resp_eff": null,
     "bounty_days": null,
     "sc_targets": [],
@@ -48161,6 +48142,66 @@
       "whitechain-labs/whitechain-bootstrap"
     ]
   },
+  "hackenproof:whitechain-bridge": {
+    "hash": "a1050ec83b34fbf0aefafe21682dffbc33556c31",
+    "bounty": true,
+    "source": true,
+    "name": "Whitechain Bridge",
+    "url": "https://hackenproof.com/programs/whitechain-bridge",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/whitechain-labs/bridge-contracts",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/whitechain-labs/bridge-contracts"
+    ],
+    "github_repos": [
+      "whitechain-labs/bridge-contracts"
+    ]
+  },
+  "hackenproof:whitechain-network": {
+    "hash": "7585c9acb84108ebed71192db402692f7b72ed97",
+    "bounty": true,
+    "source": true,
+    "name": "Whitechain Network",
+    "url": "https://hackenproof.com/programs/whitechain-network",
+    "platform": "hackenproof",
+    "bounty_min": 50,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "OTHER",
+        "identifier": "https://github.com/whitebit-exchange/wbt",
+        "description": ""
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/whitebit-exchange/wbt"
+    ],
+    "github_repos": [
+      "whitebit-exchange/wbt"
+    ]
+  },
   "hackenproof:whitemarket-web": {
     "hash": "eaefb136d3843351205c91e07317141e6a07a1ea",
     "bounty": true,
@@ -48463,66 +48504,6 @@
       "zeta-chain/protocol-contracts-sui",
       "zeta-chain/protocol-contracts-ton",
       "zeta-chain/toolkit"
-    ]
-  },
-  "hackenproof:whitechain-bridge": {
-    "hash": "a1050ec83b34fbf0aefafe21682dffbc33556c31",
-    "bounty": true,
-    "source": true,
-    "name": "Whitechain Bridge",
-    "url": "https://hackenproof.com/programs/whitechain-bridge",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/whitechain-labs/bridge-contracts",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/whitechain-labs/bridge-contracts"
-    ],
-    "github_repos": [
-      "whitechain-labs/bridge-contracts"
-    ]
-  },
-  "hackenproof:whitechain-network": {
-    "hash": "7585c9acb84108ebed71192db402692f7b72ed97",
-    "bounty": true,
-    "source": true,
-    "name": "Whitechain Network",
-    "url": "https://hackenproof.com/programs/whitechain-network",
-    "platform": "hackenproof",
-    "bounty_min": 50,
-    "bounty_max": 10000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "OTHER",
-        "identifier": "https://github.com/whitebit-exchange/wbt",
-        "description": ""
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/whitebit-exchange/wbt"
-    ],
-    "github_repos": [
-      "whitebit-exchange/wbt"
     ]
   },
   "hackenproof:zetachain-web-apps": {
@@ -55980,8 +55961,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-21T20:49:21.839594+00:00",
-    "total": 1871,
+    "updated_at": "2026-12-21T21:19:53.072314+00:00",
+    "total": 1870,
     "qualifying": 380,
     "external": 336,
     "blockchain": 321,
