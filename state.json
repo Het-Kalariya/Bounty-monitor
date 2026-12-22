@@ -3181,7 +3181,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 97,
+    "resp_eff": 96,
     "bounty_days": 10.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -7497,7 +7497,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 1295,
-    "resp_eff": 96,
+    "resp_eff": 97,
     "bounty_days": 428.0,
     "sc_targets": [
       {
@@ -7800,7 +7800,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 183,
-    "resp_eff": 50,
+    "resp_eff": 51,
     "bounty_days": 6244.0,
     "sc_targets": [
       {
@@ -11900,7 +11900,7 @@
     "github_repos": []
   },
   "bugcrowd:SecureDrop": {
-    "hash": "11f6e7402602de91556e7485dcbf3c1a908f3471",
+    "hash": "5f3035b433ecd7eb316ed9994f3d60843774bcb4",
     "bounty": true,
     "source": true,
     "name": "SecureDrop",
@@ -11928,15 +11928,22 @@
         "asset_type": "other",
         "identifier": "https://github.com/freedomofpress/securedrop-client",
         "description": "https://github.com/freedomofpress/securedrop-client"
+      },
+      {
+        "asset_type": "other",
+        "identifier": "https://github.com/freedomofpress/dangerzone",
+        "description": "Dangerzone"
       }
     ],
-    "sc_total": 3,
+    "sc_total": 4,
     "sc_ids": [
+      "https://github.com/freedomofpress/dangerzone",
       "https://github.com/freedomofpress/securedrop",
       "https://github.com/freedomofpress/securedrop-client",
       "https://github.com/freedomofpress/securedrop-workstation"
     ],
     "github_repos": [
+      "freedomofpress/dangerzone",
       "freedomofpress/securedrop",
       "freedomofpress/securedrop-client",
       "freedomofpress/securedrop-workstation"
@@ -14129,25 +14136,6 @@
     "sc_ids": [],
     "github_repos": []
   },
-  "bugcrowd:Recorded Future Public Managed Bug Bounty Engagement": {
-    "hash": "984c036fea0a2251d4d6fedbeae123e2eb5b4a7e",
-    "bounty": true,
-    "source": false,
-    "name": "Recorded Future Public Managed Bug Bounty Engagement",
-    "url": "https://bugcrowd.com/engagements/recorded-future-mbb-og",
-    "platform": "bugcrowd",
-    "bounty_min": 0,
-    "bounty_max": 5000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
   "bugcrowd:Rec Room Video Games": {
     "hash": "47c79aa8302cd170e29b8c17dc7a3394a28676d5",
     "bounty": true,
@@ -14565,35 +14553,6 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
-  },
-  "bugcrowd:Electroneum Smart Chain (ETN-SC) \u2014 EVM-Compatible Blockchain": {
-    "hash": "1fda8da47d6d0fe2f40009ab96702b11cad97b2f",
-    "bounty": true,
-    "source": true,
-    "name": "Electroneum Smart Chain (ETN-SC) \u2014 EVM-Compatible Blockchain",
-    "url": "https://bugcrowd.com/engagements/smartchain-mbb-og",
-    "platform": "bugcrowd",
-    "bounty_min": 0,
-    "bounty_max": 12000,
-    "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [
-      {
-        "asset_type": "other",
-        "identifier": "https://github.com/electroneum/electroneum-sc/",
-        "description": "Smartchain Blockchain"
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/electroneum/electroneum-sc"
-    ],
-    "github_repos": [
-      "electroneum/electroneum-sc"
-    ]
   },
   "bugcrowd:SnapNames Bug Bounty": {
     "hash": "2d0c3026082faf22d0f4661875ca7d9e9bdad905",
@@ -56396,9 +56355,9 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-22T14:21:27.790238+00:00",
-    "total": 1897,
-    "qualifying": 380,
+    "updated_at": "2026-12-22T14:51:41.456799+00:00",
+    "total": 1895,
+    "qualifying": 379,
     "external": 362,
     "blockchain": 321,
     "feed_ids": {
