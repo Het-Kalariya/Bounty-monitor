@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-11-09T17:57:01.189618+00:00",
-    "event": "new_external",
-    "platform": "chaos",
-    "handle": "uphold",
-    "name": "Uphold",
-    "url": "https://app.intigriti.com/programs/Uphold/upholdcom/detail",
-    "sc_targets": [],
-    "added": [],
-    "removed": [],
-    "github_repos": []
-  },
-  {
     "timestamp": "2026-11-10T03:32:41.534431+00:00",
     "event": "new_external",
     "platform": "chaos",
@@ -6617,6 +6605,61 @@
     "sc_targets": [],
     "added": [],
     "removed": [],
+    "github_repos": []
+  },
+  {
+    "timestamp": "2026-12-22T07:13:40.747298+00:00",
+    "event": "scope_updated",
+    "platform": "immunefi",
+    "handle": "plyra",
+    "name": "Plyra",
+    "url": "https://immunefi.com/bug-bounty/plyra",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://snowtrace.io/address/0x156102CBe1DEA177cF2c5C68CaE5B7837d5C46f3",
+        "description": "PortfolioSeal"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeVaultV2.sol",
+        "description": "ForgeVaultV2 (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeFactoryV2.sol",
+        "description": "ForgeFactoryV2 and ForgeVaultV2Deployer (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/WaterfallDistributor.sol",
+        "description": "WaterfallDistributor (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/MeridianMath.sol",
+        "description": "MeridianMath (not deployed - source at commit)"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/interfaces/IPortfolioSealLike.sol",
+        "description": "IPortfolioSealLike (not deployed - source at commit)"
+      }
+    ],
+    "added": [
+      "https://github.com/plyracode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/forgefactoryv2.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/forgevaultv2.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/interfaces/iportfolioseallike.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/meridianmath.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/waterfalldistributor.sol"
+    ],
+    "removed": [
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/forgefactoryv2.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/forgevaultv2.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/forge/interfaces/iportfolioseallike.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/meridianmath.sol",
+      "https://github.com/plyracode/plyra-protocol/blob/a10a5ff088a31251234745d614b290db408bf0c8/src/libraries/waterfalldistributor.sol"
+    ],
     "github_repos": []
   }
 ]
