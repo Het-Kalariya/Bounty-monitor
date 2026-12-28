@@ -2868,7 +2868,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 78,
+    "resp_eff": 77,
     "bounty_days": 445.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -4525,7 +4525,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 93,
+    "resp_eff": 92,
     "bounty_days": 2.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -16824,6 +16824,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:nvidiapublicbugbounty": {
+    "hash": "57f5d4d4d58b22f1e075ca40c94f8f4361d188f7",
+    "bounty": true,
+    "source": false,
+    "name": "NVIDIA Public Bug Bounty",
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "platform": "intigriti",
+    "bounty_min": 150,
+    "bounty_max": 15000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:nvidiavdp": {
     "hash": "361cdf59f1bfbb9a35580326c80fc1a64ae184d3",
     "bounty": false,
@@ -16986,25 +17005,6 @@
     "bounty_min": 0,
     "bounty_max": 0,
     "bounty_ccy": "USD",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": [],
-    "sc_total": 0,
-    "sc_ids": [],
-    "github_repos": []
-  },
-  "intigriti:personio": {
-    "hash": "7e81a40ce14bea827c120b23edd139c3d36d4f87",
-    "bounty": true,
-    "source": false,
-    "name": "Personio",
-    "url": "https://www.intigriti.com/programs/personio/personio/detail",
-    "platform": "intigriti",
-    "bounty_min": 50,
-    "bounty_max": 5000,
-    "bounty_ccy": "EUR",
     "bounty_note": "",
     "domains": 0,
     "resp_eff": null,
@@ -18864,6 +18864,36 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "immunefi:defisaver": {
+    "hash": "fee1840933c6ca6ad4acfd6504e33768da397345",
+    "bounty": true,
+    "source": true,
+    "name": "DeFi Saver",
+    "url": "https://immunefi.com/bug-bounty/defisaver",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 350000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/defisaver/defisaver-v3-contracts/tree/main/contracts",
+        "description": "Defi Saver V3 (excluding the 'mocks' and 'views' folders)"
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/defisaver/defisaver-v3-contracts/tree/main/contracts"
+    ],
+    "github_repos": [
+      "defisaver/defisaver-v3-contracts"
+    ]
   },
   "immunefi:ostium": {
     "hash": "cef05d9661ac655c337d37dc6844508b1bd9e20e",
@@ -21402,36 +21432,6 @@
       "hiero-ledger/hiero-sdk-go",
       "hiero-ledger/hiero-sdk-java",
       "hiero-ledger/hiero-sdk-js"
-    ]
-  },
-  "immunefi:defisaver": {
-    "hash": "e66a93fbb6d047d8c682eb5de622ff4d13701e70",
-    "bounty": true,
-    "source": true,
-    "name": "DeFi Saver",
-    "url": "https://immunefi.com/bug-bounty/defisaver",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 350000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/defisaver/defisaver-v3-contracts/tree/main/contracts",
-        "description": "Defi Saver V3 (excluding the 'mocks' and 'views' folders)"
-      }
-    ],
-    "sc_total": 1,
-    "sc_ids": [
-      "https://github.com/defisaver/defisaver-v3-contracts/tree/main/contracts"
-    ],
-    "github_repos": [
-      "defisaver/defisaver-v3-contracts"
     ]
   },
   "immunefi:ssvnetwork": {
@@ -55828,7 +55828,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-28T23:13:27.436666+00:00",
+    "updated_at": "2026-12-28T23:43:54.924308+00:00",
     "total": 1870,
     "qualifying": 376,
     "external": 359,
