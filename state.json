@@ -852,7 +852,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 40,
+    "resp_eff": 50,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1232,7 +1232,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 76,
+    "resp_eff": 77,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4658,7 +4658,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 75,
+    "resp_eff": 73,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -8873,7 +8873,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 27692,
-    "resp_eff": 39,
+    "resp_eff": 40,
     "bounty_days": 333.0,
     "sc_targets": [
       {
@@ -9057,7 +9057,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 7939,
-    "resp_eff": 86,
+    "resp_eff": 87,
     "bounty_days": 1492.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -15447,6 +15447,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:algemeendagblad": {
+    "hash": "7ecce4358028c6f769f2ebb34105d0fca298313b",
+    "bounty": true,
+    "source": false,
+    "name": "Algemeen Dagblad",
+    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
+    "platform": "intigriti",
+    "bounty_min": 25,
+    "bounty_max": 2200,
+    "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:allegrobugbounty": {
     "hash": "6c0ab7896629a274d746bd9288783fd6f245a94d",
     "bounty": true,
@@ -16805,6 +16824,25 @@
     "bounty_min": 0,
     "bounty_max": 5000,
     "bounty_ccy": "EUR",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
+  "intigriti:nvidiapublicbugbounty": {
+    "hash": "57f5d4d4d58b22f1e075ca40c94f8f4361d188f7",
+    "bounty": true,
+    "source": false,
+    "name": "NVIDIA Public Bug Bounty",
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "platform": "intigriti",
+    "bounty_min": 150,
+    "bounty_max": 15000,
+    "bounty_ccy": "USD",
     "bounty_note": "",
     "domains": 0,
     "resp_eff": null,
@@ -18816,6 +18854,42 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "immunefi:gearbox": {
+    "hash": "1aae750fc3373af74c44382d414cec9d848dc223",
+    "bounty": true,
+    "source": true,
+    "name": "Gearbox",
+    "url": "https://immunefi.com/bug-bounty/gearbox",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 150000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://immunefi.com",
+        "description": "Primacy of Impact"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/Gearbox-protocol/security/blob/main/bug-bounty/v3_1-scope.md",
+        "description": "The list of repositories containing all relevant contracts, as well as sources for discovering active deployments."
+      }
+    ],
+    "sc_total": 2,
+    "sc_ids": [
+      "https://github.com/gearbox-protocol/security/blob/main/bug-bounty/v3_1-scope.md",
+      "https://immunefi.com"
+    ],
+    "github_repos": [
+      "gearbox-protocol/security"
+    ]
   },
   "immunefi:1inch-SmartContracts": {
     "hash": "41df644ef8645ff5b8edc45dde6a071fcac033b1",
@@ -30344,42 +30418,6 @@
       "https://www.oklink.com/fr/x-layer/address/0xfd28f108e95f4d41daae9dbfff707d677985998e/contract"
     ],
     "github_repos": []
-  },
-  "immunefi:gearbox": {
-    "hash": "a7999ea7ea36930ce651ac819fa7ea8f822e3e58",
-    "bounty": true,
-    "source": true,
-    "name": "Gearbox",
-    "url": "https://immunefi.com/bug-bounty/gearbox",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 150000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://wwwimmunefi.com",
-        "description": "Primacy of Impact"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/Gearbox-protocol/security/blob/main/bug-bounty/v3_1-scope.md",
-        "description": "The list of repositories containing all relevant contracts, as well as sources for discovering active deployments."
-      }
-    ],
-    "sc_total": 2,
-    "sc_ids": [
-      "https://github.com/gearbox-protocol/security/blob/main/bug-bounty/v3_1-scope.md",
-      "https://wwwimmunefi.com"
-    ],
-    "github_repos": [
-      "gearbox-protocol/security"
-    ]
   },
   "immunefi:silofinance-v2": {
     "hash": "c9c19f800ce7267439ec62160ff0bc4e6b979ae4",
@@ -55940,8 +55978,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-29T16:31:59.667644+00:00",
-    "total": 1878,
+    "updated_at": "2026-12-29T17:02:18.433421+00:00",
+    "total": 1880,
     "qualifying": 375,
     "external": 369,
     "blockchain": 319,
