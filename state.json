@@ -1612,7 +1612,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 64,
+    "resp_eff": 62,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -4658,7 +4658,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 74,
+    "resp_eff": 75,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -7507,7 +7507,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 34,
+    "resp_eff": 38,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -15987,6 +15987,25 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "intigriti:dropbox": {
+    "hash": "4a5e01750fa2bc9c574cd4dd7ed1a0a01e371108",
+    "bounty": true,
+    "source": false,
+    "name": "Dropbox Bug Bounty",
+    "url": "https://www.intigriti.com/programs/dropbox/dropbox/detail",
+    "platform": "intigriti",
+    "bounty_min": 100,
+    "bounty_max": 10000,
+    "bounty_ccy": "USD",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "sc_targets": [],
+    "sc_total": 0,
+    "sc_ids": [],
+    "github_repos": []
+  },
   "intigriti:dropbox-vdp": {
     "hash": "d71bb6239b58a747f4313de5a17521bb94a8cb08",
     "bounty": false,
@@ -18816,6 +18835,78 @@
     "sc_total": 0,
     "sc_ids": [],
     "github_repos": []
+  },
+  "immunefi:1inch-SmartContracts": {
+    "hash": "41df644ef8645ff5b8edc45dde6a071fcac033b1",
+    "bounty": true,
+    "source": true,
+    "name": "1inch - Smart Contracts",
+    "url": "https://immunefi.com/bug-bounty/1inch-SmartContracts",
+    "platform": "immunefi",
+    "bounty_min": 0,
+    "bounty_max": 500000,
+    "bounty_ccy": "USDC",
+    "bounty_note": "",
+    "domains": 0,
+    "resp_eff": null,
+    "bounty_days": null,
+    "live_status": "LIVE",
+    "sc_targets": [
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/limit-order-protocol/tree/4.3.4",
+        "description": "Limit Order Protocol - new"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/fusion-protocol/tree/3.1.1",
+        "description": "Limit Order Settlement - new"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/token-plugins/tree/2.0.0",
+        "description": "Token-plugins - new"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/delegating/tree/2.0.0",
+        "description": "Delegating Contracts - new"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/cross-chain-swap/tree/1.1.0",
+        "description": "Cross-chain Swap - new"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/solana-crosschain-protocol/tree/1.1.0",
+        "description": "Solana Crosschain - new"
+      },
+      {
+        "asset_type": "SMART_CONTRACT",
+        "identifier": "https://github.com/1inch/solana-fusion/tree/1.0.0-release",
+        "description": "Solana Fusion - new"
+      }
+    ],
+    "sc_total": 7,
+    "sc_ids": [
+      "https://github.com/1inch/cross-chain-swap/tree/1.1.0",
+      "https://github.com/1inch/delegating/tree/2.0.0",
+      "https://github.com/1inch/fusion-protocol/tree/3.1.1",
+      "https://github.com/1inch/limit-order-protocol/tree/4.3.4",
+      "https://github.com/1inch/solana-crosschain-protocol/tree/1.1.0",
+      "https://github.com/1inch/solana-fusion/tree/1.0.0-release",
+      "https://github.com/1inch/token-plugins/tree/2.0.0"
+    ],
+    "github_repos": [
+      "1inch/cross-chain-swap",
+      "1inch/delegating",
+      "1inch/fusion-protocol",
+      "1inch/limit-order-protocol",
+      "1inch/solana-crosschain-protocol",
+      "1inch/solana-fusion",
+      "1inch/token-plugins"
+    ]
   },
   "immunefi:pareto": {
     "hash": "bf6569ca36ac8654ef71833fe4e7cf2f71133824",
@@ -31517,78 +31608,6 @@
       "berachain/beacon-kit",
       "berachain/bera-reth",
       "berachain/contracts"
-    ]
-  },
-  "immunefi:1inch-SmartContracts": {
-    "hash": "41df644ef8645ff5b8edc45dde6a071fcac033b1",
-    "bounty": true,
-    "source": true,
-    "name": "1inch - Smart Contracts",
-    "url": "https://immunefi.com/bug-bounty/1inch-SmartContracts",
-    "platform": "immunefi",
-    "bounty_min": 0,
-    "bounty_max": 500000,
-    "bounty_ccy": "USDC",
-    "bounty_note": "",
-    "domains": 0,
-    "resp_eff": null,
-    "bounty_days": null,
-    "live_status": "LIVE",
-    "sc_targets": [
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/limit-order-protocol/tree/4.3.4",
-        "description": "Limit Order Protocol - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/fusion-protocol/tree/3.1.1",
-        "description": "Limit Order Settlement - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/token-plugins/tree/2.0.0",
-        "description": "Token-plugins - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/delegating/tree/2.0.0",
-        "description": "Delegating Contracts - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/cross-chain-swap/tree/1.1.0",
-        "description": "Cross-chain Swap - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/solana-crosschain-protocol/tree/1.1.0",
-        "description": "Solana Crosschain - new"
-      },
-      {
-        "asset_type": "SMART_CONTRACT",
-        "identifier": "https://github.com/1inch/solana-fusion/tree/1.0.0-release",
-        "description": "Solana Fusion - new"
-      }
-    ],
-    "sc_total": 7,
-    "sc_ids": [
-      "https://github.com/1inch/cross-chain-swap/tree/1.1.0",
-      "https://github.com/1inch/delegating/tree/2.0.0",
-      "https://github.com/1inch/fusion-protocol/tree/3.1.1",
-      "https://github.com/1inch/limit-order-protocol/tree/4.3.4",
-      "https://github.com/1inch/solana-crosschain-protocol/tree/1.1.0",
-      "https://github.com/1inch/solana-fusion/tree/1.0.0-release",
-      "https://github.com/1inch/token-plugins/tree/2.0.0"
-    ],
-    "github_repos": [
-      "1inch/cross-chain-swap",
-      "1inch/delegating",
-      "1inch/fusion-protocol",
-      "1inch/limit-order-protocol",
-      "1inch/solana-crosschain-protocol",
-      "1inch/solana-fusion",
-      "1inch/token-plugins"
     ]
   },
   "immunefi:layerzero": {
@@ -55972,8 +55991,8 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-29T11:20:23.425644+00:00",
-    "total": 1880,
+    "updated_at": "2026-12-29T11:50:37.582033+00:00",
+    "total": 1881,
     "qualifying": 375,
     "external": 371,
     "blockchain": 319,
