@@ -1346,7 +1346,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 76,
+    "resp_eff": 75,
     "bounty_days": 124.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -1620,7 +1620,7 @@
     "github_repos": []
   },
   "hackerone:aws_vdp": {
-    "hash": "a08697ae1c297a3a406e40ac0360453e2b577fc8",
+    "hash": "c3566bb17af8fd21c5f11084123c8e47d6f9aed0",
     "bounty": false,
     "source": true,
     "name": "AWS VDP",
@@ -1634,6 +1634,11 @@
     "resp_eff": 64,
     "bounty_days": null,
     "sc_targets": [
+      {
+        "asset_type": "WILDCARD",
+        "identifier": "http://github.com/aws-bench/*",
+        "description": ""
+      },
       {
         "asset_type": "OTHER",
         "identifier": "https://github.com/amazon-research/",
@@ -1678,15 +1683,11 @@
         "asset_type": "SOURCE_CODE",
         "identifier": "https://github.com/aws/aws-cli",
         "description": ""
-      },
-      {
-        "asset_type": "SOURCE_CODE",
-        "identifier": "https://github.com/aws/aws-sdk",
-        "description": ""
       }
     ],
-    "sc_total": 15,
+    "sc_total": 16,
     "sc_ids": [
+      "http://github.com/aws-bench/*",
       "https://github.com/amazon-research",
       "https://github.com/amazonlinux/amazon-linux-2023",
       "https://github.com/aws-actions/*",
@@ -1706,6 +1707,7 @@
     "github_repos": [
       "amazonlinux/amazon-linux-2023",
       "aws-actions/*",
+      "aws-bench/*",
       "aws/amazon-ecs-agent",
       "aws/amazon-ecs-cli",
       "aws/amazon-vpc-cni-k8s",
@@ -2491,7 +2493,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 88,
+    "resp_eff": 89,
     "bounty_days": 382.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -5248,7 +5250,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 53,
+    "resp_eff": 54,
     "bounty_days": 1240.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -6455,7 +6457,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 326260,
-    "resp_eff": 96,
+    "resp_eff": 97,
     "bounty_days": 2250.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8126,7 +8128,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 307,
-    "resp_eff": 91,
+    "resp_eff": 92,
     "bounty_days": 160.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -9414,7 +9416,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 27,
+    "resp_eff": 29,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -55978,7 +55980,7 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-29T21:11:23.565252+00:00",
+    "updated_at": "2026-12-29T21:41:25.157762+00:00",
     "total": 1880,
     "qualifying": 375,
     "external": 369,
