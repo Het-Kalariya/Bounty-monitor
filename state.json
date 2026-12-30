@@ -415,7 +415,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 81,
+    "resp_eff": 82,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -1194,7 +1194,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 55,
+    "resp_eff": 58,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -2975,7 +2975,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 98,
+    "resp_eff": 99,
     "bounty_days": 1578.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -3596,7 +3596,7 @@
     "bounty_ccy": "",
     "bounty_note": "",
     "domains": 0,
-    "resp_eff": 73,
+    "resp_eff": 74,
     "bounty_days": null,
     "sc_targets": [],
     "sc_total": 0,
@@ -3862,7 +3862,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 39,
-    "resp_eff": 76,
+    "resp_eff": 77,
     "bounty_days": 374.0,
     "sc_targets": [],
     "sc_total": 0,
@@ -8011,6 +8011,35 @@
     "sc_ids": [],
     "github_repos": []
   },
+  "hackerone:brave": {
+    "hash": "a2f354a6ca0291c4ce7e9e674bab11bc723f80a1",
+    "bounty": true,
+    "source": true,
+    "name": "Brave Software",
+    "url": "https://hackerone.com/brave",
+    "platform": "hackerone",
+    "bounty_min": 0,
+    "bounty_max": 0,
+    "bounty_ccy": "",
+    "bounty_note": "amount not in upstream feed",
+    "domains": 424,
+    "resp_eff": 100,
+    "bounty_days": 110.0,
+    "sc_targets": [
+      {
+        "asset_type": "SOURCE_CODE",
+        "identifier": "https://github.com/brave/*, https://github.com/brave-intl/*",
+        "description": "In general we're interested in vulnerabilities in all GitHub repos under brave/ and brave-intl/, barring explicit exclusions. Also exclude forks and archived repos."
+      }
+    ],
+    "sc_total": 1,
+    "sc_ids": [
+      "https://github.com/brave/*, https://github.com/brave-intl/*"
+    ],
+    "github_repos": [
+      "brave/*, https:"
+    ]
+  },
   "hackerone:portswigger": {
     "hash": "22096e343eeaf5065d5071cac777b886ac6e3279",
     "bounty": true,
@@ -9230,7 +9259,7 @@
     "bounty_ccy": "",
     "bounty_note": "amount not in upstream feed",
     "domains": 0,
-    "resp_eff": 88,
+    "resp_eff": 89,
     "bounty_days": 807.0,
     "sc_targets": [
       {
@@ -50711,22 +50740,6 @@
     "bounty_days": null,
     "sc_targets": []
   },
-  "chaos:brave-software": {
-    "hash": "",
-    "bounty": true,
-    "source": false,
-    "name": "Brave Software",
-    "url": "https://hackerone.com/brave",
-    "platform": "chaos",
-    "origin": "hackerone",
-    "bounty_min": 0,
-    "bounty_max": 0,
-    "bounty_ccy": "",
-    "domains": 424,
-    "resp_eff": null,
-    "bounty_days": null,
-    "sc_targets": []
-  },
   "chaos:caffeine": {
     "hash": "",
     "bounty": true,
@@ -55753,10 +55766,10 @@
   },
   "_meta": {
     "schema": 8,
-    "updated_at": "2026-12-30T16:50:16.584909+00:00",
+    "updated_at": "2026-12-30T17:20:14.944851+00:00",
     "total": 1866,
-    "qualifying": 375,
-    "external": 356,
+    "qualifying": 376,
+    "external": 355,
     "blockchain": 319,
     "feed_ids": {
       "immunefi": [],
